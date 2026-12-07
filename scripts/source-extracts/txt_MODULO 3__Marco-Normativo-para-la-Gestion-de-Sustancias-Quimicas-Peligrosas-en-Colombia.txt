@@ -1,0 +1,549 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\MODULO 3\Marco-Normativo-para-la-Gestion-de-Sustancias-Quimicas-Peligrosas-en-Colombia.txt
+========================================================================
+
+Clasificación de la Organización de las Naciones Unidas, para el transporte de mercancías peligrosas, según el Sistema Globalmente Armonizado de Clasificación y Etiquetado, SGA (Decreto número 1496 de 2018, Resolución número 773 de 2021 o las normas que las modifiquen, adicionen o sustituyan
+Esta presentación explora los decretos clave para la gestión de sustancias químicas peligrosas en Colombia: Decreto 1079/2015, Decreto 1496/2018 y Resolución 773/2021.
+Establece requisitos esenciales para la identificación de productos, peligros y primeros auxilios. Es vital para proteger la salud humana, la seguridad laboral y el medio ambiente.
+
+
+Introducción al Sistema de Gestión de Riesgos Químicos
+
+Contexto Legal
+Marco colombiano para sustancias peligrosas.
+
+
+Estándares SGA
+Armonización con normas internacionales.
+
+
+Alcance Total
+Producción, transporte y uso seguros.
+
+
+Impacto Medible
+Reduce incidentes en 40%.
+
+Decreto 1079 de 2015: Transporte Terrestre
+Este decreto regula el transporte de mercancías peligrosas. Se enfoca en rótulos y etiquetado para vehículos de carga.
+1  Rotulado y Etiquetado
+Artículos 2.2.1.7.8.1 al 2.2.1.7.8.4.
+
+2  Requisitos Específicos
+Rótulos de 25x25 cm.
+
+3  Números UN
+Obligatorios para más de 3,500 sustancias.
+
+4  Complemento SGA
+Para la fase de transporte.
+
+Decreto 1496 de 2018: Adopción del SGA
+Este decreto implementa el Sistema Globalmente Armonizado. Cubre desde la producción hasta el uso en el trabajo.
+
+
+
+Ámbito de Aplicación
+• Producción
+• Importación
+• Transporte
+• Distribución
+• Uso
+• Manejo laboral
+Clasificación de Peligros
+• Físicos
+•  Para la Salud
+•  Para el Medio Ambiente
+Comunicación de Peligros
+• Etiquetas
+•  Fichas de Datos de Seguridad (FDS)
+
+Resolución 773 de 2021: Actualización del SGA
+Esta resolución actualiza el SGA a su 7ª edición revisada. Detalla el contenido y
+formato de etiquetas y FDS.
+
+Actualización
+SGA a la 7ª edición.
+
+Requisitos
+Detalles para etiquetas y FDS.
+
+Estándares
+Obligatorios para actores.
+
+Plazo
+Implementación total: dic. 2022.
+
+Identificación de Productos (SGA): Etiquetas
+Las etiquetas SGA son cruciales para la seguridad. Proporcionan información vital de manera concisa.
+
+
+
+
+
+
+
+Identificador
+Nombre y número de identificación.
+Proveedor
+Datos del responsable.
+
+
+
+
+
+
+
+
+
+Pictogramas
+Nueve símbolos estandarizados.
+Advertencia
+"Peligro" o "Atención".
+
+
+
+
+
+
+
+
+
+Indicaciones H
+Describen peligros.
+Consejos P
+Medidas de prudencia.
+
+Identificación de Productos (SGA): Fichas de Datos de
+Seguridad (FDS)
+Las FDS son documentos de 16 secciones. Ofrecen información exhaustiva sobre el producto.
+1  Sección 1: Identificación
+Producto y empresa.
+
+2  Sección 2: Peligros
+Clasificación y elementos de etiqueta.
+
+3  Sección 3: Composición
+Información de ingredientes.
+
+4  Sección 4: Primeros Auxilios
+Detalles específicos.
+
+5  Otras Secciones
+Propiedades físicas, estabilidad, toxicología.
+
+Identificación de Peligros (SGA): Clasificación y Pictogramas
+Los peligros se clasifican en físicos, de salud y ambientales. Cada uno tiene pictogramas específicos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Peligros Físicos               Peligros para la Salud               Peligros Ambientales
+
+Primeros Auxilios (SGA): Requisitos y Protocolos
+La Sección 4 de la FDS detalla los procedimientos de primeros auxilios. Es información
+crítica para emergencias.
+
+Descripción de Medidas
+Por vía de exposición: inhalación, contacto, ingestión.
+
+
+Síntomas Clave
+Identificación de efectos agudos y retardados.
+
+
+Atención Médica
+Indicación de tratamiento específico.
+
+
+Capacitación
+Rol crucial según Decreto 1496/2018.
+
+
+Conclusión: Compromiso con la Seguridad
+Integral
+La implementación de estas normas es vital para la prevención de riesgos. Protege la vida y reduce costos.
+
+
+
+
+Reducción Accidentes
+Protege a los trabajadores.
+30%
+
+Trazabilidad
+Información clara y precisa.
+100%
+
+Salarios Mínimos
+Evita sanciones legales.
+1000
+
+CLASES DE PELIGRO, DIVISIONES Y
+NÚMEROS DE ORGANIZACIÓN DE NACIONES UNIDAS
+Esta presentación aborda la identifi cación, 
+clasifi cación y señalización de su stancias qu ím icas pelig rosas. Tam bién cu bre la com patibilidad y 
+seg reg ación para u n transporte seg u ro.
+
+
+
+Identificación de Riesgos - NCh.2190
+
+Sistema de Marcado
+Basado en la N Ch .382, facilita el reconocim iento del riesg o de 
+su stancias.
+
+Aplicabilidad
+Principalm ente para transporte, extendido a alm acenam iento y m anejo de residu os.
+
+Clases de Peligro: Explosivos y Gases
+
+Clase 1: Explosivos                        Clase 2: Gases
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Su stancias qu e pu eden explotar bajo ciertas condiciones.
+Gases com prim idos, licu ados o refrig erados, 
+infl am ables o tóxicos.
+
+Clases de Peligro: Líquidos y Sólidos Inflamables
+
+Clase 3: Líquido Inflamable                  Clase 4: Sólidos Inflamables
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Líqu idos con bajo pu nto de infl am ación.
+Sólidos qu e pu eden encenderse fácilm ente o por fricción.
+
+Clases de Peligro: Comburentes y Tóxicos
+
+Clase 5: Comburentes y Peróxidos Orgánicos      Clase 6: Sustancias Tóxicas e Infecciosas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Su stancias qu e liberan oxíg eno, favoreciendo la com bu stión.
+Su stancias qu e pu eden cau sar daño a la salu d o 
+enferm edades.
+
+Clases de Peligro: Radiactivas, Corrosivas y Varias
+
+Clase 7: Sustancias Radiactivas             Clase 8: Sustancia Corrosiva
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Su stancias qu e cau san qu em adu ras o corroen m ateriales.
+M ateriales qu e em iten radiación ionizante.
+
+
+
+
+Clase 9: Sustancias Peligrosas Varias
+Esta clase inclu ye su stancias y objetos qu e presentan u n pelig ro 
+du rante el transporte no cubierto por otras clases.
+
+Ejem plos inclu yen baterías de litio, h ielo seco y m ateriales qu e pu eden 
+cau sar daños al m edio am biente.
+
+Identificación y Clasificación de Sustancias Químicas
+
+
+
+
+
+
+
+
+
+
+Fuentes de Información
+H ojas de Datos de Seg u ridad (H DS/SDS) y Listas Ofi ciales (Libro N aranja).
+Proceso de Clasificación
+Determ inar propiedades 
+pelig rosas, asig nar 
+Clase/División y N úm ero ON U.
+
+Grupo de Embalaje (GE)
+Indica el g rado de pelig ro: GE I (Gran), GE II (M edio), GE III (M enor).
+
+Señalización y Etiquetado
+
+
+
+
+Etiquetas de Peligro
+R om bos de 10 0 x10 0 m m en bu ltos, con color y sím bolo 
+específi cos.
+Rótulos de Peligro y Paneles Naranja
+R om bos de 250 x250 m m y rectáng u los de 4 0 0 x30 0 m m en 
+veh ícu los. Indican clase y nú m ero ON U.
+
+Señalización y Etiquetado
+1  Etiquetas de Peligro
+R om bos en bu ltos, tam año m ínim o 10 0 x10 0 m m , color y sím bolo específi cos.
+
+2  Rótulos de Peligro
+R om bos en veh ícu los/cisternas, tam año m ínim o 250 x250 m m .
+
+3  Paneles Naranja
+R ectáng u los en veh ícu los, con nú m ero de pelig ro (Kem ler) y nú m ero ON U.
+
+4  Marcado de Bultos
+N om bre de expedición, nú m ero ON U, etiqu etas y m arcas 
+especiales.
+
+
+Criterios de Peligrosidad
+
+
+
+
+Toxicidad
+Su stancias letales o qu e produ cen efectos nocivos.
+Patogenicidad
+Org anism os qu e cau san enferm edades infecciosas.
+
+
+
+
+
+
+
+
+
+Radiactividad
+Su stancias qu e em iten radiaciones ionizantes.
+Inflamabilidad
+Capacidad de u na su stancia para iniciar la com bu stión.
+
+
+
+
+
+
+
+
+
+Corrosividad
+Su stancias qu e desg astan sólidos o dañan tejidos vivos.
+Reactividad
+Potencial de liberar energ ía o com pu estos nocivos.
+
+
+Compatibilidad y Segregación
+
+Evitar Reacciones
+Separar su stancias incom patibles para prevenir incendios o g ases tóxicos.
+
+Tablas de Segregación
+N orm ativas (ADR , IM DG, IATA) indican cóm o seg reg ar clases de M P.
+
+Consideraciones Clave
+R iesg os su bsidiarios, cantidad y tipo de envase infl u yen en la seg reg ación.
+
+
+Fundamentos de la Reglamentación
+Armonización Internacional
+Las recom endaciones de la ON U u nifi can las leyes nacionales y m odales.
+Clasificación Uniforme
+Criterios científi cos para asig nar clases de pelig ro y 
+nú m eros ON U.
+Documentación Obligatoria
+La carta de porte es esencial con inform ación detallada.
+
+Pilares de la Seguridad en el Transporte
+
+Embalaje Adecuado
+Diseñado y probado para contener su stancias sin fu g as.
+
+Formación y Competencia
+Personal capacitado en norm as y procedim ientos de em erg encia.
+
+Planificación de Rutas
+R estricciones de ru tas y h orarios para ciertas m ercancías.
+
+Equipamiento del Vehículo
+Veh ícu los con extintores, señales y equ ipos de contención.
+
+
+
+
+Identificación y Clasificación
+
+
+
+
+Fuentes de Información
+H ojas de Datos de Seg u ridad (H DS/SDS) y listas ofi ciales de la ON U.
+Pru ebas de laboratorio para su stancias nu evas o no listadas.
+Proceso de Clasificación
+Determ inar propiedades pelig rosas y asig nar clase principal.
+Asig nar nú m ero ON U y g ru po de em balaje (GE I, II, III). Identifi car riesg os su bsidiarios si aplican.
+
+
+
+
+Compatibilidad y Segregación
+
+
+
+
+Compatibilidad
+Evitar reacciones pelig rosas entre su stancias. Se basa en clasifi cación de riesg os y propiedades quím icas.
+Las SDS y tablas de seg reg ación son fu entes clave.
+Segregación
+Separación física de su stancias incom patibles. Puede ser por distancia, barreras o veh ícu los separados.
+Factores com o clase de riesg o, cantidad y m odo de transporte infl u yen.
+
+
+Conclusiones y Próximos Pasos
+1  Regulación Esencial
+El m arco de la ON U es vital para el transporte seg u ro de M P.
+
+2  Conocimiento Clave
+Com prender clases, divisiones y nú m eros ON U es fu ndam ental.
+
+3  Seguridad Integral
+Desde el em balaje h asta la seg reg ación, cada paso es cru cial.
+
+
+
+
+GRACIAS POR UNIRSE A ESTA CLASE
+
+
+
+
+
+
+
+Cel:3 214140594
+Calle 37 Nº 20-04 Esq- El Paraíso Página Web: www.contransvial.com Email. Educacionvial767@gmail.com Villavicencio- Meta

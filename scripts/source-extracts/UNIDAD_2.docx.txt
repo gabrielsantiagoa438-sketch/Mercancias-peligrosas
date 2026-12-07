@@ -1,0 +1,1280 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO2\UNIDAD 2.  FORMACION ESPECIFICA EN MERCANCIAS PELIGROSAS.docx
+========================================================================
+
+UNIDAD N°2. FORMACIÓN ESPECIFICA EN MERCANCIAS PELIGROSAS
+
+2.1 CLASES DE PELIGRO, DIVISIONES Y NÚMEROS DE LA ORGANIZACIÓN DE LAS NACIONES UNIDAS.
+
+El transporte seguro de mercancías peligrosas (MP) es un pilar fundamental de la logística global y la protección ambiental. La Organización de las Naciones Unidas (ONU) establece el marco regulatorio internacional a través del "Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA/GHS)" y las "Recomendaciones relativas al Transporte de Mercancías Peligrosas", base de las principales normativas nacionales y modales (terrestre, marítimo, aéreo). El conocimiento de las Clases de Peligro, sus Divisiones y los Números ONU es esencial para garantizar la seguridad.
+
+Clases de Peligro, Divisiones y Números ONU (Resumen)
+
+Clase
+
+División
+
+Descripción del Peligro Principal
+
+Ejemplos Comunes
+
+Número ONU Ejemplo
+
+1
+
+1.1
+
+Sustancias y artículos con riesgo de explosión de toda la masa
+
+Dinamita, TNT
+
+UN 0082 (Dinamita)
+
+1.2
+
+Riesgo de proyección
+
+Granada de mano
+
+UN 0283 (Granadas)
+
+1.3
+
+Riesgo de incendio y proyección menor
+
+Pólvora negra
+
+UN 0027 (Pólvora)
+
+1.4
+
+Bajo riesgo en caso de ignición
+
+Artículos pirotécnicos
+
+UN 0336 (Fuegos artificiales)
+
+1.5
+
+Sustancias muy insensibles
+
+Explosivos tipo E
+
+UN 0482 (ANFO)
+
+1.6
+
+Artículos extremadamente insensibles
+
+Detonadores insensibles
+
+UN 0486
+
+2
+
+2.1
+
+Gases inflamables
+
+Butano, Propano
+
+UN 1075 (Propano)
+
+2.2
+
+Gases no inflamables, no tóxicos
+
+Nitrógeno, CO₂, Aire comprimido
+
+UN 1006 (Aire comprimido)
+
+2.3
+
+Gases tóxicos
+
+Cloro, Amoníaco Anhidro
+
+UN 1017 (Cloro)
+
+3
+
+-
+
+Líquidos inflamables
+
+Gasolina, Etanol, Pinturas
+
+UN 1203 (Gasolina)
+
+4
+
+4.1
+
+Sólidos inflamables
+
+Azufre, Fósforo rojo
+
+UN 1338 (Fósforo rojo)
+
+4.2
+
+Sustancias que pueden experimentar calentamiento espontáneo
+
+Carbón activado, Harina de pescado
+
+UN 1362 (Carbón)
+
+4.3
+
+Sustancias que en contacto con el agua desprenden gases inflamables
+
+Sodio, Potasio
+
+UN 1428 (Sodio)
+
+5
+
+5.1
+
+Sustancias comburentes
+
+Nitrato amónico, Peróxido de hidrógeno
+
+UN 2067 (Nitrato amónico)
+
+5.2
+
+Peróxidos orgánicos
+
+Peróxido de metiletilcetona
+
+UN 3105 (Peróxido orgánico, tipo B)
+
+6
+
+6.1
+
+Sustancias tóxicas
+
+Cianuro de potasio, Pesticidas
+
+UN 1588 (Cianuro)
+
+6.2
+
+Sustancias infecciosas
+
+Virus, Bacterias patógenas
+
+UN 3373 (Muestra diagnóstica)
+
+7
+
+-
+
+Materiales radiactivos
+
+Uranio, Cesio-137, Equipos médicos
+
+UN 2915 (Radioisótopos)
+
+8
+
+-
+
+Sustancias corrosivas
+
+Ácido sulfúrico, Hidróxido de sodio
+
+UN 1830 (Ácido sulfúrico)
+
+9
+
+-
+
+Sustancias y artículos peligrosos varios
+
+Asbesto, Pilas de litio, Polímeros
+
+UN 3077 (MP Sólida, n.e.p.)
+
+a) Fundamentos de la Reglamentación del Transporte de Mercancías Peligrosas.
+
+La clasificación de mercancías peligrosas es fundamental para garantizar la seguridad en el transporte de sustancias que pueden representar riesgos para la salud, la seguridad pública y el medio ambiente. La Organización de las Naciones Unidas (ONU) establece un sistema de clasificación que se basa en diferentes criterios para identificar y manejar adecuadamente estas sustancias.
+
+Definición de Sustancias Peligrosa: Es aquella que, por su naturaleza, produce o puede producir daños momentáneos o permanentes a la salud humana, animal o vegetal, a los bienes y/o al medio ambiente. Las sustancias peligrosas se conocen también como materiales peligrosos, mercancías peligrosas o cargas peligrosas (NCh. 382).
+
+Criterios Que Definen La Peligrosidad De Una Sustancia
+
+TOXICIDAD: Capacidad de una sustancia de ser letal en baja concentración o de producir efectos tóxicos acumulativos, carcinogénicos, mutagénicos o teratogénicos.
+
+PATOGENICIDAD: Capacidad de un organismo y/o agente patógeno de producir enfermedades infecciosas en seres humanos y en animales susceptibles.
+
+RADIACTIVIDAD: Fenómeno físico natural, mediante el cual algunas sustancias, elementos y compuestos químicos emiten radiaciones electromagnéticas o corpusculares del tipo ionizante.
+
+INFLAMABILIDAD: Capacidad de una sustancia para iniciar la combustión provocada por la elevación local de la temperatura. Este fenómeno se transforma en combustión propiamente tal cuando se alcanza la temperatura de inflamación.
+
+CORROSIVIDAD: Proceso de carácter químico causado por determinadas sustancias que desgastan a los sólidos o que puede producir lesiones más o menos graves a los tejidos vivos.
+
+REACTIVIDAD1: Potencial que tienen algunas sustancias para reaccionar químicamente liberando en forma violenta energía y/o compuestos nocivos, ya sea por combinación con otras sustancias, descomposición, detonación o polimerización.
+
+b) Fundamentos de la Reglamentación del Transporte de Mercancías Peligrosas
+
+El objetivo primordial es garantizar la seguridad de las personas, la propiedad y el medio ambiente durante todas las fases del transporte (carga, descarga, almacenamiento temporal, ruta). Los fundamentos clave son:
+
+Armonización Internacional: Las Recomendaciones de la ONU proporcionan una base común para leyes nacionales (ADR/RID para transporte terrestre en Europa, DOT 49 CFR en EEUU) y modales (Código IMDG para transporte marítimo, Instrucciones Técnicas de la OACI/IATA para transporte aéreo). Esto permite un transporte seguro y eficiente a través de fronteras.
+
+Clasificación Uniforme: Define criterios científicos para asignar cada sustancia o artículo peligroso a una Clase de Peligro (y sus divisiones) y un Número ONU único. Esta clasificación determina los requisitos de embalaje, etiquetado, documentación y manipulación.
+
+Documentación Obligatoria: La Carta de Porte de Mercancías Peligrosas es esencial. Debe incluir:
+
+Número ONU correcto.
+
+Nombre de Expedición correcto (nombre técnico según la lista de la ONU).
+
+Clase/División de peligro principal y subsidiario (si aplica).
+
+Grupo de Embalaje (I, II, III) que indica el grado de peligro dentro de la clase.
+
+Cantidad y tipo de bultos.
+
+Declaración de conformidad.
+
+Información de emergencia (número 24h).
+
+Embalaje Adecuado: Los embalajes deben estar diseñados, construidos, probados y certificados según estándares rigurosos (ej: normas UN para embalajes de prueba) para resistir las condiciones normales de transporte y contener la sustancia sin fugas. El tipo de embalaje depende de la clase, división, grupo de embalaje y forma física de la MP.
+
+Formación y Competencia: Todo el personal involucrado (expedidores, cargadores, transportistas, destinatarios) debe recibir formación específica y periódica sobre las normas aplicables, identificación de peligros, uso de equipos de protección personal (EPP), procedimientos de emergencia y manejo seguro.
+
+Planificación de Rutas y Restricciones: Existen restricciones sobre rutas (evitar zonas densamente pobladas, sensibles ambientalmente), túneles y horarios de circulación para ciertas MP. Se requiere planificación cuidadosa.
+
+Equipamiento del Vehículo: Vehículos dedicados deben llevar equipos específicos: extintores adecuados al tipo de MP, palas, recogederos, señales de advertencia (triángulos), equipos de contención de derrames, chalecos reflectantes, linternas. Para cisternas, válvulas de seguridad, dispositivos antichispas, etc.
+
+Procedimientos de Emergencia: Se deben establecer y conocer protocolos claros para derrames, fugas, incendios, accidentes o exposición. Incluye comunicación inmediata con autoridades, uso de equipos de contención, primeros auxilios y evacuación. La Hoja de Datos de Seguridad (HDS/SDS) es una fuente vital de información en emergencias.
+
+c. Identificación y Clasificación de Sustancias Químicas
+
+Las etiquetas existen en muchos formatos. El único formato de identificación que es obligatorio es el que sugiere la Organización de las Naciones unidas ONU para la actividad de transporte de mercancías
+
+peligrosas.
+
+El resto de actividades dentro del ciclo de vida de una sustancia química3 está sujeta a la reglamentación del país de origen, pero actualmente, el mundo está promoviendo el uso del Sistema Globalmente Armonizado - SGA (también definido por la ONU), para evitar confusiones y como su nombre lo indica, “armonizar” la simbología y el tipo de información con que deben identificarse los peligros de las sustancias según la etapa en la que se encuentren.
+
+Sin embargo, mientras la autoridad competente define si adoptará el SGA para Colombia, es claro que el contenido mínimo que todos los usuarios de sustancias y productos químicos debemos tener presente es el descrito en la resolución 2400 de 1979 y la ley 55 de 1993
+
+Las etapas básicas generales de cualquier proceso que corresponden al ciclo de vida de una sustancia o producto químico son:
+
+1. Transporte
+
+2. Recepción y Almacenamiento
+
+3. Manejo y Transformación
+
+4. Empaque y entrega de producto final
+
+5. Desechos
+
+Para cada una de estas etapas aplica o se ajusta mejor un sistema de identificación:
+
+TRANSPORTE (Según la versión ms reciente de las Recomendaciones relativas al transporte de mercancías peligrosas, conocido como “libro naranja de las naciones unidas”), los rótulos que se ubican en vehículos y etiquetas en los embalajes tienen las características ilustradas como sigue:
+
+Clase 1: Explosivos
+
+Son sustancias sólidas o líquidas, o mezclas de ellas, que por sí mismas son capaces de producir gases, presión y velocidad tales que pueden ocasionar daños graves en los alrededores. También incluye objetos que contienen sustancias explosivas.
+
+Ejemplos de sustancias o artículos explosivos son: La Dinamita, proyectiles, cohetes, TNT, Pólvora negra,Nitroglicerina, Nitrato de pentaeritritol.
+
+Clase 2: Gases
+
+Son sustancias que se encuentran totalmente en estado gaseoso a 20ºC y una presión estándar de 101.3 Kpa. Existen gases:
+
+COMPRIMIDOS, que se encuentran totalmente en estado gaseoso al ser empacados o envasados para el transporte, a 20ºC. Ej. Aire comprimido
+
+LICUADOS, que se encuentran parcialmente en estado líquido al ser empacados o envasados para el transporte a 20ºC. Ej. GLP
+
+CRIOGÉNICOS, que se encuentran parcialmente en estado líquido al ser empacados o envasados parael transporte a muy bajas temperaturas. Ej. Nitrógeno criogénico
+
+EN SOLUCIÓN, que se encuentran disueltos en un líquido al ser empacados o envasados para el transporte. Ej. Acetileno (en acetona)
+
+Los gases se dividen en:
+
+División 2.1: Gases Inflamables. Ej. Gas Propano, Aerosoles.
+
+División 2.2: Gases No-inflamables, no tóxicos; Pueden ser asfixiantes simples u oxidantes. Ej.
+
+Nitrógeno, Oxígeno.
+
+División 2.3: Gases Tóxicos; ocasionan peligros para la salud, son tóxicos y/o corrosivos. Ej. Cloro, Amoníaco.
+
+Clase 3:  Líquido Inflamable
+
+Son líquidos o mezclas de ellos, que liberan vapores inflamables por debajo de 60ºC (punto de inflamación). Ej. Gasolina, benceno y alcohol.
+
+Clase 4. Solidos Inflamables (rayado rojo y blanco); SUSTANCIAS ESPONTANEAMENTE COMBUSTIBLES (blanco y rojo) Y SUSTANCIAS QUE DESPENDEN GASES INFLAMABLES AL CONTACTO CON EL AGUA (azul)
+
+Son sólidos o sustancias que por su inestabilidad térmica, o alta reactividad, ofrecen peligro de incendio.
+
+Constituyen tres divisiones:
+
+División 4.1: Sólidos Inflamables, sustancias autorreactivas o explosivos sólidos insensibilizados. Pueden entrar fácilmente en combustión o contribuir al fuego por fricción. Ej. Fósforo, Azocompuestos, Nitroalmidón humidificado.
+
+División 4.2: Sustancias espontáneamente combustibles. Son aquellos que se calientan
+
+espontáneamente al contacto con el aire bajo condiciones normales, sin aporte de energía. Incluyen las pirofóricas que pueden entrar en combustión rápidamente. Ej. Carbón activado, Sulfuro de potasio,Hidrosulfito de sodio.
+
+División 4.3: Sustancias que emiten gases inflamables al contacto con el agua y pueden reaccionar violentamente. Ej. Metales alcalinos como sodio, potasio (desprenden el gas inflamable hidrógeno),carburo de calcio (desprende el gas inflamable acetileno).
+
+Clase 5. Sustancias Comburentes y Peróxidos Orgánicos
+
+División 5.1: Sustancias comburentes: generalmente contienen o liberan oxígeno y causan la combustión de otros materiales o contribuyen a ella. Ej. Agua oxigenada (peróxido de hidrógeno); Nitrato de potasio.
+
+División 5.2: Peróxidos orgánicos. Sustancias de naturaleza orgánica que contienen estructuras bivalentes -O-O-, que generalmente son inestables y pueden favorecer una descomposición explosiva, quemarse rápidamente, ser sensibles al impacto o la fricción o ser altamente reactivas con otras sustancias. Ej. Peróxido de benzoílo, Metiletilcetona peróxido.
+
+Clase 6. Sustancias Toxicas e infecciosas
+
+El riesgo de estas sustancias se relaciona directamente con los efectos adversos que generan en la salud humana. Para clasificarlas se requiere conocer datos como la DL50 oral y dérmica, así como la CL50
+
+inhalatoria. Existen dos divisiones:
+
+División 6.1: Sustancias Tóxicas. Son líquidos o sólidos que pueden ocasionar daños graves a la salud o la muerte al ser ingeridos, inhalados o entrar en contacto con la piel. Ej. Cianuros, Sales de metales pesados, plaguicidas.
+
+División 6.2: Sustancias infecciosas. Son aquellas que contienen microorganismos reconocidos como patógenos (bacterias, hongos, parásitos, virus e incluso híbridos o mutantes) que pueden ocasionar una enfermedad por infección a los animales o a las personas. Ej. Ántrax, VIH, E. Coli, micobacteria tuberculosa.
+
+Clase 7. Sustancias Radiactivas
+
+Son materiales que contienen radionúclidos y su peligrosidad depende de la cantidad de radiación que genere, así como la clase de descomposición atómica que sufra. La contaminación por radioactividad empieza a ser considerada a partir de 0.4 Bq/cm2 para emisores beta y gama, o 0.04 Bq/cm2 para emisores alfa. Ej. Uranio, Torio 232, Yodo 125, Carbono 14.
+
+Clase 8. Sustancia Corrosiva
+
+Corrosiva es cualquier sustancia que por su acción química, puede causar daño severo o destrucción a toda superficie con la que entre en contacto incluyendo la piel, los tejidos, metales, textiles, etc. Causa entonces quemaduras graves y se aplica tanto a líquidos o sólidos que tocan las superficies, como a gases y vapores que en cantidad suficiente provocan fuertes irritaciones de las mucosas. Ej. Ácidos y cáusticos.
+
+Clase 9. Sustancias y objetos peligrosos varios
+
+Sustancias no cubiertas dentro de las otras clases pero que ofrecen riesgo, incluyendo por ejemplo, material modificado genéticamente, sustancias que se transportan a temperatura elevada y sustancias peligrosas para el ambiente, no aplicable a otras clases.
+
+Es una etapa derivada del transporte, motivo por el cual generalmente se utiliza la identificación de la ONU para el transporte también en las bodegas de almacenamiento y con este se construyen las matrices de compatibilidad
+
+Los elementos básicos de una etiqueta SGA son:
+
+Símbolos o pictogramas: son indicaciones graficas del peligro que se enmarcan en un rombo de color rojo para todos los tipos de peligros (Físicos, para la salud y para el Medio ambiente) y para todas las categorías, es decir, cada clase de peligro tiene asociadas unas categorías y subcategorias de acuerdo con la intensidad del efecto que pueda ocasionar. Por ejemplo: una sustancia INFLAMABLE Categoría 1 indica que es Extremadamente inflamable; mientras que un INFLAMABLE Categoría 3 es Inflamable en menor grado.
+
+Esto se define de acuerdo con las propiedades de cada sustancia y las condiciones del proceso.
+
+Palabra de advertencia: indica la mayor o menor gravedad del peligro. Dichas palabras son únicamente dos: “PELIGRO” (utilizada para las categorías más graves) o “ATENCION”. Indicaciones de peligro: son frases asignadas a una clase y categoría para describir la índole del peligro y el grado del mismo cuando aplique.
+
+Consejos de prudencia: son frases que describen las medidas recomendadas que deberían tomarse para minimizar o prevenir los efectos adversos causados por la exposición a un producto de riesgo. Se conocen como frases P (Precautionary statement). A diferencia de la identificación para el transporte, el Sistema Globalmente Armonizado no utiliza números ni elementos diferentes al pictograma dentro del rombo.
+
+Palabra de advertencia: indica la mayor o menor gravedad del peligro. Dichas palabras son únicamentedos: “PELIGRO” (utilizada para las categorías más graves) o “ATENCION”.
+
+Indicaciones de peligro: son frases asignadas a una clase y categoría para describir la índole del peligro y el grado del mismo cuando aplique.
+
+Consejos de prudencia: son frases que describen las medidas recomendadas que deberían tomarse para minimizar o prevenir los efectos adversos causados por la exposición a un producto de riesgo.
+
+A diferencia de la identificación para el transporte, el Sistema Globalmente Armonizado no utiliza números ni elementos diferentes al pictograma dentro del rombo.
+
+Ejemplo de una etiqueta SGA
+
+d) Identificación y Clasificación de Sustancias Químicas.
+
+Este es el primer paso crítico para determinar cómo debe transportarse una sustancia.
+
+Fuentes de Información:
+
+Hoja de Datos de Seguridad (HDS/SDS): La Sección 14 ("Información relativa al transporte") debe indicar la Clase ONU, Número ONU, Nombre de Expedición, Grupo de Embalaje y requisitos de embalaje/etiquetado según GHS y modos de transporte.
+
+Listas Oficiales: La ONU publica el "Libro Naranja" (Recomendaciones) con una lista exhaustiva de sustancias asignadas. Las regulaciones modales (ADR, IMDG, IATA DGR) incluyen sus propias listas basadas en la ONU.
+
+Pruebas y Ensayos: Para sustancias nuevas o mezclas no listadas, se requieren pruebas de laboratorio según criterios específicos de la ONU para determinar sus propiedades peligrosas y clasificarlas correctamente (ej: punto de inflamación, toxicidad aguda, corrosividad, reactividad al agua, poder oxidante).
+
+e) Proceso de Clasificación:
+
+Determinar Propiedades Peligrosas: Evaluar si la sustancia presenta peligros físicos (explosividad, inflamabilidad, reactividad), peligros para la salud (toxicidad, corrosividad cutánea, carcinogenicidad) o peligros para el medio ambiente (toxicidad acuática).
+
+Asignar Clase/División Principal: La clase que representa el mayor peligro durante el transporte. Ej: Un líquido inflamable muy tóxico sería Clase 3 (peligro principal: inflamabilidad) con un riesgo subsidiario de toxicidad (Clase 6.1).
+
+Asignar Número ONU: Buscar el número único de 4 dígitos asignado a esa sustancia específica o artículo en las listas de la ONU. Es la clave para encontrar todos los requisitos aplicables.
+
+Determinar Grupo de Embalaje (GE): Indica el grado de peligro dentro de una clase:
+
+GE I: Gran Peligro
+
+GE II: Peligro Medio
+
+GE III: Peligro Menor
+
+(No todas las clases tienen grupos de embalaje).
+
+Identificar Riesgos Subsidiarios: Si la sustancia presenta peligros adicionales significativos, se deben indicar todas las clases/divisiones relevantes.
+
+Señalización y Etiquetado
+
+Son señales visuales inmediatas que alertan sobre la presencia y naturaleza del peligro.
+
+Etiquetas de Peligro (en los Bultos):
+
+Forma: Rombo (diamante).
+
+Tamaño: Mínimo 100 x 100 mm (para bultos pequeños pueden ser 74x74mm).
+
+Color y Símbolo: Específicos para cada Clase/División de peligro (ver tabla resumen). Deben ser visibles y resistentes.
+
+Colocación: Deben colocarse en al menos un lado o extremo del bulto, sobre fondo contrastante. Si hay riesgos subsidiarios, se debe colocar también la etiqueta correspondiente junto a la de la clase principal.
+
+Texto: Incluye el número de la clase/división (ej: "3", "4.1", "6.1") en la esquina inferior, y a veces palabras como "INFLAMABLE", "TÓXICO", "CORROSIVO".
+
+Rótulos de Peligro (en Vehículos/Cisternas):
+
+Forma: Igual que las etiquetas (rombo).
+
+Tamaño: Mínimo 250 x 250 mm. Bordes negros al menos 5mm.
+
+Función: Indican la clase de peligro de las MP transportadas en la unidad de transporte (contenedor, cisterna, vehículo). Se colocan en ambos laterales y en la parte trasera del vehículo/cisterna/contenedor.
+
+Paneles Naranja (en Vehículos/Cisternas):
+
+Forma: Rectángulo.
+
+Tamaño: Mínimo 400 x 300 mm. Bordes negros de al menos 15mm.
+
+Parte Superior (Número de Identificación del Peligro - Kemler): Número de 2 o 3 dígitos. El primer dígito indica el peligro principal, el segundo (y tercero) indican peligros subsidiarios. Un 'X' delante indica que la sustancia reacciona peligrosamente con el agua.
+
+Ej: 33 = Líquido inflamable (3), altamente inflamable (3). 583 = Sustancia comburente (5) y corrosiva (8), sin peligro adicional significativo (3).
+
+Parte Inferior (Número ONU): El número ONU de 4 dígitos de la sustancia transportada (para cisternas o vehículos con una única MP) o de la sustancia más peligrosa (para carga diversa).
+
+Colocación: Laterales y parte trasera del vehículo/cisterna/contenedor. Obligatorios para ciertas cantidades y tipos de transporte (especialmente cisternas y grandes cantidades).
+
+Marcado de Bultos:
+
+Nombre de Expedición: El nombre técnico correcto según la lista de la ONU (ej: "ACETONA", no "Disolvente").
+
+Número ONU: Precedido por las letras "UN" (ej: "UN 1090").
+
+Etiquetas de Peligro: Como se describió anteriormente.
+
+Marcas Especiales: Por ejemplo, "ORIENTE ESTE ARRIBA", "SÓLIDO INFLAMABLE, N.E.P." (No Especificado de otra manera), "SUSTANCIA QUE A TEMPERATURA ELEVADA", símbolo de material radiactivo, etc.
+
+Marca de Homologación del Embalaje: Código que indica que el embalaje cumple con los ensayos requeridos (ej: "UN 4G/Y145/S/23/GB/0123").
+
+Compatibilidad y Segregación de Sustancias
+
+Evitar que sustancias peligrosas que pueden reaccionar peligrosamente entre sí (incendio, explosión, generación de gases tóxicos, calor intenso) entren en contacto durante el transporte y almacenamiento temporal.
+
+Principio Básico: Sustancias incompatibles deben mantenerse separadas por una distancia mínima o mediante barreras físicas (paredes estancas al fuego, compartimentos separados). La compatibilidad se determina principalmente por sus Clases de Peligro y propiedades químicas específicas.
+
+Tablas de Segregación: Las normativas (ADR, IMDG, IATA) incluyen tablas detalladas que indican cómo segregar diferentes clases de MP. Estas tablas utilizan códigos:
+
+"O" (No restringida): Pueden transportarse juntas.
+
+"X" (Prohibido): NO pueden transportarse juntas en la misma unidad de transporte (vehículo, contenedor).
+
+"A" (Separadas de...): Requieren separación específica (ej: "A" puede significar "lejos de" o "separadas por al menos una división estanca").
+
+Otros códigos específicos: Para distancias mínimas (ej: 3 metros) o separación vertical/horizontal.
+
+Ejemplos Clave de Incompatibilidad:
+
+Clase 1 (Explosivos) con cualquier fuente de ignición o choque (Clase 2.1, 3, 4.1, 4.2, 4.3, 5.1, 5.2).
+
+Clase 3 (Líquidos Inflamables) / Clase 4.1 (Sólidos Inflamables) con Clase 5.1 (Comburentes) (Riesgo de incendio intenso).
+
+Clase 4.3 (Reactivos al Agua) con Clase 8 (Corrosivos) (muchos corrosivos son acuosos; generan gases inflamables).
+
+Clase 5.1 (Comburentes) con Clase 4.1 (Sólidos Inflamables) / Clase 3 (Líquidos Inflamables) (Alimenta el fuego).
+
+Clase 6.1 (Tóxicos) / Clase 8 (Corrosivos) con Alimentos, Piensos o Materiales de Consumo (Contaminación).
+
+Ácidos Fuertes (Clase 8) con Cianuros (Clase 6.1) (Generan gas cianhídrico extremadamente tóxico).
+
+Ácidos (Clase 8) con Bases (Clase 8) (Reacción violenta, generación de calor).
+
+Consideraciones Adicionales:
+
+Riesgos Subsidiarios: Una sustancia de Clase 8 (Corrosivo) con riesgo subsidiario de Comburente (5.1) debe segregarse como si fuera un comburente respecto a inflamables.
+
+C) Señalización y Etiquetado
+
+El transporte seguro de mercancías peligrosas por carretera esta reglamentado en Sección 8- Transporte terrestre automotor de mercancías peligrosas por carretera del Capitulo 7. Titulo 1. Parte 2. Libro del 2 del Decreto 1079 de 2015 Único del Sector Transporte.
+
+Rotulos( o Rombos) reflectivos, medida 25 cm x 25 cm
+
+d) Compatibilidad y segregación de sustancias
+
+1. Compatibilidad de las Sustancias Químicas:
+
+Esto se refiere a si dos o más sustancias químicas pueden estar cerca la una de la otra sin causar una reacción peligrosa. Una reacción incompatible podría generar:
+
+Fuego o explosión: Algunas sustancias reaccionan violentamente entre sí liberando calor y causando ignición.
+
+Gases tóxicos o inflamables: La mezcla puede producir gases que son peligrosos para la salud o que pueden encenderse fácilmente.
+
+Corrosión: Una sustancia puede atacar el envase de otra o incluso la estructura del vehículo de transporte si hay un derrame.
+
+Aumento de presión: Algunas reacciones pueden generar presión dentro de los contenedores, lo que podría llevar a rupturas.
+
+¿Cómo se determina la compatibilidad?
+
+Clasificación de Riesgos (ADR, IMDG, IATA): Las sustancias químicas se clasifican en diferentes clases de riesgo (explosivos, gases, líquidos inflamables, etc.). Esta clasificación es la base para determinar la compatibilidad.
+
+Tablas de Segregación: Existen tablas estandarizada que indican qué clases de riesgo son incompatibles y no deben transportarse juntas o deben estar separadas por una distancia segura.
+
+Propiedades Químicas: Conocer las propiedades específicas de cada sustancia (punto de inflamación, reactividad con el agua, etc.) es vital.
+
+Fichas de Datos de Seguridad (SDS): Las SDS son un tesoro de información. Ahí se especifica claramente si la sustancia es incompatible con otras y qué precauciones tomar.
+
+Segregación de las Sustancias Químicas:
+
+La segregación es la acción física de separar las sustancias químicas incompatibles durante el transporte para evitar que reaccionen entre sí en caso de un incidente (como un choque o un derrame). La forma de segregar puede variar dependiendo del modo de transporte:
+
+Distancia: Simplemente mantener una distancia mínima entre los productos incompatibles dentro del mismo vehículo o contenedor.
+
+Barreras físicas: Usar divisiones, paredes o compartimentos separados para aislar las sustancias.
+
+Vehículos o contenedores separados: En algunos casos, las sustancias son tan incompatibles que requieren ser transportadas en vehículos o contenedores completamente diferentes.
+
+Almacenamiento en diferentes ubicaciones: En un buque, por ejemplo, pueden requerir ser almacenadas en cubiertas o bodegas distintas.
+
+Factores a considerar para la segregación:
+
+Clase de riesgo: Es el factor principal. Por ejemplo, nunca mezclar un oxidante con un material inflamable.
+
+Grupo de embalaje: Indica el grado de peligrosidad dentro de una clase de riesgo.
+
+Cantidad: Una pequeña cantidad de una sustancia peligrosa puede requerir menos segregación que una gran cantidad.
+
+Tipo de envase y embalaje: Un envase robusto y seguro reduce el riesgo de un derrame y, por lo tanto, puede influir en los requisitos de segregación.
+
+Modo de transporte: Los requisitos de segregación varían si es por carretera (ADR), marítimo (IMDG), aéreo (IATA) o ferroviario (RID). Cada modo tiene sus propias reglas y tablas.
+
+2.COMPORTAMIENTO DE LAS MERCANCÍAS PELIGROSAS DADAS SUS PROPIEDADES, INCOMPATIBILIDADES Y DESCOMPOSICIÓN
+
+El transporte seguro de mercancías peligrosas (MD) depende críticamente de comprender su comportamiento intrínseco, cómo interactúan entre sí y con el entorno, y su tendencia a descomponerse. Este análisis detallado cubre las propiedades físico-químicas relevantes, las incompatibilidades y reacciones peligrosas, y los procesos de descomposición y estabilidad.
+
+a) Propiedades Físico-Químicas Relevantes para el Transporte
+
+Estas propiedades determinan los riesgos primarios y cómo debe manipularse, envasar, almacenar y transportar la sustancia:
+
+Estado Físico (Sólido, Líquido, Gas):
+
+Impacto: Determina los métodos de contención (tanques para líquidos/gases, contenedores para sólidos), riesgos de fuga (gases se dispersan rápido, líquidos fluyen, sólidos pueden derramarse o generar polvos) y potencial de inhalación (gases, polvos). Los gases licuados (GLP, amoníaco) combinan propiedades de líquidos y gases a presión.
+
+Punto de Fusión y Punto de Ebullición:
+
+Impacto: Indican el rango de temperatura en el que la sustancia cambia de estado. Es crucial para el control de temperatura durante el transporte (evitar congelación o evaporación) y para entender si un líquido liberará vapores inflamables o tóxicos a temperatura ambiente.
+
+Presión de Vapor:
+
+Impacto: Mide la tendencia de un líquido o sólido a convertirse en vapor. Alta presión de vapor significa alta volatilidad, aumentando el riesgo de formación de atmósferas inflamables o tóxicas dentro de contenedores o durante fugas. Es vital para el diseño de envases a presión (gases comprimidos, líquidos inflamables) y la clasificación de líquidos inflamables (Clase 3).
+
+Densidad (Líquidos/Gases) y Densidad de Vapor (Gases):
+
+Impacto: La densidad de líquidos (especialmente relativa al agua) indica si flotarán o se hundirán en caso de derrame en agua. La densidad de vapor (relativa al aire) indica si un gas se acumulará en zonas bajas (más denso, como CO2, propano) o se elevará y dispersará (menos denso, como hidrógeno, metano), crucial para el control de emergencias y ventilación.
+
+Solubilidad:
+
+Impacto: La solubilidad en agua u otros solventes afecta el comportamiento en caso de derrame (¿se disuelve, forma emulsiones, flota?), los métodos de limpieza y el potencial de contaminación de aguas. Sustancias insolubles pueden persistir más en el ambiente. También es relevante para incompatibilidades (ver sección b).
+
+Viscosidad (Líquidos):
+
+Impacto: Afecta la fluidez del líquido. Líquidos muy viscosos (como algunos aceites pesados) son menos propensos a fugas rápidas pero más difíciles de bombear y limpiar. Líquidos de baja viscosidad (como solventes) se esparcen rápidamente.
+
+Conductividad Eléctrica (Líquidos):
+
+Impacto: Especialmente crítica para líquidos inflamables. Líquidos con baja conductividad (como hidrocarburos, éteres) pueden acumular carga electrostática durante el trasvase o agitación, generando chispas que pueden encender vapores inflamables. Requieren medidas de puesta a tierra y conexión equipotencial.
+
+pH (Sustancias Acuosas):
+
+Impacto: Indica acidez (pH<7) o basicidad (pH>7). Esencial para identificar riesgos corrosivos (Clase 8) e incompatibilidades con materiales de envase o otras sustancias. Ácidos y bases fuertes pueden corroer metales, dañar tejidos y reaccionar violentamente entre sí.
+
+Límites de Inflamabilidad (LII/LSI):
+
+Impacto: Define el rango de concentración de vapor/gas en aire (%vol) dentro del cual una mezcla puede encenderse. Es fundamental para evaluar el riesgo de incendio/explosión de líquidos inflamables (Clase 3) y gases inflamables (Clase 2.1). Fuera de estos límites, la mezcla es demasiado "pobre" o "rica" para arder.
+
+Punto de Inflamación:
+
+Impacto: La temperatura mínima a la que un líquido libera vapores en cantidad suficiente para formar una mezcla inflamable con el aire cerca de su superficie. Clasifica líquidos inflamables (Clase 3) y es clave para determinar requisitos de almacenamiento y manipulación a diferentes temperaturas ambientales. Un punto de inflamación bajo indica alto riesgo.
+
+Temperatura de Autoignición:
+
+Impacto: La temperatura mínima a la que una sustancia se enciende espontáneamente en aire, sin fuente de ignición externa. Importante para prevenir incendios en ambientes calientes (cercanía a motores, superficies calientes). Sustancias con baja temperatura de autoignición (p. ej., fosfina, éter dietílico) son más peligrosas.
+
+Poder Calorífico:
+
+Impacto: Indica la cantidad de energía liberada durante la combustión completa. Afecta la intensidad y duración potencial de un incendio. Sustancias con alto poder calorífico (como hidrocarburos líquidos) arden con más fuerza.
+
+Reacción con el Agua:
+
+Impacto: Algunas sustancias (metales alcalinos, carburos, cloruros metálicos anhidros, ciertos halógenos) reaccionan violentamente con el agua, generando calor, gases inflamables (hidrógeno) o tóxicos (fosgeno, cloruro de hidrógeno), o sustancias corrosivas. Clave para incompatibilidades y métodos de extinción de incendios (NO usar agua).
+
+b) Incompatibilidad y Reacciones Peligrosas
+
+La incompatibilidad se refiere a la propiedad de ciertas mercancías peligrosas de reaccionar entre sí, con materiales comunes o con el ambiente de forma peligrosa al entrar en contacto. Estas reacciones pueden generar:
+
+Calor (Reacción Exotérmica): Aumento de temperatura que puede llevar a incendio, explosión o descomposición acelerada.
+
+Fuego o Explosión: Ignición espontánea o propagación rápida de llama.
+
+Gases Tóxicos, Inflamables o Corrosivos: Liberación de vapores peligrosos.
+
+Gases a Presión: Generación rápida de gases que pueden romper contenedores.
+
+Sustancias Corrosivas: Formación de ácidos o bases fuertes.
+
+Polimerización Violenta: Reacción descontrolada que genera calor y presión.
+
+Tipos de Incompatibilidades y Ejemplos Clave:
+
+Ácidos Fuertes (Inorgánicos) vs. Bases Fuertes (Álcalis):
+
+Reacción: Neutralización violenta, generación intensa de calor. Ej: Ácido sulfúrico (H2SO4) + Hidróxido de sodio (NaOH) → Agua + Sal (sulfato de sodio) + Calor.
+
+Ácidos Fuertes vs. Cianuros:
+
+Reacción: Generación de gas cianuro de hidrógeno (HCN), altamente tóxico y mortal. Ej: Ácido clorhídrico (HCl) + Cianuro de sodio (NaCN) → Cloruro de sodio + HCN(g).
+
+Ácidos Fuertes vs. Metales (Ciertos):
+
+Reacción: Generación de gas hidrógeno (H2), altamente inflamable. Ej: Ácido clorhídrico (HCl) + Zinc (Zn) → Cloruro de zinc + H2(g). Nota: No todos los metales reaccionan así (el oro no reacciona con HCl).
+
+Oxidantes Fuertes (Clase 5.1) vs. Materiales Combustibles/Reductores (Clase 3, 4.1, 4.2, 4.3):
+
+Reacción: Puede causar ignición espontánea o combustión violenta. Los oxidantes (nitratos, percloratos, peróxidos, halógenos) proporcionan oxígeno. Ej: Nitrato de amonio (oxidante) + Combustible diésel → Explosión potente; Hipoclorito (lejía) + Amoníaco (reductor) → Cloraminas tóxicas.
+
+Oxidantes Fuertes vs. Ácidos (Ciertos):
+
+Reacción: Puede generar gases tóxicos o explosivos. Ej: Cloratos + Ácido sulfúrico concentrado → Dióxido de cloro (ClO2, gas explosivo y tóxico).
+
+Peróxidos Orgánicos (Clase 5.2) vs. Casi Todo:
+
+Reacción: Son inherentemente inestables y muy sensibles al calor, fricción, impacto o contaminación. Reaccionan peligrosamente con muchos compuestos (ácidos, bases, metales, agentes reductores), a menudo con violencia explosiva. Requieren aislamiento extremo.
+
+Sustancias que Reaccionan con el Agua (Clase 4.3) vs. Agua/Humedad:
+
+Reacción: Generación de gases inflamables (H2) o tóxicos (PH3, AsH3), calor y/o sustancias corrosivas. Ej: Sodio (Na) + Agua (H2O) → Hidróxido de sodio + H2(g) + Calor (puede encender el H2); Fosfuro de aluminio + Humedad → Fosfina (PH3, tóxico).
+
+Halógenos (F2, Cl2, Br2 - Clase 2.3/5.1/8) vs. Amoníaco (NH3 - Clase 2.2/8):
+
+Reacción: Formación de haluros de nitrógeno, altamente explosivos. Ej: Cloro (Cl2) + Amoníaco (NH3) → Tricloruro de nitrógeno (NCl3, explosivo).
+
+Incompatibilidad con Materiales de Envase/Construcción:
+
+Reacción: Sustancias corrosivas (ácidos, bases) atacan metales (p. ej., ácidos en envases de hierro), plásticos o gomas. Algunos solventes disuelven ciertos plásticos. Los gases a presión requieren materiales robustos.
+
+c) Descomposición y Estabilidad
+
+La descomposición es el proceso por el cual una sustancia se transforma químicamente en otras sustancias (productos de descomposición), a menudo de manera indeseable y peligrosa.
+
+Causas de Descomposición:
+
+Calor (Térmica): Aumento de temperatura acelera las reacciones químicas. Muchas MD tienen temperaturas críticas por encima de las cuales se descomponen rápidamente. Ej: Peróxido de hidrógeno concentrado (>60%) se descompone violentamente al calentarse.
+
+Contaminación: La presencia de impurezas, trazas de metales, ácidos, bases u otras sustancias incompatibles puede catalizar (acelerar drásticamente) la descomposición. Ej: Trazas de metales pesados catalizan la descomposición explosiva de peróxido de hidrógeno.
+
+Luz (Fotólisis): Algunas sustancias son sensibles a la luz (especialmente UV), que puede romper enlaces químicos. Ej: El cloro gaseoso se descompone lentamente con la luz; algunos peróxidos orgánicos son fotosensibles.
+
+Humedad: El agua puede hidrolizar ciertos compuestos, llevando a descomposición. Ej: El cloruro de tionilo (SOCl2) reacciona violentamente con agua; muchos isocianatos se polimerizan con humedad.
+
+Presión: Cambios bruscos o altas presiones pueden desestabilizar ciertos compuestos o facilitar reacciones.
+
+Mecánica (Fricción, Impacto): La energía mecánica puede iniciar reacciones de descomposición en sustancias sensibles (p. ej., muchos explosivos, peróxidos orgánicos, azidas).
+
+Envejecimiento: Algunas sustancias se descomponen lentamente con el tiempo incluso en condiciones aparentemente estables. Ej: Formación de peróxidos explosivos en éteres (como éter etílico) almacenados por largo tiempo.
+
+Tipos de Descomposición Peligrosa:
+
+Descomposición Explosiva: Liberación súbita de gran cantidad de gas y calor, causando una onda de presión destructiva (detonación o deflagración). Típica de explosivos (Clase 1), peróxidos orgánicos inestables (Clase 5.2) y sustancias que forman peróxidos.
+
+Polimerización Descontrolada: Reacción en cadena donde las moléculas (monómeros) se unen rápidamente formando polímeros de alto peso molecular, liberando calor intenso y gases que pueden causar explosiones o incendios. Ej: Acrilonitrilo, cloruro de vinilo, óxido de etileno. Requieren inhibidores y control de temperatura.
+
+Descomposición con Liberación de Gases Tóxicos/Inflamables: Ej: Cianuros con ácidos liberan HCN; ciertos pesticidas liberan fosfina (PH3); nitratos pueden liberar óxidos de nitrógeno tóxicos.
+
+Descomposición con Generación de Calor: Puede elevar la temperatura hasta causar autoignición de la sustancia o materiales cercanos (especialmente crítico en almacenamiento masivo - "auto-calentamiento").
+
+Formación de Peróxidos: Algunos líquidos orgánicos (éteres, compuestos vinílicos, dienos) forman peróxidos orgánicos inestables y explosivos al reaccionar lentamente con el oxígeno del aire, especialmente bajo luz o al concentrarse por evaporación.
+
+Estabilidad:
+
+Definición: La capacidad de una sustancia para resistir cambios químicos (descomposición) bajo condiciones específicas de almacenamiento y uso.
+
+Factores que Afectan la Estabilidad: Temperatura, luz, presencia de oxígeno, humedad, contaminantes, pureza de la sustancia, concentración, tiempo.
+
+Control de la Estabilidad:
+
+Estabilizadores/Inhibidores: Aditivos químicos añadidos para suprimir reacciones de descomposición (p. ej., hidroquinona en acrílicos, pirógalol en éter).
+
+Control de Temperatura: Mantener por debajo de la temperatura crítica de descomposición (refrigeración, estanques aislados).
+
+Exclusión de Agentes Desestabilizadores: Envases herméticos para excluir aire/humedad, materiales de construcción compatibles, evitar contaminación.
+
+Exclusión de Luz: Envases opacos.
+
+Control de Concentración: Diluir soluciones inestables (si es seguro y permitido).
+
+Rotación de Stock (FIFO): Usar los lotes más antiguos primero para minimizar el tiempo de almacenamiento y riesgo de envejecimiento/formación de peróxidos.
+
+Pruebas Periódicas: Para detectar signos de inestabilidad (cambio de color, turbidez, formación de sólidos, aumento de presión) en sustancias susceptibles.
+
+SECCIÓN 8 DEL CAPÍTULO 7 DEL TÍTULO 1 PARTE 2 LIBRO 2 DEL DECRETO NÚMERO 1079 DE 2015, RESOLUCIÓN NÚMERO 773 DE 2021, O LAS NORMAS QUE LAS MODIFIQUEN O SUSTITUYAN
+
+3.1 Procedimiento para atención inicial de emergencia
+
+La atención inicial de una emergencia en el transporte de sustancias peligrosas es crucial para minimizar los riesgos y contener el incidente. En Colombia, existen normativas y guías que rigen este procedimiento, como el Decreto 1609 de 2002 y la Norma Técnica Colombiana NTC 4532.
+
+A continuación, te presento un procedimiento general para la atención inicial de emergencias en el transporte de sustancias peligrosas:
+
+Identificación y Evaluación Inicial del Incidente:
+
+Identificar la sustancia: Esto es lo primero y lo más importante. Se debe buscar la etiqueta de la sustancia peligrosa, la Tarjeta de Emergencia (NTC 4532), las Hojas de Seguridad (MSDS/SDS) o la Guía de Respuesta en Caso de Emergencia (GRE) que el conductor debe portar. Estos documentos proporcionan información vital sobre el producto, sus riesgos y las acciones iniciales a tomar.
+
+Evaluar el área: Determinar la magnitud del derrame o fuga, si hay fuego, explosión, vapores tóxicos, etc.
+
+Localizar el origen: Identificar el punto exacto de la fuga o derrame si es posible hacerlo de forma segura.
+
+Identificar riesgos: Evaluar los posibles riesgos para personas (conductor, transeúntes, personal de emergencia), el medio ambiente (fuentes de agua, suelo), equipos e infraestructura cercanos.
+
+Anotar todo lo observado: Registrar detalles del incidente para una comunicación efectiva a las autoridades y equipos de emergencia.
+
+Asegurar la Zona y Alertar:
+
+Proteger al personal: Evitar el contacto directo con la sustancia.
+
+Alertar a otros: Informar a compañeros, transeúntes y evitar que se acerquen al área.
+
+Acordonar el área: Establecer un perímetro de seguridad con barreras, señalización, o equipos de emergencia para restringir el acceso. La distancia de seguridad dependerá de la sustancia y el volumen derramado.
+
+Apagar fuentes de ignición: Desconectar equipos eléctricos, apagar motores, y eliminar cualquier posible fuente de chispa o calor si la sustancia es inflamable o combustible.
+
+Disponer de medios de extinción: Tener a mano extintores o medios adecuados para combatir incendios si es necesario.
+
+Notificación a las Autoridades y Entidades de Respuesta:
+
+Comunicación inmediata: Notificar a los números de emergencia designados (empresa de transporte, fabricante/dueño del producto, organismos de socorro locales y nacionales como Bomberos, Defensa Civil, Cruz Roja, Policía, y CISTEMA - Centro de Información de Sustancias Químicas y Emergencias en Colombia).
+
+Proveer información detallada: Suministrar toda la información posible:
+
+Nombre, número de contacto del informante.
+
+Ubicación exacta y naturaleza del incidente (derrame, incendio, fuga, etc.).
+
+Nombre e identificación de la sustancia peligrosa (número UN).
+
+Remitente/expedidor y destinatario.
+
+Tipo y tamaño del contenedor, cantidad de material transportado/liberado.
+
+Condiciones locales (clima, características del terreno, cercanía a escuelas, hospitales, fuentes de agua).
+
+Lesiones o exposiciones conocidas.
+
+Servicios de emergencia locales ya notificados.
+
+Primeras Acciones de Contención y Control (si es seguro hacerlo):
+
+Usar equipo de protección personal (EPP) adecuado: Antes de cualquier acción, asegurarse de contar con el EPP necesario y compatible con la sustancia (trajes encapsulados, respiradores autónomos, guantes, botas, etc.).
+
+Intentar detener la fuga/derrame: Solo si se puede hacer de manera segura y sin riesgo para el personal. Esto podría implicar cerrar válvulas, sellar orificios con materiales adecuados, o colocar el contenedor en una posición que minimice la fuga.
+
+Contener el derrame: Utilizar materiales absorbentes (arenas, mantas, cojines absorbentes) para evitar la propagación del líquido. Se pueden crear diques o barreras con tierra, sacos de arena o materiales absorbentes.
+
+Evitar la contaminación ambiental: Tomar medidas para evitar que la sustancia llegue a desagües, cuerpos de agua o el suelo.
+
+Gestión del Incidente y Espera de Apoyo Especializado:
+
+Seguir las indicaciones de la Guía de Respuesta en Caso de Emergencia (GRE) o la Tarjeta de Emergencia: Estos documentos proporcionan acciones específicas para cada sustancia.
+
+Mantener la calma y seguir los protocolos: La improvisación puede agravar la situación.
+
+Establecer un Puesto de Comando de Incidente (SCI): Si la magnitud del incidente lo requiere, se establecerá un sistema de comando para coordinar la respuesta.
+
+Esperar la llegada de equipos especializados: Los bomberos, equipos de materiales peligrosos (HAZMAT) y otras agencias de respuesta están capacitados y equipados para manejar estas situaciones de forma segura.
+
+Elementos Clave en Colombia:
+
+Tarjetas de Emergencia (NTC 4532): Son obligatorias para el transporte de mercancías peligrosas y deben estar a bordo del vehículo. Contienen información vital sobre el producto, peligros, primeros auxilios, medidas en caso de incendio y derrame, y EPP.
+
+Hojas de Seguridad (MSDS/SDS): Documentos más detallados que provee el fabricante con información exhaustiva sobre la sustancia.
+
+Plan de Transporte: El remitente debe elaborar y entregar al conductor un plan de transporte que incluya la ruta, horas, y una lista de teléfonos de emergencia (empresa, fabricante, destinatario, comités regionales y locales para atención de emergencias).
+
+Equipamiento básico del vehículo: Los vehículos que transportan mercancías peligrosas deben contar con un extintor, equipo de protección personal básico para el conductor, y equipos para la recolección y limpieza de derrames.
+
+CISTEMA: Es un centro de información y asesoramiento en emergencias químicas en Colombia, al que se puede contactar en caso de un incidente.
+
+3.2 Procedimiento de Coordinación con Autoridades y Organismos de Socorro en Emergencias de Sustancias Peligrosas
+
+Activación y Notificación Inicial
+
+Primer Respondiente (Conductor/Personal de la Empresa):
+
+Identificación inmediata: Tan pronto como se detecte la emergencia (derrame, fuga, incendio), el primer respondiente debe identificar la sustancia, la magnitud y los riesgos iniciales, como te expliqué antes.
+
+Prioridad: ¡Salvaguardar la vida! Primero la propia y luego la de los demás, manteniendo una distancia segura.
+
+Comunicación Urgente: La primera llamada es crucial. Se debe contactar de inmediato a:
+
+Líneas de emergencia nacionales/locales: Bomberos (119), Policía Nacional (112 o 123), Cruz Roja (132), Defensa Civil (144).
+
+Centro de Información de Sustancias Químicas y Emergencias (CISTEMA): ¡Este es clave para sustancias peligrosas! Ellos brindan asesoría técnica inmediata.
+
+Empresa transportadora y fabricante/dueño de la sustancia: Deben ser informados para que activen sus protocolos internos.
+
+Información Esencial: En esta primera llamada, hay que dar la mayor cantidad de detalles posibles:
+
+Ubicación exacta (con puntos de referencia si es posible,).
+
+Tipo de emergencia (derrame, fuga, incendio, explosión).
+
+Sustancia peligrosa involucrada (si se conoce el nombre o número UN).
+
+Tamaño del contenedor y cantidad estimada de material.
+
+Riesgos visibles (humo, vapores, personas afectadas).
+
+Datos de contacto de quien reporta.
+
+Establecimiento del Mando y Control del Incidente
+
+Llegada de Autoridades: Cuando llegan los Bomberos (que suelen ser los primeros en responder a materiales peligrosos, especialmente si hay fuego o riesgo de ello), la Policía o la Defensa Civil, ellos asumirán el mando del incidente.
+
+Comando Unificado: En Colombia, se suele implementar el Sistema Comando de Incidentes (SCI). Esto significa que habrá un Comandante del Incidente (usualmente un oficial de Bomberos o la entidad con mayor experticia en el tipo de riesgo predominante) que coordinará a todos los organismos.
+
+Roles Claros:
+
+Bomberos: Especialistas en contención, extinción de incendios, rescate y mitigación de derrames químicos. Son el pilar técnico en HAZMAT (Materiales Peligrosos).
+
+Policía Nacional: Asegura el perímetro, controla el tráfico, desvía rutas, garantiza la seguridad pública y apoya en la evacuación si es necesaria.
+
+Cruz Roja y Defensa Civil: Apoyan en primeros auxilios, atención a heridos, evacuación de población y gestión de albergues temporales si la situación lo amerita.
+
+CISTEMA: Brinda asesoría técnica remota sobre la sustancia, protocolos de seguridad y primeros auxilios específicos.
+
+Empresa Transportadora/Fabricante: Provee información técnica detallada de la sustancia (Hojas de Seguridad, planes de emergencia), envía personal técnico si es necesario y coordina la disposición final de los residuos.
+
+Comunicación y Flujo de Información
+
+Puesto de Mando Unificado (PMU): Se establecerá un lugar seguro y visible donde los líderes de cada institución se reunirán para planificar la respuesta.
+
+Información Continua: El primer respondiente (conductor/personal de la empresa) debe proporcionar toda la información disponible al Comandante del Incidente y al personal técnico. ¡No ocultes nada! Cada detalle cuenta.
+
+Actualizaciones Constantes: El Comandante del Incidente mantendrá informados a todos los equipos sobre la evolución de la emergencia, las acciones tomadas y los nuevos riesgos identificados.
+
+Vocería Única: Para evitar confusiones, se designará una sola persona (un vocero oficial, generalmente de la entidad que lidera el SCI) para comunicar la información a los medios de comunicación y al público.
+
+Ejecución de Acciones y Recursos
+
+Valoración HAZMAT: Los equipos especializados (generalmente de Bomberos con entrenamiento HAZMAT) evaluarán la situación in situ con equipos de detección para determinar la sustancia, su concentración y la zona de afectación.
+
+Definición de Zonas de Seguridad: Se establecerán zonas de aislamiento (caliente, tibia y fría) para garantizar la seguridad de los intervinientes y el público. La Policía es fundamental en esto.
+
+Estrategias de Contención y Mitigación: Se implementarán las acciones más adecuadas (contención del derrame, dispersión de vapores, extinción de incendios) siguiendo los protocolos y la Guía de Respuesta en Caso de Emergencia (GRE).
+
+Solicitud de Apoyo: Si la magnitud de la emergencia supera la capacidad de respuesta local, el Comandante del Incidente solicitará apoyo a niveles superiores (departamental, nacional) o a empresas especializadas.
+
+Post-Emergencia y Recuperación
+
+Evaluación de Daños: Una vez controlada la emergencia, se realizará una evaluación de los daños a personas, bienes y medio ambiente.
+
+Remoción y Disposición: La empresa responsable de la sustancia coordinará la recolección, neutralización y disposición final segura de los residuos peligrosos, bajo la supervisión de las autoridades ambientales (ejemplo Cormacarena en el Meta).
+
+Investigación: Las autoridades competentes (Policía, Fiscalía si hay afectaciones graves) realizarán la investigación para determinar las causas del incidente.
+
+Lecciones Aprendidas: Es crucial realizar un análisis post-incidente para identificar fortalezas y debilidades en la respuesta y mejorar los planes de emergencia.
+
+3.3 Manejo de derrame, fugas incendios y exposición
+
+Un incidente es cualquier evento que pudo haber causado (o causó) daño a personas, propiedad o al medio ambiente. Esto incluye:
+
+Derrames o fugas: De cualquier magnitud, incluso si fueron pequeños y controlados.
+
+Conatos de incendio o incendios: Relacionados con la sustancia peligrosa.
+
+Exposiciones: Contacto de personas con la sustancia (inhalación, piel, ingestión).
+
+Accidentes de tránsito: Involucrando el vehículo que transporta la sustancia.
+
+Daños a contenedores o embalajes: Que pudieran haber llevado a una liberación.
+
+Incumplimiento de procedimientos: Que pongan en riesgo la seguridad.
+
+Se debe reportar SIEMPRE, sin importar la magnitud. Cada incidente es una oportunidad de aprendizaje.
+
+Antes de un Derrame (Preparación y Prevención)
+
+Esta fase es clave para reducir la probabilidad de un derrame y asegurar que, si ocurre, estemos listos para responder.
+
+Identificación y Evaluación de Riesgos:
+
+Conoce tus Sustancias: Ten un inventario de todas las sustancias químicas y peligrosas que manejas, mi cielo. Investiga sus propiedades (inflamabilidad, corrosividad, toxicidad, reactividad) consultando sus Hojas de Datos de Seguridad (HDS o MSDS). Presta especial atención a la ubicación y cantidad almacenada.
+
+Puntos Críticos: Identifica dónde son más probables los derrames: áreas de almacenamiento, zonas de carga y descarga, equipos con tuberías o válvulas, y áreas de producción.
+
+Evalúa el Entorno: Considera las cercanías: ¿hay desagües, cuerpos de agua (como los ríos cerca de Villavicencio), alcantarillas, o áreas vulnerables al suelo?
+
+Planificación y Documentación:
+
+Procedimientos de Alarma: Cómo se notifica un derrame y a quién.
+
+Roles y Responsabilidades: Quién hace qué, desde el primer respondedor hasta los equipos de limpieza.
+
+Zonas de Seguridad: Establecimiento de perímetros seguros.
+
+Ubicación de Equipos: Dónde están los kits de derrame, EPP, extintores.
+
+Contactos de Emergencia: Números de bomberos, ambulancia, autoridades ambientales (como Cormacarena aquí en Meta), especialistas en residuos peligrosos.
+
+Señalización y Delimitación: Señaliza claramente las áreas de almacenamiento de químicos y las rutas de evacuación.
+
+Procedimientos de Almacenamiento Seguro: Almacena los químicos en recipientes adecuados, en áreas bien ventiladas, con diques de contención y lejos de fuentes de ignición o incompatibles.
+
+Adquisición y Mantenimiento de Equipos:
+
+Kits de Control de Derrames: Asegúrate de tener kits de derrame estratégicamente ubicados y accesibles. Estos deben contener:
+
+Materiales Absorbentes: Granulados, almohadillas, calcetines absorbentes.
+
+Barreras de Contención: Barreras, barreras inflables o sacos de arena para evitar la dispersión.
+
+Herramientas Seguras: Palas, escobas (no metálicas para inflamables), espátulas.
+
+Contenedores: Tambores o bolsas para la disposición temporal de los residuos contaminados.
+
+Obturadores de Alcantarillas: Para evitar que el derrame llegue a los desagües.
+
+Equipo de Protección Personal (EPP): ¡Es vital, mi vida! Disponer de EPP adecuado para cada sustancia:
+
+Guantes resistentes a químicos.
+
+Gafas de seguridad o caretas.
+
+Respiradores o equipos de respiración autónoma (SCBA) si hay vapores tóxicos.
+
+Trajes de protección química (dependiendo del nivel de riesgo).
+
+Botas de seguridad.
+
+Equipos de Comunicación: Radios o teléfonos para alertar rápidamente.
+
+Capacitación y Simulacros:
+
+Entrenamiento del Personal: Capacita a todo el personal en:
+
+Cómo identificar un derrame y evaluar el riesgo inicial.
+
+Cómo usar el EPP.
+
+Uso de los kits de derrame.
+
+Procedimientos de evacuación.
+
+Primeros auxilios básicos.
+
+Conocimiento de las HDS.
+
+Simulacros Periódicos: Realiza simulacros de derrames con regularidad para practicar el plan, identificar fallas y mejorar la respuesta del equipo.
+
+Durante un Derrame (Respuesta Inmediata)
+
+Aquí es donde el plan cobra vida, mi cielo. La rapidez y la seguridad son fundamentales.
+
+Seguridad Personal Primero (Evaluar y Proteger):
+
+¡Mantén la Calma, Un derrame puede ser estresante, ¡pero la calma ayuda a tomar mejores decisiones!
+
+Evaluación Rápida: ¿Es un derrame pequeño y controlable? ¿O es un derrame grande y peligroso? Si es un derrame grande, explosivo, o de una sustancia muy tóxica/inflamable, lo primero es evacuar a todo el personal no capacitado o sin el EPP adecuado.
+
+Usa el EPP Correcto: ¡No te acerques al derrame sin el EPP adecuado!
+
+Si es Seguro y Pequeño: Si el derrame es pequeño y no presenta un riesgo inmediato de inhalación o incendio, el personal capacitado y con EPP puede intentar contenerlo.
+
+Activación de la Alarma y Notificación:
+
+Alerta Inmediata: Activa la alarma de emergencia y notifica a la brigada de emergencia interna y a los supervisores.
+
+Llamada a Emergencias Externas: Dependiendo de la magnitud y peligrosidad del derrame, llama inmediatamente a los bomberos, ambulancia y autoridades ambientales. Proporciona la mayor cantidad de detalles posibles: ubicación exacta (¡estamos en Villavicencio!), tipo de sustancia, cantidad estimada, si hay heridos.
+
+Contención y Control del Derrame:
+
+Detén la Fuente (Si es Seguro): Si la fuga proviene de un contenedor o tubería, intenta detenerla cerrando una válvula, sellando una grieta o volteando el recipiente, siempre y cuando sea seguro y tengas el equipo adecuado.
+
+Contén la Propagación:
+
+Crear Barreras: Utiliza calcetines absorbentes o diques para evitar que el derrame se extienda.
+
+Protege Desagües: ¡Usa obturadores de alcantarilla o barreras para que el derrame no llegue a los desagües, mi vida! Esto es crítico para proteger el medio ambiente.
+
+Direcciona el Flujo: Si el derrame es líquido, intenta dirigirlo hacia una zona donde pueda ser contenido más fácilmente.
+
+Absorción: Una vez contenido, utiliza materiales absorbentes (granulado, almohadillas) para recoger el líquido. Trabaja desde los bordes hacia el centro.
+
+Ventilación: Si es seguro, abre puertas y ventanas para ventilar el área y dispersar los vapores, especialmente si son inflamables o tóxicos.
+
+NO USAR AGUA: A menos que sepas exactamente cómo reacciona la sustancia. El agua puede reaccionar peligrosamente con algunos químicos o extender el derrame.
+
+Aislamiento del Área:
+
+Perímetro de Seguridad: Establece un perímetro de seguridad alrededor del derrame para evitar que personal no autorizado o sin protección ingrese a la zona. Usa cintas de peligro.
+
+Desviar Tráfico: Si el derrame afecta una vía, desvía el tráfico.
+
+Primeros Auxilios:
+
+Si hay personas expuestas al químico, retíralas inmediatamente del área contaminada.
+
+Quita la ropa contaminada y lava la piel y los ojos con abundante agua.
+
+Administra primeros auxilios según la HDS de la sustancia y busca atención médica profesional de inmediato.
+
+Después de un Derrame (Recuperación y Aprendizaje)
+
+Esta fase se enfoca en limpiar, evaluar los daños y, lo más importante, aprender de la experiencia para evitar futuros incidentes.
+
+Aseguramiento y Limpieza del Área:
+
+Confirmación de Seguridad: No permitas el reingreso al área hasta que las autoridades (bomberos, especialistas) confirmen que es completamente segura.
+
+Recolección de Residuos: Recoge cuidadosamente todos los materiales contaminados (absorbentes, EPP usado, tierra contaminada, etc.) y colócalos en recipientes adecuados y etiquetados como residuos peligrosos.
+
+Descontaminación: Limpia y descontamina a fondo el área afectada, las herramientas y cualquier equipo que haya estado en contacto con la sustancia.
+
+Disposición Final: Coordina con empresas especializadas la correcta disposición final de los residuos peligrosos, cumpliendo con toda la normativa ambiental vigente.
+
+Investigación del Incidente:
+
+Causa Raíz: Investiga a fondo qué causó el derrame. ¿Fue un error humano? ¿Falla de equipo? ¿Falta de mantenimiento? ¿Un almacenamiento inadecuado?
+
+Evaluación de la Respuesta: ¿Qué tan bien funcionó el plan de emergencia? ¿La brigada actuó correctamente? ¿Hubo demoras? ¿Faltó equipo?
+
+Daños y Consecuencias: Evalúa el impacto total: daños a la propiedad, lesiones a personas, impacto ambiental (suelo, agua, aire), costos de limpieza, etc.
+
+Medidas Correctivas y Preventivas:
+
+Actualización del Plan: Modifica y mejora tu plan de respuesta a derrames basándote en lo aprendido.
+
+Capacitación de Refuerzo: Realiza entrenamientos adicionales para abordar las debilidades identificadas.
+
+Mejoras en Infraestructura: Implementa medidas para prevenir futuros derrames: nuevos diques, mejoras en tuberías, mantenimiento preventivo de equipos.
+
+Cambios en Procedimientos: Ajusta los procedimientos de manipulación, almacenamiento o transporte si es necesario.
+
+Comunicación Interna: Informa a todo el personal sobre el incidente, sus causas y las medidas implementadas para prevenir su repetición. Fomenta la cultura de seguridad, mi vida.
+
+Monitoreo y Seguimiento:
+
+Si hubo un impacto ambiental, realiza monitoreos periódicos del suelo y/o agua para asegurar que la contaminación ha sido efectivamente controlada y que no hay riesgos residuales.
+
+4 Reporte de Incidente
+
+El reporte de incidentes es el proceso formal de documentar cualquier evento no deseado que involucre sustancias peligrosas, ya sea un derrame, una fuga, un conato de incendio, una exposición o un accidente mayor. Su objetivo principal es analizar lo ocurrido para identificar las causas raíz y tomar acciones correctivas y preventivas.
+
+La importancia del reporte:
+
+Identificación de riesgos: Nos permite identificar qué sustancias son las que más incidentes causan, dónde y cómo.
+
+Prevención: Con base en los reportes, podemos implementar medidas preventivas más efectivas para evitar futuros incidentes.
+
+Cumplimiento normativo: Es fundamental para cumplir con las regulaciones locales e internacionales sobre manejo de sustancias peligrosas.
+
+Mejora continua: Cada reporte es una oportunidad para aprender y mejorar nuestros protocolos de seguridad.
+
+¿Qué es un Incidente y Cuándo se Debe Reportar?
+
+Un incidente es cualquier evento que pudo haber causado (o causó) daño a personas, propiedad o al medio ambiente. Esto incluye:
+
+Derrames o fugas: De cualquier magnitud, incluso si fueron pequeños y controlados.
+
+Conatos de incendio o incendios: Relacionados con la sustancia peligrosa.
+
+Exposiciones: Contacto de personas con la sustancia (inhalación, piel, ingestión).
+
+Accidentes de tránsito: Involucrando el vehículo que transporta la sustancia.
+
+Daños a contenedores o embalajes: Que pudieran haber llevado a una liberación.
+
+Incumplimiento de procedimientos: Que pongan en riesgo la seguridad.
+
+Se debe reportar SIEMPRE, sin importar la magnitud. Cada incidente es una oportunidad de aprendizaje.
+
+¿Quiénes Deben Reportar y a Quién?
+
+Responsables directos: El personal que estuvo involucrado o presenció el incidente (operadores, conductores, personal de carga/descarga).
+
+Supervisores y gerencia: Son responsables de asegurar que los reportes se realicen correctamente y que se gestionen las acciones correctivas.
+
+Autoridades externas: Dependiendo de la magnitud y tipo de incidente, se debe notificar a:
+
+Autoridades de tránsito y transporte: Para accidentes viales.
+
+Bomberos y Defensa Civil: En caso de emergencias que requieran su intervención.
+
+Autoridades ambientales (ej. ANLA, Corporaciones Autónomas Regionales en Colombia): Para derrames con impacto ambiental.
+
+Autoridades de salud (ej. ARL en Colombia): En caso de lesiones o exposiciones a trabajadores.
+
+Elementos clave de un buen reporte.
+
+Fecha y hora: Exactas del incidente, mi vida.
+
+Ubicación: Detallada del lugar donde ocurrió el incidente.
+
+Sustancia involucrada: Nombre exacto, cantidad aproximada y estado (líquido, sólido, gaseoso).
+
+Descripción del incidente: Qué pasó, cómo pasó y por qué, tan detallado como sea posible.
+
+Personas afectadas: Quiénes estuvieron involucradas (empleados, terceros), si hubo lesiones o exposiciones y su gravedad.
+
+Acciones tomadas: Medidas iniciales de contención, primeros auxilios, notificación a emergencias.
+
+Testigos: Nombres y datos de contacto de quienes presenciaron el hecho.
+
+Daños: A la propiedad o al medio ambiente.
+
+Causa raíz (si es conocida): ¿Fue un error humano, una falla de equipo, falta de capacitación?
+
+Recomendaciones: Qué se puede hacer para evitar que vuelva a suceder.
+
+Proceso de reporte:
+
+Inmediatez: Es crucial reportar el incidente tan pronto como sea posible, para poder actuar rápidamente.
+
+Formato estandarizado: Usar un formulario o sistema preestablecido para asegurar que se recopile toda la información necesaria.
+
+Cadena de mando: Quién debe ser notificado y en qué orden.
+
+Investigación: Los incidentes más graves pueden requerir una investigación más profunda para determinar la causa raíz y las lecciones aprendidas.
+
+4. Retos comunes:
+
+Falta de capacitación: Que el personal no sepa cómo o cuándo reportar.
+
+Miedo a represalias: Que los empleados no reporten por temor a ser culpados.
+
+Falta de recursos: No tener los medios adecuados para un reporte efectivo.
+
+Datos incompletos: Reportes que carecen de información crucial.
+
+La Importancia del Análisis Post-Incidente:
+
+El reporte es solo el primer paso. Lo crucial es el análisis del incidente. Un equipo multidisciplinario debe revisar el reporte para:
+
+Identificar la causa raíz: Más allá de la causa aparente, ¿cuál fue el origen del problema?
+
+Determinar las fallas en los controles existentes: ¿Por qué no se previno el incidente?
+
+Desarrollar acciones correctivas: Eliminar o controlar la causa raíz.
+
+Desarrollar acciones preventivas: Implementar nuevas medidas para evitar que se repita.
+
+Actualizar procedimientos, capacitaciones y equipos: Basado en las lecciones aprendidas.
+
+Evaluar la eficacia de las medidas tomadas.
+
+5.MANEJO E INTERPRETACION DE HOJAS DE SEGURIDAD/ FICHAS DE DATOS DE SEGURIDAD Y/O TARJETAS DE EMERGENCIA
+
+SECCIÓN 8 DEL CAPÍTULO 7 DEL TÍTULO 1 PARTE 2 LIBRO 2 DEL DECRETO NÚMERO 1079 DE 2015, DECRETO NÚMERO 1496 DE 2018. RESOLUCIÓN NÚMERO 773 DE 2021, O LAS NORMAS QUE LAS MODIFIQUEN O SUSTITUYAN
+
+El manejo e interpretación de las Hojas de Seguridad, Fichas de Datos de Seguridad (FDS) y Tarjetas de Emergencia son elementos fundamentales en la gestión de productos químicos y sustancias peligrosas. Estos documentos proporcionan información crucial sobre los riesgos y medidas de seguridad necesarias para el manejo de estos materiales. A continuación, se presenta un desarrollo detallado sobre cada uno de estos documentos.
+
+Ficha de Datos de Seguridad (FDS)
+
+Las Fichas de Datos de Seguridad son documentos que contienen información técnica y relevante sobre una sustancia química. Están estandarizadas internacionalmente, principalmente por el Sistema Globalmente Armonizado (GHS), y deben ser proporcionadas por los proveedores de productos químicos.
+
+Hojas de Datos de Seguridad (SDS / MSDS)
+
+Las conocíamos como MSDS (Material Safety Data Sheet) y ahora, bajo el Sistema Globalmente Armonizado (SGA o GHS), se les llama SDS (Safety Data Sheet). Es importante saber esto porque las SDS tienen un formato estandarizado de 16 secciones que facilita la comprensión global.
+
+¿Qué son? Son documentos extensos y detallados que proporcionan información completa sobre un producto químico, sus peligros, cómo almacenarlo, manejarlo, y qué hacer en caso de emergencia. Son la fuente principal de información para empleadores y trabajadores.
+
+Una FDS generalmente se organiza en 16 secciones:
+
+1. Identificación del producto y de la empresa: Nombre del producto, uso recomendado, datos del proveedor, y contacto en caso de emergencia.2. Identificación de peligros: Clasificación del producto, pictogramas de peligro, palabras de advertencia y frases de riesgo.
+
+3. Composición/Información sobre los componentes: Ingredientes peligrosos, concentración, y número CAS (Chemical Abstracts Service).
+
+4.Primeros auxilios: Medidas a seguir en caso de exposición (inhalación, contacto con la piel u ojos, ingestión).
+
+5. Medidas de lucha contra incendios: Medios de extinción adecuados y peligros específicos de combustión.
+
+6. Medidas en caso de vertido accidental: Procedimientos para contener y limpiar derrames, equipo de protección necesario.
+
+7. Manipulación y almacenamiento: Recomendaciones para el manejo seguro, condiciones de almacenamiento y incompatibilidades.8. Controles de exposición/protección individual: Límites de exposición ocupacional, medidas de ingeniería, y equipo de protección personal necesario.9. Propiedades físicas y químicas: Información sobre apariencia, olor, punto de ebullición, densidad, solubilidad, etc.10. Estabilidad y reactividad: Información sobre condiciones a evitar, materiales incompatibles y productos de descomposición peligrosos.11. Información toxicológica: Datos sobre efectos agudos y crónicos de la exposición.12. Información ecológica: Impactos ambientales potenciales y comportamiento en el medio ambiente.
+
+13.Consideraciones sobre eliminación: Métodos recomendados para la eliminación segura de residuos.14. Información del transporte: Clasificación del producto para el transporte, números ONU y riesgos específicos.
+
+15. Información reglamentaria: Normativas relevantes que se aplican al producto.16. Otra información: Información adicional que pueda ser importante, como fechas de revisión o actualizaciones.
+
+Manejo e Implementación:
+
+Disponibilidad: Todas las SDS deben estar fácilmente accesibles para los trabajadores que manejan las sustancias, preferiblemente en el lugar de trabajo y en el idioma local. Pueden ser en formato físico (carpetas) o digital (en una intranet, base de datos).
+
+Capacitación: Es fundamental capacitar a los trabajadores sobre cómo leer, comprender e interpretar la información de las SDS, especialmente las secciones clave como peligros, primeros auxilios, manipulación y EPP.
+
+Integración en Programas de Seguridad: Las SDS deben ser el pilar de los programas de comunicación de peligros, gestión de riesgos químicos y preparación para emergencias.
+
+Actualización: Las SDS deben estar actualizadas. Los proveedores tienen la obligación de proporcionar versiones actualizadas si hay cambios en la composición o los peligros.
+
+Evaluación de Riesgos: La información de la SDS es esencial para realizar evaluaciones de riesgos detalladas de cada sustancia.
+
+2. Tarjetas de Emergencia
+
+¿Qué son? Son documentos cortos y fáciles de interpretar que proporcionan información esencial para la respuesta inmediata ante un incidente (derrame, incendio, exposición) durante el transporte de una sustancia peligrosa. Están diseñadas para ser usadas por personal de emergencia (bomberos, policía, etc.). En Colombia, son conocidas como Tarjetas de Emergencia o Tarjeta de Instrucciones de Emergencia.
+
+Las Tarjetas de Emergencia son documentos diseñados para proporcionar información rápida en situaciones de emergencia relacionadas con productos químicos. Son especialmente útiles en caso de accidentes durante el transporte de mercancías peligrosas.
+
+Contenido de una Tarjeta de Emergencia
+
+1. Número UN: Indica la clasificación internacional del material.2. Pictogramas de Peligro: Gráficos que indican los riesgos asociados con la sustancia.3. Información sobre Primeros Auxilios: Instrucciones sobre qué hacer en caso de exposición.4.Medidas de Lucha Contra Incendios: Métodos recomendados para apagar incendios relacionados con la sustancia.
+
+5. Procedimientos en caso de Vertido: Instrucciones sobre cómo manejar un derrame del material.
+
+6. Información sobre Transporte: Datos sobre la forma y condiciones de transporte recomendadas.
+
+Uso de las Tarjetas de Emergencia- Accesibilidad: Las tarjetas de emergencia deben estar fácilmente accesibles en lugares donde se manipulan o transportan productos peligrosos.- Entrenamiento: Al igual que con las FDS, es esencial que los trabajadores reciban formación sobre cómo utilizar las tarjetas de emergencia eficazmente.- Situaciones de Emergencia: En caso de un accidente.
+
+Contenido Clave (según la NTC 4532 en Colombia):
+
+Identificación del producto: Nombre comercial, número ONU.
+
+Identificación de la empresa transportadora y remitente.
+
+Peligros principales: Riesgos para la salud, inflamabilidad, reactividad.
+
+Medidas de control de incendios: Agentes extintores adecuados e inadecuados.
+
+Medidas de control de derrames: Contención, limpieza.
+
+Primeros auxilios: Medidas inmediatas en caso de contacto o inhalación.
+
+Protección personal: EPP mínimo necesario para la respuesta.
+
+Teléfonos de emergencia.
+
+Manejo e Implementación:
+
+Obligatoriedad: Son obligatorias para el transporte de mercancías peligrosas. El vehículo debe llevarlas y estar accesibles para el conductor.
+
+Claridad y Concisión: Deben ser fáciles de leer y entender, incluso bajo estrés, con lenguaje claro y pictogramas.
+
+Capacitación: Los conductores y el personal de respuesta a emergencias deben estar capacitados en su uso.
+
+Coordinación: La información de la tarjeta de emergencia debe ser coherente con la SDS del producto.
+
+Integración General del Manejo:
+
+Para una implementación exitosa, mi amor, se requiere un enfoque integral que incluya:
+
+Inventario de Sustancias Químicas: Un listado actualizado de todas las sustancias en uso.
+
+Adquisición de SDS: Asegurarse de recibir la SDS de cada producto químico de los proveedores y que estén en español.
+
+Sistema de Gestión: Implementar un sistema (físico o digital) para organizar, almacenar y mantener accesibles las SDS/fichas.
+
+Evaluación de Riesgos: Utilizar la información de las SDS para identificar y evaluar los riesgos químicos.
+
+Diseño de Procedimientos de Trabajo Seguro (PTS): Basar los PTS en la información de las SDS.
+
+Selección de EPP: Asegurarse de que el EPP sea el adecuado según las recomendaciones de la SDS.
+
+Planes de Emergencia: Desarrollar planes de respuesta a emergencias (derrames, incendios, exposiciones) que se alineen con la información de las SDS y tarjetas de emergencia.
+
+Capacitación Continua: Educar a todo el personal involucrado (desde la gerencia hasta los operadores) sobre la importancia y el uso de estos documentos.
+
+Auditorías y Revisiones: Realizar revisiones periódicas para asegurar que las SDS y las tarjetas estén actualizadas y se estén utilizando correctamente.

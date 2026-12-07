@@ -1,0 +1,191 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO 1\Normativa de SST.txt
+========================================================================
+
+
+
+
+Seguridad y Salud en el Trabajo: Un Compromiso Integral
+
+Esta presentación aborda la normativa aplicable en Seguridad y Salud en el Trabajo (SST), un pilar fundamental para la protección de los trabajadores en Colombia. Exploraremos qué es el Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST), sus objetivos, ventajas y los principios clave que lo rigen.
+Además, profundizaremos en la identificación, análisis y tratamiento de peligros, con un enfoque especial en el transporte de químicos, y la preparación ante emergencias.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+El Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST)
+
+1  Definición:
+Proceso lógico y por etapas, basado en la mejora continua, para anticipar, reconocer, evaluar y controlar riesgos laborales.
+
+2  Alcance:
+Aplica a todos los empleadores públicos y privados, trabajadores dependientes e independientes, y diversas organizaciones.
+
+3  Marco Legal:
+Determinado mediante el Decreto 1072 de 2015, Libro 2, Parte 2, Título 4,Capítulo 6.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+Ventajas y Objetivos del SG-SST
+
+
+
+Objetivo General:
+
+Facilitar la implementación del SG-SST, asegurando el cumplimiento de normas mínimas para proteger la integridad del personal. Esto incluye identificar prácticas, procesos y situaciones peligrosas, y acciones de intervención en riesgos propios de la actividad económica.
+
+Ventajas del SG-SST:
+•  Mejora del ambiente de trabajo y calidad de vida laboral.
+•  Disminución del ausentismo por enfermedad.
+•  Reducción de accidentalidad y mortalidad laboral.
+•  Aumento de la productividad.
+•  Cumplimiento efectivo de normas y procedimientos.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Definiciones Clave en SST
+
+
+Peligro:
+Fuente, situación o acto con potencial de causar daño. Ej: Cilindro de gas inflamable, carretera en mal estado.
+
+Riesgo:
+Combinación de probabilidad y severidad de un evento peligroso. Ej: Riesgo de incendio al transportar líquidos inflamables.
+
+Incidente de Trabajo:
+Suceso con potencial de accidente, sin lesiones o daños. Ej: Frenazo brusco que casi causa caída de contenedor.
+
+Accidente de Trabajo:
+Suceso repentino que produce lesión, invalidez o muerte. Ej: Trabajador resbala al cargar un bidón.
+
+Enfermedad Laboral:
+Contraída por exposición a factores de riesgo laboral. Ej: Dermatitis por contacto prolongado con irritantes.
+
+Condición Insegura:
+Característica física del ambiente que puede causar accidente. Ej: Contenedores sin etiquetar.
+
+Acto Inseguro:
+Acción o comportamiento que puede causar accidente. Ej: No usar EPP, fumar cerca de inflamables.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Principios Clave de la SST y su Importancia Estratégica:
+
+Prevención:
+Evitar accidentes y enfermedades es más efectivo y económico que curar.
+
+Protección:
+Asegurar condiciones y herramientas para proteger al trabajador de riesgos residuales.
+
+Responsabilidad Compartida:
+La SST es tarea de todos: empleador, trabajadores, contratistas, etc.
+
+Participación:
+Involucrar a los trabajadores en la identificación de peligros y diseño de controles.
+
+Mejora Continua:
+La SST es un viaje constante de optimización y aprendizaje.
+
+La SST tiene un impacto estratégico significativo: previene lesiones y muertes (impacto humano), asegura el cumplimiento legal, reduce costos por accidentes (impacto económico), mejora la imagen empresarial (impacto reputacional) y previene la contaminación (impacto ambiental).
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+El Ciclo PHVA Aplicado a la SST
+
+Planificar (P):
+Establecer objetivos del SG-SST, recursos y procesos. Ej: Identificar peligros de nuevas rutas.
+
+Hacer (H):
+Implementar procesos planificados. Ej: Realizar inspecciones pre-operacionales.
+
+Actuar (A):
+Tomar acciones para mejorar continuamente. Ej: Modificar procedimiento tras un incidente.
+
+Verificar (V):
+Seguimiento y medición de procesos y resultados. Ej: Monitorear uso de EPP.
+
+
+La alta dirección y gerencia son responsables del liderazgo, asignación de recursos, definición de la política de SST y garantizar la implementación, mantenimiento y mejora continua del SG-SST.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Identificación de Peligros
+
+Inspecciones:
+Revisar físicamente áreas de trabajo para detectar peligros.
+
+Revisión Documental:
+Evaluar informes de incidentes, registros de salud y seguridad.
+
+Entrevistas y Encuestas:
+Obtener información de trabajadores y supervisores.
+
+Análisis de Tareas:
+Evaluar cada tarea para identificar peligros asociados a equipos, sustancias, etc.
+
+La identificación de peligros es el primer paso fundamental en la evaluación de riesgos. Incluye la presencia de gases tóxicos, atmósferas deficientes de oxígeno, iluminación deficiente, herramientas en mal estado y condiciones climáticas extremas. Es crucial usar métodos y equipos de medición para una certeza total del peligro.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Análisis y Valoración de Riesgos:
+
+Análisis del Riesgo:
+Comprender la naturaleza del peligro, su probabilidad de ocurrencia y severidad. Incluye descripción, consecuencias, causas y evaluación de controles existentes. Puede ser cualitativo o cuantitativo.
+
+Valoración del Riesgo:
+Medir la probabilidad y severidad para priorizar riesgos. Se usa una matriz de riesgo, estimando probabilidad y severidad para clasificar los riesgos (bajo, medio, alto).
+
+Tratamiento del Riesgo:
+Implementar medidas para eliminar o controlar riesgos a niveles aceptables. Jerarquía: Eliminación, Sustitución, Controles de Ingeniería, Controles Administrativos, EPP, Monitoreo y Revisión.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Peligros en el Transporte de Sustancias Químicas.
+
+Peligros Inherentes a la Sustancia: 
+
+•  Inflamabilidad/Explosividad: Gasolina, GLP, Etanol. Riesgo de incendio explosión.
+•  Toxicidad: Amoníaco, Cloro, Pesticidas. Daño a la salud por exposición.
+•  Corrosividad: Ácido Sulfúrico, Hidróxido de Sodio. Daño a tejidos y materiales.
+•  Radiactividad: Materiales radiactivos. Daño celular y genético por radiación.
+•  Reactividad: Peróxidos Orgánicos, Sodio metálico. Reacciones peligrosas.
+
+Peligros Operacionales del Transporte:
+
+•  Vehículo/Equipo: Fallas mecánicas, neumáticos reventados,fallos estructurales del contenedor.
+•  Ruta y Entorno: Carreteras en mal estado, tráfico pesado, condiciones climáticas adversas.
+•  Factor Humano: Fatiga del conductor, carga incorrecta, falta de capacitación.
+•  Seguridad y Terrorismo: Robo de carga, sabotaje o ataque terrorista.
+
+
+
+GRACIAS POR UNIRSE A ESTA CLASE
+
+
+
+
+
+
+
+
+Cel:3 214140594
+Calle 37 Nº 20-04 Esq- El Paraíso Página Web: www.cotransvial.com Email. Educacionvial767@gmail.com Villavicencio- Meta

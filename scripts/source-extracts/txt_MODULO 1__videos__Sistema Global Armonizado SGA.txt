@@ -1,0 +1,219 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\MODULO 1\videos\Sistema Global Armonizado SGA.txt
+========================================================================
+
+
+
+Actitud, Comportamiento y Buenos Hábitos del Conductor de Transporte de Mercancías Peligrosas
+
+Esta presentación aborda las defi niciones clave, la clasificación de  mercancías pelig rosas y las estrategias de seguridad vial esenciales 
+para los conductores de transporte de productos químicos. Nuestro objetivo es proporcionar una guia integral para fomentar prácticas seguras y responsables en la carretera.
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Sistema Globalmente Armonizado (SGA)
+
+El Sistema Globalm ente Armonizado (SGA) es un sistema internacional de comunicación de peligros para productos 
+químicos, obligatorio en el ámbito laboral. Busca unificar criterios para clasifi car su stancias según sus peligros físicos, para
+la salud y el ambiente, y comunicar estos riesgos mediante etiqu tas y fichas de datos de seg  ridad.
+
+El SGA mejora la protección de la salud humana y el ambiente, incrementa la seguridad de trabajadores y consumidores, y fomenta un uso más seguro de los productos químicos al crear mayor conciencia sobre sus peligros inherentes.
+
+
+Clasificación Unificada
+Criterios estandarizados para identificar peligros de sustancias químicas y mezclas.
+
+Etiquetado Armonizado
+Sistema estandarizado para comunicar peligros mediante símbolos gráficos claros.
+
+Fichas de Datos de Seguridad (FDS)
+Documentos completos con información sobre propiedades, riesgos y medidas de seguridad.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Definiciones Clave del SGA
+El SGA fundamentalmente establece definiciones precisas para garantizar una comunicación clara y uniforme de los peligros químicos. Estas definiciones son para la clasificación y el etiquetado de productos, permitiendo una gestión de riesgos efectiva en el lugar de trabajo y durante el transporte.
+
+
+Categoría de peligro 
+Desglose de criterios en cada clase de peligro, comparando la gravedad.
+
+Clase de peligro                                               
+Naturaleza del peligro (físico, salud, ambiente) de una sustancia.
+
+Elemento de la etiqueta                                          
+Información armonizada para la etiqueta (pictograma, palabra de advertencia).
+
+Etiqueta                                                    
+Rótulo, inscripción o imagen descriptiva adherida al producto o envase.
+
+Ficha de datos de seguridad (FDS)                                    
+Documento con información completa para el control y regulación de uso.
+
+
+Indicación de peligro                                            
+Frase que describe la naturaleza y grado del peligro de un producto.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Clasificación de Mercancías Peligrosas: Explosivos y Gases
+La clasificación de mercancías peligrosas se basa en nueve clases, cada una con criterios y regulaciones específicas. La Clase 1 abarca los explosivos, sustancias o artículos con gran energía potencial que pueden producir una explosión, divididos en seis subclases según el riesgo. La Clase 2 se refiere a los gases, que pueden ser inflamables, no inflamables
+(comprimidos o criogénicos) o tóxicos, presentando riesgos de incendio, asfixia o envenenamiento.
+
+
+Clase 1: Explosivos
+•  Subclase 1.1: Peligro de explosión en masa.
+•  Subclase 1.2: Peligro de proyección, sin explosión en masa.
+•  Subclase 1.3: Peligro de fuego y proyección, sin explosión en masa.
+•  Subclase 1.4: Sin peligro significativo.
+•  Subclase 1.5: Muy insensibles, peligro de explosión en masa en condiciones especiales.
+•  Subclase 1.6: Extremadamente insensibles, sin peligro de explosión en masa.
+
+Clase 2: Gases
+•  Comprimidos: Totalmente gaseosos a 20ºC (Ejemplo Aire comprimido).
+•  Licuados: Parcialmente líquidos a 20ºC (Ejemplo GLP).
+•  Criogénicos: Parcialmente líquidos a bajas temperaturas (Ejemplo Nitrógeno criogénico).
+•  En Solución: Totalmente disueltos en un líquido (Ejemplo Acetileno).
+
+Subdivisiones de Riesgo
+•  Subclase 2.1: Gases Inflamables (Ejemplo Gas Propano).
+•  Subclase 2.2: Gases No-inflamables, no tóxicos (Ejemplo Nitrógeno).
+•  Subclase 2.3: Gases Tóxicos (Ejemplo Cloro).
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Clasificación de Mercancías Peligrosas: Líquidos y Sólidos Inflamables
+
+La Clase 3 se refiere a líquidos inflamables, definidos por un punto de inflamación no superior a 60°C, que emiten vapores capaces de incendiarse o explotar. La Clase 4 abarca sólidos inflamables que presentan riesgo de incendio durante el transporte debido a sus propiedades fisicoquímicas, dividiéndose en tres subcategorías según su comportamiento ante el fuego y el agua.
+
+Clase 3: Líquidos Inflamables
+Líquidos o mezclas con punto de inflamación ≤ 60°C. Emiten vapores inflamables que pueden incendiarse o explotar al mezclarse con el aire.
+
+Clase 4: Sólidos Inflamables
+•  Subclase 4.1: Sólidos inflamables (Ejemplo Fósforo).
+•  Subclase 4.2: Sólidos espontáneamente combustibles (Ejemplo Hidrosulfito de sodio).
+•  Subclase 4.3: Sólidos que emiten gases inflamables al contacto con el agua (Ejemplo Metales alcalinos).
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Clasificación de Mercancías Peligrosas: Oxidantes, Peróxidos, Tóxicos e Infecciosos
+
+La Clase 5 incluye sustancias oxidantes (5.1) que liberan oxígeno, aumentando el riesgo de incendio, y peróxidos orgánicos (5.2), compuestos inestables y reactivos. La Clase 6 abarca sustancias tóxicas (6.1) que causan daño a la salud por inhalación, ingestión o contacto, y sustancias infecciosas (6.2) que contienen patógenos causantes de enfermedades.
+
+
+Clase 5.1: Sustancias Oxidantes
+Favorecen la combustión (Ejemplo Agua oxigenada).
+
+Clase 5.2: Peróxidos Orgánicos
+Inestables, pueden descomponerse explosivamente (Ejemplo Peróxido de benzoílo).
+
+Clase 6.1: Sustancias Tóxicas
+Causan daños graves o muerte (Ejemplo Cianuros).
+
+Clase 6.2: Sustancias Infecciosas
+Contienen patógenos que causan enfermedades (Ejemplo VIH).
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Clasificación de Mercancías Peligrosas: Radiactivos, Corrosivos y Misceláneos
+
+La Clase 7 se refiere a materiales radiactivos que emiten radiaciones ionizantes, con riesgos para la salud y el ambiente (Ej. Uranio 233). La Clase 8 incluye sustancias corrosivas que causan daños graves a tejidos vivos o materiales (Ej. Ácidos). Finalmente, la Clase 9 abarca mercancías peligrosas misceláneas que no encajan en otras categorías, como residuos peligrosos o baterías de litio, presentando riesgos variados.
+
+
+Clase 7: Materiales Radiactivos
+Sustancias que emiten radiaciones ionizantes, con riesgos para la salud y el medio ambiente.
+
+Clase 8: Sustancias Corrosivas
+Causan daños graves al contacto con tejidos vivos o deterioran materiales.
+
+Clase 9: Mercancías Peligrosas Misceláneas
+Categoría heterogénea que incluye residuos peligrosos, materiales magnetizados y baterías de litio.
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Etiquetado y Pictogramas del SGA
+Las etiquetas del SGA son cruciales para comunicar los peligros de los productos químicos. Deben incluir la identificación del producto, pictogramas, palabras de advertencia, indicaciones de peligro y consejos de prudencia. Los pictogramas, en forma de rombo rojo con un símbolo negro sobre fondo blanco, representan visualmente los peligros. Para el transporte, se utilizan pictogramas específicos de la Reglamentación Modelo de la ONU.
+
+
+1	Identificación del Producto, Nombre y número para identificar la sustancia o mezcla.
+
+2	Pictogramas, Símbolos gráficos que comunican peligros específicos.
+
+3	Palabras de Advertencia Indican la gravedad del peligro (Ejemplo "Peligro", "Atención").
+
+4	Indicación de Peligro,Frase que describe la naturaleza y grado del peligro.
+
+5	Consejos de Prudencia,Recomendaciones para manipular el producto de forma segura.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Paneles Naranja: Identificación de Peligros y ONU
+Los paneles naranja en las unidades de transporte identifican la naturaleza y el peligro de la materia
+transportada. Contienen un número de identificación de peligro (Número Kemler) en la parte superior, que indica el tipo de riesgo, y un número de la ONU de cuatro cifras en la parte inferior, que identifica la materia específica. La letra 'X' en el Número Kemler indica reacción peligrosa con agua.
+
+
+
+2
+Emanación de Gas
+Por presión o reacción química.
+
+3
+Inflamabilidad Líquida
+Vapores o autocalentamiento.
+
+4
+Inflamabilidad Sólida
+Sólidos inflamables o autocalentamiento.
+
+5
+Comburente
+Favorece el incendio.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Seguridad Vial: Control, Prevención y Protección
+La seguridad vial es fundamental para los conductores de mercancías peligrosas. El control de velocidad reduce accidentes, la prevención de la fatiga es crucial para viajes largos, el uso del cinturón de seguridad es vital para la protección, y evitar distracciones previene colisiones. Además, la interacción segura con peatones y ciclistas es esencial para proteger a los actores viales vulnerables.
+
+Control de Velocidad
+Límites adecuados, señalización, cámaras y controles policiales.
+
+Prevención de la Fatiga
+Descansos regulares, regulación de jornadas y tecnología de alerta.
+
+Uso del Cinturón de Seguridad
+Legislación efectiva, campañas de sensibilización y recordatorios tecnológicos.
+
+Prevención de la Distracción
+Leyes sobre dispositivos móviles, capacitación y diseño vial adecuado.
+
+Interacción con Actores Vulnerables
+Infraestructura segura, educación y políticas de protección.
+
+
+
+
+GRACIAS POR UNIRSE A ESTA CLASE
+
+
+
+
+
+
+
+
+
+Cel:3 214140594
+Calle 37 Nº 20-04 Esq- El Paraíso Página Web: www.cotransvial.com Email. Educacionvial767@gmail.com Villavicencio- Meta

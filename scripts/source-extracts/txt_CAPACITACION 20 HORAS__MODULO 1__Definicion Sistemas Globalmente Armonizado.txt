@@ -1,0 +1,153 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO 1\Definicion Sistemas Globalmente Armonizado.txt
+========================================================================
+
+Definiciones asociadas al manejo de los productos químicos en el lugar de trabajo según el Sistema Globalmente Armonizado (SGA) y clases de transporte de mercancías peligrosas.
+
+Esta presentación aborda las definiciones clave asociadas al manejo seGuro de productos químicos en el lugar de trabajo, según el Sistema Globalmente Armonizado (SGA). Exploraremos cómo el SGA busca estandarizar la clasificación y el etiquetado para garantizar la seguridad y la protección del medio ambiente.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<
+
+
+
+El Sistema Globalmente Armonizado (SGA)
+
+Sistema Internacional:
+El SGA es un sistema internacional que armoniza la clasificación y el etiquetado de productos químicos.
+
+Manejo Seguro:
+Su objetivo es garantizar un manejo seguro en el lugar de trabajo y durante el transporte.
+
+Estandarización:
+Busca estandarizar la comunicación de riesgos para proteger la salud y el medio ambiente.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Definiciones Clave del SGA
+
+Producto Químico:
+Cualquier sustancia pura o mezcla utilizada en procesos industriales, comerciales o de consumo.
+
+Clasificación:
+Proceso para determinar riesgos específicos para la salud, seguridad o medio ambiente y cómo comunicarlos.
+
+Etiquetado:
+Información sobre el producto, peligros, manejo seguro y prevención, generalmente en envases.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+Hoja de Datos de Seguridad (HDS)
+
+
+Información Detallada
+La HDS es un documento que proporciona información exhaustiva sobre un producto químico. Incluye su identificación, propiedades, riesgos y medidas de manejo seguro.
+
+Recomendaciones de Emergencia
+También ofrece recomendaciones cruciales en caso de emergencia,asegurando una respuesta adecuada ante incidentes.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+
+Pictogramas y Señales de Advertencia
+
+Inflamable:
+Indica materiales que pueden encenderse fácilmente.
+
+Tóxico:
+Advierte sobre sustancias que pueden causar daños graves o la muerte.
+
+Corrosivo:
+Señala productos que pueden corroer metales o causar quemaduras en la piel.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+Sección de Peligro y Frases de Precaución
+
+Sección de Peligro:
+Parte de la etiqueta y HDS que indica peligros físicos y para la salud, con frases de advertencia sobre riesgos específicos.
+
+Frases de Riesgo (R):
+Frases descriptivas que explicaban la naturaleza del riesgo. Han sido reemplazadas en el SGA por frases de advertencia y prevención.
+
+Frases de Precaución (P):
+Instrucciones para minimizar el riesgo durante el manejo, indicando acciones para evitar o reducir la exposición.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Tipos de Sustancias Químicas
+
+
+Mezclas:
+Combinaciones de dos o más productos químicos que pueden tener propiedades diferentes a las de sus componentes individuales.
+
+Sustancias Peligrosas:
+Sustancias que presentan un riesgo significativo para la salud pública y elmedio ambiente debido a sus características intrínsecas.
+
+Sustancia Química Pura:
+Elemento químico y sus compuestos en estado natural u obtenidos mediante cualquier proceso de producción.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Instrumentos de Comunicación de Peligro
+1      Fichas de Datos de Seguridad (FDS):
+Documentos detallados que proporcionan información completa sobre los peligros y el manejo seguro de los productos químicos.
+
+2      Etiquetas de Productos Químicos:
+Información concisa y visualmente accesible en los envases para una identificación rápida de los peligros.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+El Lugar de Trabajo y las Soluciones Químicas
+
+Lugar de Trabajo:
+Sitio de actividad laboral que implica la fabricación, almacenamiento, uso o comercialización de productos químicos.
+
+Mezcla:
+Disolución compuesta por dos o más sustancias que no reaccionan entre sí.
+
+Solución Química Diluida:
+Solución insaturada compuesta por un soluto disuelto en un solvente.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Conclusiones y Próximos Pasos
+
+Importancia del SGA:
+El SGA es fundamental para la seguridad en el manejo de productos químicos, estandarizando la comunicación de riesgos.
+
+Conocimiento Esencial:
+Comprender las definiciones y herramientas del SGA es crucial para prevenir accidentes y proteger la salud.
+
+Aplicación Práctica:
+Implementar estas directrices en el lugar de trabajo garantiza un entorno seguro y conforme a la normativa.
+
+
+
+
+
+
+
+
+

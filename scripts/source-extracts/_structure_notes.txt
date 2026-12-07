@@ -1,0 +1,72 @@
+﻿==== UNIDAD_1.docx.txt
+1.1.2 Objeto y Alcance:
+2.1.1 Identificaci├│n y Se├▒alizaci├│n del Veh├¡culo (Art├¡culo 2.2.1.7.8.6.1):
+2.1.2 Caracter├¡sticas T├®cnicas y Mec├ínicas del Veh├¡culo (Art├¡culo 2.2.1.7.8.6.2 y subsiguientes)
+2.1.5 Prohibiciones y Responsabilidades (Art├¡culo 2.2.1.7.8.6.6 y subsiguientes)
+5.1.6 Estado Mec├ínico ├ôptimo: La unidad debe estar en perfectas condiciones mec├ínicas. Esto incl
+5.1.8 Equipamiento de Seguridad
+5.1.9 Obligaciones del remitente y/o propietario de mercanc├¡as peligrosas.
+5.1.10 Obligaciones de la empresa que transporte mercanc├¡as peligrosas.
+5.1.11 Obligaciones del conductor del veh├¡culo que transporte mercanc├¡as peligrosas.
+5.1.13 Sanciones al conductor del veh├¡culo que transporte mercanc├¡as peligrosas.
+5.1.14 Gravedad de las Sanciones:
+5.1.15 Responsabilidad en el Manejo de la Carga.
+5.1.16 Transportador (Empresa de Transporte):
+
+==== UNIDAD_2.docx.txt
+2.1 CLASES DE PELIGRO, DIVISIONES Y N├ÜMEROS DE LA ORGANIZACI├ôN DE LAS NACIONES UNIDAS.
+1.1 Sustancias y art├¡culos con riesgo de explosi├│n de toda la masa
+1.2 Riesgo de proyecci├│n
+1.3 Riesgo de incendio y proyecci├│n menor
+1.4 Bajo riesgo en caso de ignici├│n
+1.5 Sustancias muy insensibles
+1.6 Art├¡culos extremadamente insensibles
+2.1 Gases inflamables
+2.2 Gases no inflamables, no t├│xicos
+2.3 Gases t├│xicos
+4.1 S├│lidos inflamables
+4.2 Sustancias que pueden experimentar calentamiento espont├íneo
+4.3 Sustancias que en contacto con el agua desprenden gases inflamables
+5.1 Sustancias comburentes
+5.2 Per├│xidos org├ínicos
+6.1 Sustancias t├│xicas
+6.2 Sustancias infecciosas
+3.1 Procedimiento para atenci├│n inicial de emergencia
+3.2 Procedimiento de Coordinaci├│n con Autoridades y Organismos de Socorro en Emergencias de Su
+3.3 Manejo de derrame, fugas incendios y exposici├│n
+
+==== UNIDAD_3.docx.txt
+3.1 CLASES DE PELIGRO, DIVISIONES Y N├ÜMEROS DE LA ORGANIZACI├ôN DE LAS NACIONES UNIDAS.
+1.1 Sustancias y art├¡culos con riesgo de explosi├│n de toda la masa
+1.2 Riesgo de proyecci├│n
+1.3 Riesgo de incendio y proyecci├│n menor
+1.4 Bajo riesgo en caso de ignici├│n
+1.5 Sustancias muy insensibles
+1.6 Art├¡culos extremadamente insensibles
+2.1 Gases inflamables
+2.2 Gases no inflamables, no t├│xicos
+2.3 Gases t├│xicos
+4.1 S├│lidos inflamables
+4.2 Sustancias que pueden experimentar calentamiento espont├íneo
+4.3 Sustancias que en contacto con el agua desprenden gases inflamables
+5.1 Sustancias comburentes
+5.2 Per├│xidos org├ínicos
+6.1 Sustancias t├│xicas
+6.2 Sustancias infecciosas
+3.1 Procedimiento para atenci├│n inicial de emergencia
+3.2 Procedimiento de Coordinaci├│n con Autoridades y Organismos de Socorro en Emergencias de Su
+3.3 Manejo de derrame, fugas incendios y exposici├│n
+
+H: SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\CONTENIDO E INTENSIDAD H
+H: Tiempo
+H: Formaci├│n
+H: 3. Primeros auxilios
+H: en primeros auxilios
+H: T├®cnicas b├ísicas sobre primeros
+H: primeros Auxilios
+H: 6. Informaci├│n Clave para los
+PDF ASPECTOS_GENERALES.pdf: chars=27613, keyword hits=5
+PDF CLASE_1.pdf: chars=28502, keyword hits=4
+PDF CLASE_3.pdf: chars=16904, keyword hits=5
+PDF guia_de_emergencias.pdf: chars=834945, keyword hits=8
+PDF Cartilla_SGA.pdf: chars=28933, keyword hits=7

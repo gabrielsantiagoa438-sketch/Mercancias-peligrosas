@@ -1,0 +1,187 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO 1\3. Normativa y documentos Transporte.txt
+========================================================================
+
+
+
+
+
+Normativas para el Transporte de Sustancias Peligrosas
+Esta presentación detalla las normativas y documentos esenciales para el transporte  seguro de sustancias peligrosas en Colombia, basándose en el Decreto Número  1079 de 2015 y las NTC asociadas. Abordaremos las definiciones clave,  los requisitos para vehículos y la documentación obligatoria, así como las responsabilidades de todos los actores involucrados y las sanciones por incumplimiento.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+Definiciones Clave en el Transporte de Carga .
+
+Manifiesto de Carga:
+Documento que ampara el transporte de  mercancías, portado por el conductor para estadísticas nacionales. 
+
+Registro Nacional de transporte de Carga:
+Conjunto de datos vehiculares para estadísticas de oferta de transporte a nivel nacional.
+
+Usuario del Servicio :
+Persona natural o jurídica que contrata directamente con una una empresa de transporte habilitada.
+
+Vehículo de Carga
+Vehículo destinado al transporte de mercancías por carretera, con o sin equipos especializados. 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Aspectos Económicos y de Costos
+
+Flete:
+Precio acordado entre remitente destinatario y la empresa de transporte por el servicio. 
+
+Generador de la Carga:
+Remitente o destinatario que acepta el contrato de transporte según el Código de Comercio. 
+
+Valor a Pagar:
+Valor establecido entre la empresa y el propietario del vehículo, basado en costos eficientes de operación.
+
+Costos Eficientes de Operación
+Costos óptimos de operación en una ruta, considerando parámetros técnicos y logísticos del logísticos del SICE-TAC.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+Manifiesto Electrónico y Sistema de Gestión de Seguridad Vial
+
+
+
+Titular del Manifiesto Electrónico de Carga:
+Propietario del vehículo de servicio público de carga a quien se le debe el debe el Valor a Pagar. El manifiesto electrónico tiene mérito ejecutivo y se expide en dos originales.
+
+Objeto y Alcance del SGSV:
+Establece la obligación de las empresas de transporte de mercancías peligrosas de implementar un Sistema de Gestión de la la Seguridad Vial (SGSV) para garantizar la seguridad de las operaciones,  el personal, el público y el medio ambiente. Aplica a todas las empresas que transportan mercancías peligrosas, sin importa su tamaño.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+Requisitos de Identificación y Señalización del Vehículo
+
+1  Rótulos y Placas Visibles:
+El vehículo debe llevar rótulos y placas de seguridad estandarizados internacionalmente, visibles por los cuatro costados, indicando la clase de riesgo de la mercancía.
+
+2  Número UN y Nombre Técnico:
+Debe indicar el número UN (Naciones Unidas) y, cuando aplique, el nombre técnico de la mercancía. A menudo, se exhibe un panel naranja con el con el Número de Identificación de Peligro (NIP).
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+Características Técnicas y Mecánicas del Vehículo:
+
+Estado General Óptimo:
+El vehículo debe estar en perfectas condiciones físico-mecánicas y eléctricas, inspeccionado antes de cada operación.
+
+Sistema Eléctrico Blindado:
+Circuitos protegidos para evitar cortocircuitos.
+
+Sistema de Escape Seguro:
+Ubicado lejos del tanque de combustible y la zona de carga.
+
+Frenos Eficientes:
+Sistema de frenos que garantice la seguridad del vehículo, carga y entorno.
+
+Neumáticos en Buen Estado:
+Sin reencauches en el eje direccional y con presión adecuada.
+
+Dispositivos de Sujeción:
+Carga debidamente acomodada y sujeta para evitar movimientos o caídas.
+
+Tanques y Cisternas:
+Deben cumplir con NTC e internacionales para diseño y operación.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+Equipamiento de Seguridad y Documentación Obligatoria
+
+
+
+Equipo de Seguridad y Control de Emergencias:
+•  Extintores adecuados y vigentes.
+•  Kit de derrames con elementos de contención y limpieza.
+•  Equipo de Protección Personal (EPP) para conductor y auxiliar.
+•  Elementos de señalización (conos, triángulos).
+•  Herramientas básicas para contingencias.
+
+Documentación Obligatoria a Bordo:
+•  Tarjeta de Emergencia y Hoja de Seguridad (MSDS/SDS).
+•  Manifiesto de Carga (original para conductor).
+•  Licencia de Conducción y de Tránsito del Vehículo.
+•  Certificado de Revisión Técnico-Mecánica y de Gases.
+•  SOAT vigente.
+•  Tarjeta de Registro Nacional para Mercancías Peligrosas (si aplica).
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+Prohibiciones y Responsabilidades del Remitente
+
+
+Prohibición de Transporte Mixto:
+No transportar mercancías peligrosas con personas, animales, medicamentos o alimentos en el mismo compartimento.
+
+Parqueo Restringido:
+No estacionar en zonas residenciales o cerca de fuentes de calor ignición.
+
+Respeto de Velocidad:
+Cumplir límites de velocidad y condiciones de la vía.
+
+Capacitación del Conductor:
+Conductor debe tener curso obligatorio para transporte de mercancías peligrosas.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+
+Obligaciones de la Empresa y el Conductor
+
+
+
+Empresa de Transporte
+Contar con permisos, capacitar personal, usar personal, usar vehículos aprobados y equipados, tener plan de contingencia, asegurar carga, verificar documentación, cumplir rutas y reportar incidentes.
+
+Conductor del Vehículo
+Tener capacitación y certificación, inspeccionar y mantener el vehículo, portar documentación, operar de forma segura, no transportar cargas mixtas y notificar notificar incidentes.
+
+
+Propietario/Tenedor del Vehículo
+Garantizar idoneidad del conductor, asegurar condiciones técnicas y de seguridad del vehículo, mantener documentación y registro, y cumplir con compatibilidad de cargas y normas ambientales.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
+
+Sanciones y Responsabilidad Compartida
+
+
+1	Incumplimiento de Obligaciones: 
+Sanciones según Decreto 1609/2002 y Leyes 336/1996 y 769/2002.
+
+2	Infracciones al Código Nacional de Tránsito:
+Multas, inmovilización del vehículo o suspensión de licencia. 
+
+3	Gravedad de las Sanciones:
+Multas económicas, inmovilización del vehículo, suspensión o cancelación de licencia.
+
+4	Responsabilidad Compartida Compartida:
+Remitente, transportador, conductor y destinatario comparten responsabilidad solidaria.
+
+

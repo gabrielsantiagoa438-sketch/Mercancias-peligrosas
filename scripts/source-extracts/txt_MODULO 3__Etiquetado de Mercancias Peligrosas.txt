@@ -1,0 +1,271 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\MODULO 3\Etiquetado de Mercancias Peligrosas.txt
+========================================================================
+
+
+ETIQUETADO DE LAS MERCANCIAS PELIGROSAS Y ETIQUETADO SGA, TRANSPORTE Y ROTULADO DE UNIDADES DE TRANSPORTE
+Esta presentación aborda los procedimientos esenciales para la atención, coordinación y reporte de emergencias relacionadas con el transporte de sustancias peligrosas en Colombia. Exploraremos las normativas clave, las fases de respuesta y la importancia de la preparación y el aprendizaje continuo para minimizar riesgos y proteger vidas y el medio ambiente.
+
+Atención Inicial de Emergencias
+
+Identificación y Evaluación
+Identificar la sustancia, evaluar la magnitud del incidente y los riesgos para personas y medio ambiente.
+Asegurar y Alertar
+Proteger al personal, alertar a otros, acordonar la zona y eliminar fuentes de ignición.
+
+Notificación a Autoridades
+Comunicar de inmediato a números de emergencia y entidades de respuesta con información detallada.
+Contención y Control
+Usar EPP adecuado, intentar detener la fuga/derrame y contener la propagación si es seguro.
+Gestión y Apoyo Especializado
+Seguir guías de respuesta, mantener la calma y esperar
+la llegada de equipos especializados.
+
+Elementos Clave en Colombia
+
+
+Tarjetas de Emergencia (NTC 4532)
+Obligatorias en el vehículo, con información vital sobre el producto, peligros y primeros auxilios.
+
+Hojas de Seguridad (MSDS/SDS)
+Documentos detallados del fabricante con información exhaustiva de la
+sustancia.
+
+Plan de Transporte
+Elaborado por el remitente, incluye ruta, horarios y contactos de emergencia.
+
+Equipamiento Básico del Vehículo
+Extintor, EPP básico para el conductor y equipos para recolección de derrames.
+
+CISTEMA
+Centro de información y asesoramiento en emergencias químicas en Colombia.
+
+Coordinación con Autoridades
+
+
+Activación y Notificación Inicial
+El primer respondiente identifica la emergencia, prioriza la vida y realiza una comunicación urgente a líneas de emergencia y CISTEMA, proporcionando información esencial.
+Establecimiento del Mando y Control
+
+Las autoridades asumen el mando, implementando el Sistema Comando de Incidentes (SCI) con roles claros para Bomberos, Policía, Cruz Roja y Defensa Civil.
+
+
+Comunicación y Flujo de Información
+Se establece un Puesto de Mando Unificado (PMU) para información continua, actualizaciones constantes y una vocería única para los medios.
+
+Ejecución y Post-Emergencia
+
+Ejecución de Acciones y Recursos
+Equipos especializados evalúan la situación, definen zonas de seguridad e implementan estrategias de contención y mitigación. Se solicita apoyo si la magnitud lo requiere.
+Post-Emergencia y Recuperación
+Se evalúan daños, se coordina la remoción y disposición de residuos, se investigan las causas y se realizan análisis para aprender lecciones y mejorar planes futuros.
+
+
+Manejo de Incidentes: Preparación y Prevención
+
+
+
+Identificación de Riesgos
+Conocer las sustancias, identificar puntos críticos de derrame y evaluar el entorno (desagües, cuerpos de agua).
+
+
+
+
+Planificación y Documentación
+Establecer procedimientos de alarma, roles, zonas de seguridad, ubicación de equipos y contactos de emergencia.
+
+
+
+Adquisición y Mantenimiento de Equipos
+Disponer de kits de control de derrames, EPP adecuado y equipos de comunicación.
+
+
+
+
+Capacitación y Simulacros
+Entrenar al personal en identificación de riesgos, uso de EPP, kits de derrame y realizar simulacros periódicos.
+
+Manejo de Incidentes: Respuesta Inmediata
+
+Seguridad Personal Primero
+Mantener la calma, evaluar rápidamente el derrame y usar el EPP correcto. Evacuar si el riesgo es alto.
+
+Activación de Alarma y Notificación
+Alertar a la brigada interna y llamar a emergencias externas, proporcionando detalles precisos.
+
+Contención y Control del Derrame
+Detener la fuente si es seguro, crear barreras, proteger desagües y utilizar materiales absorbentes.
+
+Aislamiento del Área
+Establecer un perímetro de seguridad y desviar el tráfico para evitar el ingreso de personal no autorizado.
+
+Primeros Auxilios
+Retirar personas expuestas, lavar piel/ojos y buscar atención médica profesional de inmediato.
+
+
+Manejo de Incidentes: Recuperación y Aprendizaje
+
+Aseguramiento y Limpieza
+Confirmar la seguridad del área, recolectar residuos contaminados, descontaminar y coordinar la disposición final.
+
+Investigación del Incidente
+Investigar la causa raíz, evaluar la respuesta, y determinar daños y consecuencias.
+
+
+Medidas Correctivas y Preventivas
+Actualizar el plan, reforzar capacitación, mejorar infraestructura y ajustar procedimientos.
+
+Monitoreo y Seguimiento
+Realizar monitoreos periódicos si hubo impacto ambiental para asegurar el control
+de la contaminación.
+
+Reporte de Incidentes: Importancia y Elementos Clave
+
+
+
+
+Importancia del Reporte
+El reporte formal de incidentes permite identificar riesgos, prevenir futuros eventos, cumplir con normativas y fomentar la mejora continua en seguridad. Se debe reportar siempre, sin importar la magnitud.
+¿Quiénes Deben Reportar y a Quién?
+Responsables directos, supervisores y gerencia deben reportar a autoridades externas como tránsito, bomberos, autoridades ambientales y de salud, según la magnitud del incidente.
+Elementos Clave de un Buen Reporte
+•   Fecha, hora y ubicación exactas.
+•   Sustancia involucrada y descripción del incidente.
+•   Personas afectadas y acciones tomadas.
+•   Testigos, daños y causa raíz.
+•    Recomendaciones para prevención.
+
+
+Proceso de Reporte y Análisis Post-Incidente
+
+Proceso de Reporte
+Crucial la inmediatez, usar un formato estandarizado, seguir la cadena de mando y realizar investigaciones para incidentes graves.
+Retos Comunes
+Falta de capacitación, miedo a represalias, falta de recursos y datos incompletos son desafíos a superar en el proceso de reporte.
+Importancia del Análisis Post-Incidente
+Un equipo multidisciplinario debe revisar el reporte para identificar la causa raíz, fallas en controles, desarrollar acciones correctivas y preventivas, y actualizar procedimientos.
+
+Fase Post-Emergencia y Recuperación
+
+
+
+1      Evaluación de Daños
+Una vez controlada la emergencia, se evalúan los daños a personas, bienes y medio ambiente.
+
+2      Remoción y Disposición
+La empresa coordina la recolección, neutralización y disposición final segura de segura de residuos peligrosos.
+
+3      Investigación
+Las autoridades competentes realizan la investigación para determinar las determinar las causas del incidente.
+
+4      Lecciones Aprendidas
+Análisis post-incidente para identificar fortalezas y debilidades y mejorar los
+mejorar los planes de emergencia.
+
+Manejo de Derrames: Antes del Incidente
+
+La preparación y prevención son cruciales para reducir la probabilidad de un derrame y asegurar una respuesta efectiva si ocurre.
+
+
+
+
+Identificación y Evaluación de Riesgos
+Conocer las sustancias, sus propiedades y los puntos críticos de derrames.
+
+
+
+
+Planificación y Documentación
+Establecer procedimientos de alarma, roles, zonas de seguridad y contactos de emergencia.
+
+
+
+
+Adquisición y Mantenimiento de Equipos
+Disponer de kits de control de derrames, EPP adecuado y equipos de comunicación.
+
+
+
+
+Capacitación y Simulacros
+Entrenar al personal en el uso de EPP, kits de derrame y realizar simulacros periódicos.
+
+Manejo de Derrames: Durante el Incidente
+La rapidez y la seguridad son fundamentales durante la respuesta inmediata a un derrame.
+
+Seguridad Personal Primero
+Mantener la calma, evaluar rápidamente y usar el EPP correcto.
+
+Activación de Alarma y Notificación
+Alertar a la brigada interna y llamar a emergencias externas con detalles.
+
+Contención y Control
+Detener la fuente si es seguro, crear barreras, proteger desagües y absorber el derrame.
+
+Aislamiento del Área
+Establecer un perímetro de seguridad y desviar el tráfico.
+
+Primeros Auxilios
+Retirar a personas expuestas, lavar la piel/ojos y buscar atención médica.
+
+Manejo de Derrames: Después del Incidente
+Esta fase se enfoca en la limpieza, evaluación de daños y el aprendizaje para evitar futuros incidentes.
+
+
+
+
+
+Aseguramiento y Limpieza
+Recolectar residuos, descontaminar el área y
+coordinar la disposición final.
+Investigación del Incidente
+Determinar la causa raíz, evaluar la respuesta y los daños y consecuencias.
+
+
+
+
+
+
+
+
+Monitoreo y Seguimiento
+Realizar monitoreos periódicos si hubo impacto ambiental para asegurar el control.
+Medidas Correctivas y Preventivas
+
+Actualizar el plan, reforzar capacitación, mejorar infraestructura y procedimientos.
+
+
+
+
+
+
+Reporte de Incidentes
+El reporte formal de incidentes es crucial para la identificación de riesgos, prevención, cumplimiento normativo y mejora continua.
+
+
+
+¿Qué es un Incidente?
+Cualquier evento que pudo causar daño a personas, propiedad o medio ambiente (derrames, fugas, incendios, exposiciones, accidentes).
+¿Cuándo Reportar?
+Siempre, sin importar la magnitud. Cada incidente es una oportunidad de aprendizaje.
+
+
+
+
+¿Quiénes y a Quién?
+Responsables directos, supervisores y gerencia. A autoridades externas según la magnitud.
+Elementos Clave
+Fecha, ubicación, sustancia, descripción, personas afectadas, acciones tomadas, testigos, daños, causa raíz, recomendaciones.
+
+
+
+
+GRACIAS POR UNIRSE A ESTA CLASE
+
+
+
+
+
+
+
+Cel:3 214140594
+Calle 37 Nº 20-04 Esq- El Paraíso Página Web: www.contransvial.com Email. Educacionvial767@gmail.com Villavicencio- Meta

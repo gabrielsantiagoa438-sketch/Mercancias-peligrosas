@@ -1,0 +1,155 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\MODULO 3\Manejo-e-Interpretacion Hojas de Seguridad.txt
+========================================================================
+
+
+
+Manejo e Interpretación de Documentos de Seguridad Química
+Esta presentación aborda la importancia del manejo e interpretación de las Hojas de Seguridad, Fichas de Datos de Seguridad (FDS) y Tarjetas de Emergencia. Estos documentos son esenciales para la gestión de productos químicos y sustancias peligrosas, proporcionando información crucial sobre riesgos y medidas de
+seguridad.
+Exploraremos el marco normativo que rige estos documentos en Colombia, incluyendo el Decreto Número 1079 de 2015, Decreto Número 1496 de 2018 y la Resolución Número 773 de 2021.
+
+
+
+
+
+
+Ficha de Datos de Seguridad (FDS) / SDS
+Las Fichas de Datos de Seguridad (FDS), antes conocidas como MSDS, son documentos estandarizados internacionalmente por el Sistema Globalmente Armonizado (GHS). Proporcionan información técnica y relevante sobre una sustancia química, siendo la fuente principal para empleadores y trabajadores.
+Son documentos extensos y detallados que cubren peligros, almacenamiento, manejo y acciones en caso de emergencia. Su formato estandarizado de 16 secciones facilita la comprensión global, siendo obligatoria su provisión por los proveedores de productos químicos.
+
+Estructura de la FDS: Secciones Clave
+1   Identificación y Peligros
+Nombre del producto, uso, datos del proveedor, contacto de emergencia, clasificación de peligros, pictogramas y frases de riesgo.
+
+2  Composición y Primeros Auxilios
+Ingredientes peligrosos, concentración, número CAS y medidas a seguir en caso de exposición.
+
+3  Incendios y Vertidos
+Medios de extinción, peligros de combustión y procedimientos para contener y limpiar derrames.
+
+4  Manipulación y Almacenamiento
+Recomendaciones para manejo seguro, condiciones de almacenamiento e
+incompatibilidades.
+
+Estructura de la FDS: Controles y Propiedades
+1   Controles de Exposición y Protección
+Límites de exposición ocupacional, medidas de ingeniería y equipo de protección personal (EPP) necesario.
+
+2  Propiedades Físicas y Químicas
+Información sobre apariencia, olor, punto de ebullición, densidad y solubilidad.
+
+3  Estabilidad y Reactividad
+Condiciones a evitar, materiales incompatibles y productos de descomposición peligrosos.
+
+4  Información Toxicológica y Ecológica
+Datos sobre efectos agudos y crónicos de la exposición, e impactos ambientales potenciales.
+
+Estructura de la FDS: Disposición y Regulación
+1   Consideraciones sobre Eliminación
+Métodos recomendados para la eliminación segura de residuos.
+
+2  Información del Transporte
+Clasificación del producto para el transporte, números ONU y riesgos específicos.
+
+3   Información Reglamentaria
+Normativas relevantes que se aplican al producto.
+
+4  Otra Información
+Información adicional importante, como fechas de revisión.
+
+Manejo e Implementación de la FDS
+
+
+Disponibilidad y Capacitación
+Las SDS deben ser fácilmente accesibles en el lugar de trabajo y en el idioma local. Es fundamental capacitar a los trabajadores sobre cómo leer e interpretar la información clave.
+
+Integración y Actualización
+Deben ser el pilar de los programas de comunicación de peligros y gestión de riesgos. Es crucial mantener las SDS actualizadas y realizar evaluaciones de riesgos detalladas.
+
+
+
+
+Tarjetas de Emergencia
+Las Tarjetas de Emergencia son documentos cortos y fáciles de interpretar, diseñados para la respuesta inmediata ante incidentes durante el transporte de sustancias peligrosas. En Colombia, se conocen como Tarjetas de Instrucciones de Emergencia.
+No reemplazan la SDS completa, sino que la complementan, proporcionando información esencial para el personal de emergencia, como bomberos y policía.
+
+Contenido Clave de una Tarjeta de Emergencia
+
+
+
+
+
+
+
+Identificación del Producto
+Nombre comercial y número ONU.
+Identificación de la Empresa
+Datos de la empresa transportadora y
+remitente.
+Peligros Principales
+Riesgos para la salud, inflamabilidad y
+reactividad.
+
+
+
+
+
+
+
+
+Medidas de Control
+Incendios y derrames.
+Primeros Auxilios
+Medidas inmediatas en caso de exposición.
+Protección Personal
+EPP mínimo necesario para la respuesta.
+
+
+
+
+Teléfonos de Emergencia
+Contactos para asistencia inmediata.
+
+Manejo e Implementación de Tarjetas de Emergencia
+
+
+Obligatoriedad y Claridad
+Son obligatorias para el transporte de mercancías peligrosas y deben ser fáciles de leer y entender, incluso bajo estrés, con lenguaje claro y pictogramas.
+
+Capacitación y Coordinación
+Conductores y personal de respuesta deben estar capacitados en su uso. La información debe ser coherente con la SDS del producto.
+
+Integración General del Manejo de Seguridad Química
+
+Inventario y Adquisición de SDS
+Listado actualizado de sustancias y recepción de SDS en español.
+
+Sistema de Gestión y Evaluación de Riesgos
+Organización, almacenamiento y accesibilidad de SDS, y uso de su información para evaluar riesgos.
+
+Procedimientos de Trabajo Seguro y Selección de EPP
+Diseño de PTS basados en SDS y selección adecuada de EPP según recomendaciones.
+
+Planes de Emergencia y Capacitación Continua
+Desarrollo de planes alineados con SDS/tarjetas y educación constante del personal.
+
+Auditorías y Revisiones
+Revisiones periódicas para asegurar la actualización y uso correcto de los documentos.
+
+Clasificación de la Organización de las Naciones Unidas, para el transporte de mercancías peligrosas, según el Sistema Globalmente Armonizado de Clasificación y Etiquetado, SGA (Decreto número 1496 de 2018, Resolución número 773 de 2021 o las normas que las modifiquen, adicionen o sustituyan
+Esta presentación explora los decretos clave para la gestión de sustancias químicas peligrosas en Colombia: Decreto 1079/2015, Decreto 1496/2018 y Resolución 773/2021.
+Establece requisitos esenciales para la identificación de productos, peligros y primeros auxilios. Es vital para proteger la salud humana, la seguridad laboral y el medio ambiente.
+
+
+
+
+GRACIAS POR UNIRSE A ESTA CLASE
+
+
+
+
+
+
+
+Cel:3 214140594
+Calle 37 Nº 20-04 Esq- El Paraíso Página Web: www.contransvial.com Email. Educacionvial767@gmail.com Villavicencio- Meta

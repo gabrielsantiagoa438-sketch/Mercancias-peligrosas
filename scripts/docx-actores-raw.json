@@ -1,0 +1,5243 @@
+[
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:spacing w:before=\"0\"/><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/><w:lang w:val=\"es-CO\" w:eastAsia=\"es-CO\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/><w:color w:val=\"auto\"/></w:rPr><w:t>INFORMACIÓN GENERAL",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Ítem",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Descripción",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Nombre del Curso",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:bookmarkStart w:id=\"0\" w:name=\"_GoBack\"/><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Actores Viales No Motorizados",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Área de Formación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Seguridad Vial",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Tipo de Formación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Curso de Capacitación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Intensidad Horaria",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>20 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Modalidad",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Presencial, Virtual o Mixta",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Certificación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Certificado de Participación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Dirigido a",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Peatones, ciclistas, estudiantes, docentes, líderes comunitarios, empresas, organismos de tránsito y comunidad en general",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Requisitos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "<w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Ninguno",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La movilidad constituye una de las actividades humanas más importantes para el desarrollo social, económico y familiar. Todos los días millones de personas se desplazan como peatones, ciclistas, conductores de triciclos o motociclistas para estudiar, trabajar, transportar mercancías o desarrollar actividades cotidianas. Sin embargo, esta interacción permanente en las vías también genera múltiples riesgos que pueden derivar en siniestros viales con consecuencias fatales o incapacitantes.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "En Colombia, los peatones, ciclistas y motociclistas representan algunos de los actores viales más vulnerables dentro del sistema de movilidad, debido a su exposición directa al impacto, la velocidad y la falta de protección física frente a otros vehículos. Esta situación ha llevado al Estado colombiano a fortalecer políticas públicas orientadas a la protección de la vida mediante estrategias de prevención, educación vial y gestión integral del riesgo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image1.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "En este contexto surge la denominada “Ley Julián Esteban”, inspirada en la memoria del niño Julián Esteban Gómez, símbolo nacional de la protección de la niñez en las vías y de la necesidad de fortalecer la educación vial desde edades tempranas. Esta ley busca promover la formación en seguridad vial, la cultura ciudadana y el respeto por los actores más vulnerables, entendiendo que la movilidad segura no depende únicamente de la infraestructura o del control operativo, sino principalmente del comportamiento humano y del deber de cuidado.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image1.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "De igual manera, este módulo adopta el enfoque del “Sistema Seguro”, promovido por el Plan Nacional de Seguridad Vial 2022–2031 y las políticas internacionales de Visión Cero, cuyo principio fundamental establece que ninguna muerte o lesión grave en las vías es aceptable. El Sistema Seguro reconoce que los seres humanos pueden cometer errores; por ello, propone diseñar entornos, velocidades, vehículos y comportamientos que reduzcan la probabilidad de consecuencias fatales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image2.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Bajo este enfoque, peatones, conductores de triciclos, ciclistas y motociclistas dejan de verse únicamente como usuarios individuales y pasan a entenderse como actores fundamentales dentro de un sistema compartido de movilidad, donde cada decisión influye directamente en la seguridad propia y de los demás.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Por esta razón, el presente módulo busca desarrollar competencias técnicas, preventivas y ciudadanas orientadas a:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecer el conocimiento de las normas de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover conductas seguras y responsables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fomentar la convivencia vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Reducir factores de riesgo asociados a la siniestralidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desarrollar cultura de respeto y protección de la vida.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La formación no solo pretende enseñar normas o señales, sino transformar comportamientos y generar conciencia sobre la responsabilidad individual y colectiva en la vía pública.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "2. JUSTIFICACIÓN DEL MÓDULO",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La alta siniestralidad vial que afecta a peatones, ciclistas, conductores de triciclos y motociclistas evidencia una problemática estructural que requiere fortalecer de manera urgente los procesos de educación, formación y cultura vial dirigidos a los actores más vulnerables del sistema de movilidad. Estas poblaciones, al carecer de una protección estructural comparable a la de otros vehículos, se encuentran expuestas permanentemente a lesiones graves o fatales ante cualquier error humano, falla operativa o conducta imprudente en la vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image3.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "En la actualidad, una gran parte de los siniestros viales se origina por factores asociados al comportamiento humano y a las deficiencias en la formación preventiva, entre los cuales se destacan:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El desconocimiento o la inaplicación de las normas de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El exceso de velocidad y la subestimación del riesgo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Las distracciones derivadas del uso del celular u otros elementos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La baja percepción del peligro en escenarios de movilidad complejos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Las conductas imprudentes y la normalización de prácticas inseguras.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La insuficiente cultura ciudadana y el irrespeto por los demás actores viales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La debilidad en los procesos pedagógicos orientados a la prevención y al autocuidado.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Los peatones, ciclistas, motociclistas y conductores de triciclos enfrentan diariamente escenarios de alta vulnerabilidad relacionados con la exposición directa al tránsito, la limitada visibilidad, la ausencia de elementos de protección estructural y la convivencia conflictiva con vehículos de mayor tamaño y velocidad. A ello se suman factores como la infraestructura insegura, las maniobras peligrosas, la invasión del espacio vial y la falta de conciencia colectiva frente al deber de proteger la vida en las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image4.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Desde esta perspectiva, el presente módulo se constituye en una herramienta pedagógica y preventiva fundamental para fortalecer competencias ciudadanas, técnicas y comportamentales orientadas a:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover una movilidad segura, humana y sostenible.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecer la cultura ciudadana y la convivencia vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desarrollar habilidades para la prevención del riesgo vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fomentar el respeto por la vida y la integridad física.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Impulsar el autocuidado y la responsabilidad compartida.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Generar conciencia sobre el deber objetivo de cuidado en la vía pública.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image5.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Asimismo, el módulo integra el enfoque preventivo de la Ley Julián Esteban y los principios del Sistema Seguro, entendiendo que la seguridad vial no puede depender exclusivamente del control o la sanción, sino de procesos integrales de educación, formación y transformación del comportamiento humano. Bajo este enfoque, se reconoce que los errores humanos son inevitables, pero que las consecuencias fatales sí pueden prevenirse mediante velocidades seguras, infraestructura adecuada, usuarios conscientes y una cultura vial basada en el respeto, la empatía y la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image6.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La educación vial, por tanto, no solo enseña normas; forma ciudadanos capaces de comprender que cada decisión tomada en la vía puede marcar la diferencia entre la vida y la muerte.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "3. OBJETIVO GENERAL",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Fortalecer las competencias ciudadanas, normativas y preventivas de peatones, conductores de triciclos, ciclistas y motociclistas, mediante procesos de formación orientados al respeto por la vida, la movilidad segura y la prevención de siniestros viales bajo el enfoque del Sistema Seguro.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image7.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image8.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image9.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "4. OBJETIVOS ESPECÍFICOS",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Identificar los derechos y deberes de los actores viales.",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Constituye uno de los pilares fundamentales para construir una movilidad segura, humana y responsable. En la vía pública convergen peatones, ciclistas, conductores, motociclistas, pasajeros y autoridades, todos con responsabilidades compartidas orientadas a la protección de la vida, la convivencia y el respeto mutuo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Comprender que cada actor vial posee derechos garantiza el reconocimiento de su dignidad, su seguridad y su posibilidad de movilizarse en condiciones adecuadas; sin embargo, dichos derechos también implican deberes que deben cumplirse de manera consciente y responsable. Respetar las señales de tránsito, ceder el paso, conducir con prudencia, utilizar elementos de protección y actuar con empatía son acciones que fortalecen la cultura vial y reducen significativamente los riesgos de siniestros.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, la educación vial cumple un papel esencial al formar ciudadanos capaces de reconocer que la vía es un espacio compartido donde las decisiones individuales impactan directamente la seguridad colectiva. Por ello, más allá del cumplimiento normativo, identificar los derechos y deberes de los actores viales implica desarrollar conciencia ciudadana, sentido de corresponsabilidad y compromiso con el cuidado de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image10.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Bajo el enfoque del Sistema Seguro, se entiende que toda persona puede cometer errores; no obstante, una sociedad educada y consciente puede prevenir que esos errores se conviertan en tragedias. Por esta razón, fortalecer el conocimiento sobre los derechos y deberes viales no solo mejora la convivencia y la movilidad, sino que también contribuye a formar comunidades más respetuosas, solidarias y comprometidas con la protección de todos los usuarios de la vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image11.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“La seguridad vial comienza cuando entendemos que nuestros derechos terminan donde ponemos en riesgo la vida de los demás.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "4.2 Reconocer factores de riesgo en la movilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Reconocer los factores de riesgo en la movilidad es fundamental para prevenir siniestros viales y proteger la vida de todos los actores que interactúan en las vías. La movilidad moderna implica compartir espacios entre peatones, ciclistas, motociclistas, conductores y pasajeros, en escenarios donde una decisión imprudente, una distracción o el desconocimiento del entorno puede desencadenar consecuencias graves o incluso fatales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image12.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Los factores de riesgo en la movilidad no se limitan únicamente al exceso de velocidad o al incumplimiento de las normas de tránsito; también incluyen aspectos relacionados con el comportamiento humano, las condiciones de la infraestructura, las fallas mecánicas, las distracciones tecnológicas, el consumo de alcohol o sustancias psicoactivas, la fatiga, las condiciones climáticas y la baja percepción del peligro. Muchos de estos riesgos se han normalizado socialmente, generando conductas inseguras que aumentan la vulnerabilidad de peatones, ciclistas y motociclistas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image13.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, la educación vial desempeña un papel esencial al fortalecer la capacidad de identificar, anticipar y gestionar situaciones de riesgo antes de que se conviertan en tragedias. Reconocer un peligro oportunamente permite tomar decisiones preventivas, actuar con prudencia y reducir significativamente la probabilidad de lesiones o pérdidas humanas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image12.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Bajo el enfoque del Sistema Seguro, se entiende que el error humano es inevitable; sin embargo, las consecuencias fatales sí pueden evitarse mediante velocidades seguras, infraestructura adecuada, vehículos seguros y ciudadanos conscientes del riesgo. Por ello, desarrollar competencias para reconocer factores de riesgo en la movilidad no solo mejora la seguridad individual, sino que fortalece la convivencia vial, el autocuidado y la responsabilidad colectiva frente a la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La prevención comienza cuando cada actor vial comprende que la seguridad no depende únicamente de los demás, sino también de sus propias decisiones, actitudes y comportamientos en la vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“Identificar el riesgo a tiempo puede marcar la diferencia entre un incidente y una tragedia.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Aplicar normas básicas del Código Nacional de Tránsito.",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Aplicar las normas básicas del Código Nacional de Tránsito constituye una herramienta fundamental para garantizar la seguridad vial, la convivencia ciudadana y la protección de la vida en las vías públicas. Las normas de tránsito no fueron creadas únicamente como mecanismos de control o sanción, sino como reglas esenciales de comportamiento orientadas a organizar la movilidad, reducir los riesgos y prevenir siniestros viales que afectan diariamente a miles de personas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image14.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En la vía interactúan diferentes actores viales —peatones, ciclistas, motociclistas, conductores y pasajeros—, cada uno con derechos y responsabilidades que deben ejercerse bajo principios de respeto, prudencia y corresponsabilidad. En este contexto, el conocimiento y la correcta aplicación de las normas básicas del tránsito permiten desarrollar conductas seguras, mejorar la toma de decisiones y fortalecer la cultura vial.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image14.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Muchas de las situaciones de riesgo que ocurren en la movilidad están relacionadas con el incumplimiento de disposiciones básicas como respetar los límites de velocidad, obedecer señales y semáforos, utilizar elementos de protección, conservar la distancia de seguridad o ceder el paso a los actores más vulnerables. Estas conductas, cuando son ignoradas o subestimadas, incrementan significativamente la probabilidad de lesiones graves y pérdidas humanas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image14.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Por ello, la formación en normas básicas del Código Nacional de Tránsito debe entenderse como un proceso pedagógico y preventivo que busca generar conciencia sobre el deber objetivo de cuidado y la importancia de actuar responsablemente en la vía. Bajo el enfoque del Sistema Seguro, se reconoce que el error humano puede ocurrir; sin embargo, el cumplimiento de las normas reduce considerablemente la gravedad de las consecuencias y contribuye a construir entornos de movilidad más seguros, humanos y sostenibles.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Aplicar correctamente las normas de tránsito no solo demuestra conocimiento legal, sino también compromiso ético con la vida propia y la de los demás. La seguridad vial comienza cuando cada ciudadano comprende que respetar una señal, disminuir la velocidad o actuar con prudencia puede evitar una tragedia.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“Las normas de tránsito no limitan la libertad; protegen la vida de quienes comparten la vía.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image15.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Promover conductas seguras y responsables.",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover conductas seguras y responsables en la movilidad constituye uno de los principales objetivos de la educación vial y una de las estrategias más efectivas para reducir la siniestralidad en las vías. La seguridad vial no depende únicamente de la infraestructura, de los vehículos o de la presencia de las autoridades de tránsito; depende, principalmente, de las decisiones, comportamientos y actitudes que cada actor vial adopta diariamente al desplazarse.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image16.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Las conductas seguras comienzan con acciones simples pero fundamentales, como respetar las señales de tránsito, conducir a velocidades adecuadas, utilizar elementos de protección, evitar distracciones, ceder el paso y actuar con prudencia frente a los demás usuarios de la vía. Cada una de estas decisiones refleja el nivel de conciencia, responsabilidad y compromiso que tiene una persona con su propia vida y con la seguridad colectiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Por el contrario, las conductas imprudentes, agresivas o irresponsables incrementan considerablemente el riesgo de siniestros viales, especialmente para peatones, ciclistas y motociclistas, quienes son los actores más vulnerables del sistema de movilidad. El exceso de velocidad, la invasión del espacio vial, el uso del celular mientras se conduce, la intolerancia y el desconocimiento del riesgo son ejemplos de comportamientos que pueden transformar un error humano en una tragedia irreversible.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image16.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, promover conductas seguras y responsables implica fortalecer procesos de formación orientados a desarrollar cultura ciudadana, autocuidado, empatía y respeto por la vida. Bajo el enfoque del Sistema Seguro, se reconoce que toda persona puede equivocarse; sin embargo, una ciudadanía educada y consciente puede reducir significativamente la gravedad de las consecuencias mediante decisiones preventivas y comportamientos responsables.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La educación vial debe formar ciudadanos capaces de comprender que la vía es un espacio compartido donde cada acción genera impacto sobre los demás. Por ello, actuar con responsabilidad no solo significa cumplir una norma, sino asumir un compromiso ético y social con la protección de la vida, la convivencia y la movilidad segura.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image17.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover conductas seguras es, en esencia, construir una sociedad más humana, donde el respeto, la prudencia y la solidaridad prevalezcan sobre la imprudencia y la indiferencia.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“Una conducta responsable en la vía puede evitar un accidente; una decisión imprudente puede cambiar vidas para siempre.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Fortalecer la cultura vial y el respeto por la vida.",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecer la cultura vial y el respeto por la vida representa uno de los mayores desafíos para las sociedades modernas y una necesidad prioritaria frente a los altos índices de siniestralidad vial que afectan diariamente a peatones, ciclistas, motociclistas y demás actores de la movilidad. La vía pública no debe entenderse únicamente como un espacio de circulación de vehículos, sino como un escenario de convivencia humana donde cada decisión puede proteger o poner en riesgo la vida de los demás.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image18.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La cultura vial se construye a partir de valores, comportamientos y actitudes orientadas al respeto, la prudencia, la tolerancia y la responsabilidad compartida. No basta con conocer las normas de tránsito; es necesario desarrollar conciencia ciudadana y comprender que cada acción realizada en la vía tiene consecuencias directas sobre la seguridad colectiva. Respetar una señal, disminuir la velocidad, ceder el paso o actuar con empatía son conductas que reflejan el verdadero compromiso con la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En muchos casos, los siniestros viales no ocurren únicamente por fallas mecánicas o deficiencias en la infraestructura, sino por conductas asociadas a la intolerancia, la imprudencia, el exceso de confianza y la falta de percepción del riesgo. La normalización de comportamientos inseguros ha debilitado la convivencia vial y ha generado escenarios donde el incumplimiento de las normas se percibe como algo cotidiano, aumentando la vulnerabilidad de los actores más expuestos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image19.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Por ello, fortalecer la cultura vial implica promover procesos permanentes de educación, sensibilización y formación ciudadana que permitan transformar hábitos y generar una movilidad más segura, humana y sostenible. Bajo el enfoque del Sistema Seguro, se reconoce que todas las personas pueden cometer errores; sin embargo, una sociedad con cultura vial sólida puede evitar que esos errores terminen en tragedias irreversibles.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El respeto por la vida debe convertirse en el principio fundamental de toda conducta en la vía pública. Cada peatón, ciclista, motociclista o conductor tiene la responsabilidad ética y social de actuar con prudencia, proteger a los más vulnerables y contribuir a la construcción de entornos seguros para todos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image19.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecer la cultura vial no solo salva vidas; también fortalece el tejido social, promueve la convivencia y consolida una ciudadanía más consciente y responsable frente al valor de la vida humana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“La verdadera cultura vial comienza cuando entendemos que llegar primero nunca será más importante que llegar vivos.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image20.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Comprender la importancia del Sistema Seguro.",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Comprender la importancia del Sistema Seguro constituye un elemento fundamental para transformar la manera en que la sociedad entiende la movilidad y la seguridad vial. Tradicionalmente, los siniestros viales han sido atribuidos únicamente al error humano; sin embargo, el enfoque del Sistema Seguro reconoce que las personas pueden cometer equivocaciones y que, por ello, las vías, los vehículos, las velocidades y el comportamiento de los actores viales deben estar diseñados para evitar que esos errores se conviertan en consecuencias fatales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image21.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El Sistema Seguro surge como una estrategia integral orientada a proteger la vida y reducir las lesiones graves en las vías, bajo el principio de que ninguna muerte por siniestro vial es aceptable. Este enfoque promueve una responsabilidad compartida entre el Estado, las autoridades, los diseñadores de infraestructura, los fabricantes de vehículos y los usuarios de la vía, entendiendo que la seguridad vial no depende únicamente de un actor, sino de la interacción coordinada de todo el sistema de movilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Dentro de este modelo, peatones, ciclistas y motociclistas adquieren una especial relevancia debido a su condición de vulnerabilidad frente a otros vehículos y factores de riesgo. Por ello, el Sistema Seguro prioriza la protección de los actores más expuestos mediante velocidades seguras, infraestructura adecuada, educación vial, control preventivo y fortalecimiento de la cultura ciudadana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image22.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Comprender este enfoque implica reconocer que la seguridad vial va más allá del cumplimiento de normas; significa entender que cada decisión tomada en la vía puede salvar vidas o generar consecuencias irreversibles. Conducir prudentemente, respetar los límites de velocidad, utilizar elementos de protección y actuar con empatía son acciones que hacen parte de un sistema orientado a minimizar el daño humano.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, el Sistema Seguro promueve una visión más humana de la movilidad, donde el respeto por la vida se convierte en el eje central de todas las políticas, comportamientos y decisiones relacionadas con el tránsito y el transporte. La prevención deja de enfocarse únicamente en sancionar errores y pasa a construir entornos capaces de proteger a las personas incluso cuando ocurre una equivocación.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image23.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecer la comprensión del Sistema Seguro permite desarrollar ciudadanos más conscientes, responsables y comprometidos con la protección colectiva, entendiendo que la movilidad segura es una tarea compartida que requiere educación, prevención y corresponsabilidad social.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“El Sistema Seguro no parte de la idea de que las personas nunca se equivocarán; parte de la necesidad de que ningún error termine costando una vida.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Generar conciencia sobre el deber objetivo de cuidado",
+    "isList": true,
+    "ilvl": 1,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Generar conciencia sobre el deber objetivo de cuidado constituye uno de los principios fundamentales de la seguridad vial y de la convivencia responsable en las vías públicas. Este concepto implica comprender que toda persona, al actuar como peatón, ciclista, motociclista, conductor o pasajero, tiene la obligación de comportarse de manera prudente, preventiva y respetuosa, evitando poner en riesgo su propia vida y la de los demás actores viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image24.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El deber objetivo de cuidado nace de la responsabilidad social y jurídica que tienen los ciudadanos de actuar conforme a las normas, la lógica preventiva y el respeto por la integridad humana. En materia de movilidad, este deber se refleja en acciones tan importantes como respetar los límites de velocidad, mantener la atención en la vía, utilizar elementos de protección, obedecer las señales de tránsito y adoptar conductas seguras frente a situaciones de riesgo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Muchos siniestros viales ocurren precisamente cuando este deber de cuidado es ignorado o minimizado. Las conductas imprudentes, el exceso de confianza, las distracciones, la intolerancia y la normalización del riesgo generan escenarios donde una decisión equivocada puede producir lesiones graves, discapacidades permanentes o pérdidas humanas irreparables. Por ello, comprender el deber objetivo de cuidado significa reconocer que cada acción en la vía tiene consecuencias y que la seguridad vial depende, en gran medida, de la responsabilidad individual y colectiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image25.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Bajo el enfoque del Sistema Seguro, el deber objetivo de cuidado adquiere una dimensión aún más importante, ya que reconoce que, aunque el error humano es inevitable, todas las personas tienen la obligación ética y social de reducir al máximo los riesgos previsibles y actuar de manera preventiva para proteger la vida. Esto implica desarrollar conciencia ciudadana, empatía y capacidad para anticipar situaciones peligrosas antes de que se conviertan en tragedias.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La educación vial cumple un papel esencial en este proceso, porque no solo enseña normas de tránsito, sino que forma ciudadanos conscientes de que la movilidad segura requiere disciplina, autocuidado y compromiso con los demás. Generar conciencia sobre el deber objetivo de cuidado significa fortalecer valores como la prudencia, el respeto, la solidaridad y la corresponsabilidad, entendiendo que la vía pública es un espacio compartido donde todos tienen el deber de proteger la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image26.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En consecuencia, promover este principio contribuye a construir una cultura vial más humana y preventiva, donde cada actor vial asume que sus decisiones pueden evitar accidentes y salvar vidas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“El deber objetivo de cuidado comienza cuando entendemos que cada acción en la vía puede proteger una vida… o ponerla en peligro.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Los objetivos específicos permiten fortalecer conocimientos, actitudes y conductas orientadas a la movilidad segura, el respeto por la vida y la prevención del riesgo vial. Su cumplimiento contribuye a formar actores viales más conscientes, responsables y comprometidos con la convivencia, el autocuidado y la protección colectiva, bajo los principios del Sistema Seguro y la cultura vial preventiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“Formar en seguridad vial es formar ciudadanos capaces de salvar vidas con sus decisiones.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image27.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "5. COMPETENCIAS PARA LA MOVILIDAD SEGURA A ENSEÑAR",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El desarrollo de competencias en seguridad vial representa un componente esencial para la construcción de una movilidad más segura, responsable y orientada a la protección de la vida. En un entorno donde peatones, ciclistas, motociclistas y demás actores viales interactúan constantemente, resulta indispensable fortalecer conocimientos, habilidades y comportamientos que permitan reducir los riesgos y prevenir siniestros viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Bajo los principios del enfoque de Sistema Seguro promovido por el Agencia Nacional de Seguridad Vial y contemplado en el Plan Nacional de Seguridad Vial 2022–2031, la seguridad vial debe entenderse como una responsabilidad compartida entre el Estado, las organizaciones, las autoridades, el sector privado y la ciudadanía. Este enfoque reconoce que el error humano es inevitable; sin embargo, sostiene que ninguna equivocación en la vía debería traducirse en lesiones graves o pérdidas humanas. Por ello, se plantea la necesidad de diseñar sistemas de movilidad más seguros, donde la infraestructura vial, los vehículos, las velocidades de circulación, la atención a víctimas y el comportamiento de los usuarios funcionen de manera articulada para proteger la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image28.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, el fortalecimiento de competencias en seguridad vial no se limita únicamente al aprendizaje de normas de tránsito, sino que implica la formación integral de ciudadanos capaces de identificar riesgos, tomar decisiones seguras, comprender las consecuencias de conductas peligrosas y actuar bajo el principio del deber objetivo de cuidado. La educación vial debe fomentar habilidades cognitivas, emocionales y prácticas que permitan una convivencia armónica en las vías, promoviendo valores como el respeto, la empatía, la corresponsabilidad y la autorregulación.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image29.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "De igual manera, el Plan Nacional de Seguridad Vial 2022–2031 establece como eje fundamental la gestión de velocidades seguras, la protección de actores vulnerables y el fortalecimiento de la cultura vial mediante procesos permanentes de sensibilización, formación y control. En consecuencia, el desarrollo de competencias se convierte en una herramienta estratégica para transformar comportamientos inseguros, reducir factores de riesgo asociados al exceso de velocidad, la imprudencia, la distracción y el incumplimiento normativo, así como para consolidar una movilidad sostenible y humanizada.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, la construcción de una cultura de seguridad vial exige que las instituciones educativas, empresas, organismos de tránsito, autoridades territoriales y organizaciones sociales integren programas pedagógicos y preventivos que fortalezcan la conciencia colectiva sobre la importancia del autocuidado y la protección de los demás actores viales. La seguridad vial no puede entenderse únicamente como un asunto de sanciones o controles, sino como un compromiso ético y social orientado a preservar la vida y disminuir el impacto humano, social y económico de los siniestros viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En definitiva, desarrollar competencias en seguridad vial significa formar ciudadanos capaces de movilizarse de manera segura, consciente y responsable dentro del sistema vial. Significa avanzar hacia una sociedad donde la movilidad deje de ser un escenario de riesgo y se convierta en un espacio de convivencia, respeto y protección de la vida, en concordancia con los principios de Visión Cero y del Sistema Seguro, donde toda muerte y lesión grave en las vías es prevenible y moralmente inaceptable.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "5.1 Análisis de las competencias para la movilidad segura",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Las competencias para la movilidad segura propuestas en la cartilla Saber Moverse constituyen un modelo pedagógico integral orientado a formar ciudadanos capaces de movilizarse de manera autónoma, segura, responsable y cooperadora. Estas competencias superan la enseñanza tradicional de normas de tránsito y se enfocan en el desarrollo de capacidades humanas, sociales, preventivas y ciudadanas relacionadas con la protección de la vida y la convivencia vial.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Su importancia radica en que la seguridad vial no depende únicamente de la infraestructura, el control o los vehículos, sino principalmente de los comportamientos, decisiones y relaciones que los actores viales establecen dentro del espacio público. En consecuencia, estas competencias buscan transformar la cultura vial desde la formación, el autocuidado y la corresponsabilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "5.1.1 Comprensión del entorno",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Esta competencia se orienta a que el ciudadano logre apropiarse del espacio público y comprenda cómo funciona el sistema de movilidad, reconociendo la infraestructura vial, las señales, los espacios de circulación y las dinámicas sociales que se desarrollan en la vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "El análisis de esta competencia permite identificar que:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad está directamente relacionada con el territorio y el urbanismo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El espacio público deja de ser un lugar “anónimo” y adquiere sentido de pertenencia, respeto y protección.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El ciudadano desarrolla capacidad de orientación espacial y navegación segura.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Se fortalece la interpretación de señales y elementos del entorno.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image30.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La competencia reconoce que comprender el entorno no es únicamente identificar señales, sino interpretar el espacio público como un escenario dinámico de convivencia, interacción y protección colectiva, donde convergen múltiples actores viales, infraestructuras, dispositivos de control y condiciones de movilidad que influyen directamente en la seguridad vial. Desde una perspectiva técnica, esta competencia implica desarrollar la capacidad de leer e interpretar integralmente el entorno vial, comprendiendo elementos como la jerarquización de las vías, la geometría vial, las intersecciones, los cruces peatonales, las ciclorrutas, la señalización horizontal y vertical, los dispositivos luminosos, los límites de velocidad, las zonas escolares, los puntos de conflicto y los factores de riesgo asociados al comportamiento humano y a las condiciones del entorno.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image31.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Asimismo, comprender el entorno vial supone reconocer que el espacio público funciona como un sistema interdependiente donde las decisiones individuales impactan colectivamente la seguridad de todos los usuarios. Esto implica fortalecer habilidades de percepción del riesgo, orientación espacial, anticipación de peligros, lectura del flujo vehicular y análisis de las dinámicas de interacción entre peatones, ciclistas, motociclistas, conductores y transporte público. En consecuencia, el ciudadano desarrolla competencias para identificar condiciones inseguras, evaluar escenarios de riesgo y adoptar comportamientos preventivos bajo el principio del deber objetivo de cuidado.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Desde el enfoque de Sistema Seguro, esta competencia también permite comprender que la infraestructura vial debe ser autoexplicativa y tolerante al error humano, facilitando desplazamientos seguros mediante diseños urbanos que prioricen la vida y reduzcan la probabilidad de lesiones graves o fatales. Por ello, interpretar el entorno vial implica analizar cómo factores como la velocidad operacional, la visibilidad, la iluminación, el estado de la vía, la accesibilidad, la demarcación, la presencia de usuarios vulnerables y la gestión del tránsito influyen en la movilidad segura.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image32.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "De igual manera, esta competencia fortalece la apropiación social del espacio público, promoviendo sentido de pertenencia, corresponsabilidad y cultura ciudadana. El ciudadano deja de percibir la vía únicamente como un espacio de tránsito y comienza a entenderla como un entorno de interacción social donde el respeto por las normas, la empatía, la comunicación vial y la autorregulación contribuyen a prevenir siniestros y proteger la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "En este sentido, comprender el entorno vial significa desarrollar una visión integral de la movilidad, donde infraestructura, comportamiento humano, urbanismo y seguridad se articulan para construir ciudades más humanas, sostenibles y seguras.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image33.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Además, esta competencia tiene relación con:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ La accesibilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ El aprovechamiento seguro del espacio público.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ La percepción del riesgo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ La identidad territorial y ciudadana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ La movilidad sostenible y organizada.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Desde el Sistema Seguro, esta competencia permite reducir riesgos mediante la anticipación y la comprensión de escenarios peligrosos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "5.1.2 Movilidad idónea según el modo de transporte",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Esta competencia reconoce que cada forma de desplazamiento posee características operacionales, dinámicas de interacción, niveles de exposición al riesgo y necesidades específicas de seguridad, razón por la cual la movilidad no puede analizarse únicamente desde la perspectiva de los vehículos automotores.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde el enfoque técnico de movilidad segura y sostenible, comprender los diferentes modos de transporte implica reconocer la diversidad territorial, cultural, social y económica existente (terrestre, Marítimo, Fluvial, Férreo, Ductos, Aéreo etc) en Colombia, así como las distintas formas en que las personas se relacionan con el espacio público y ejercen su derecho a la libre circulación.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image34.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este sentido, el concepto de movilidad idónea integra múltiples formas de desplazamiento presentes en contextos urbanos, rurales, fluviales y comunitarios, incluyendo peatones, bicicletas, motocicletas, transporte público, canoas, animales de montar y medios tradicionales rurales, entendiendo que cada uno requiere competencias específicas para garantizar desplazamientos seguros, eficientes y humanizados. Esta visión se articula con los principios establecidos en la Ley 105 de 1993, la cual define el transporte como una actividad esencial al servicio del interés público y reconoce la necesidad de garantizar condiciones de acceso, seguridad, integración territorial y movilidad para toda la población.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image35.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "De igual manera, la Ley 336 de 1996 establece que la seguridad constituye un principio prioritario del sistema de transporte, señalando que la operación de cualquier modo de transporte debe orientarse a la protección de la vida, la integridad de las personas y la prestación eficiente del servicio. Bajo este marco normativo, la movilidad idónea implica desarrollar capacidades técnicas, cognitivas y comportamentales adaptadas al medio utilizado, reconociendo que no todos los actores viales enfrentan los mismos riesgos ni requieren las mismas habilidades de conducción, circulación o interacción.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde la perspectiva del Plan Nacional de Seguridad Vial 2022–2031 y del enfoque “Un Sistema Seguro para Colombia”, esta competencia adquiere una dimensión estratégica, ya que promueve la construcción de un sistema vial centrado en la vida, donde la infraestructura, los vehículos, las velocidades, el comportamiento humano y la atención a víctimas funcionen de manera articulada para reducir la ocurrencia y gravedad de los siniestros viales. El enfoque de Sistema Seguro reconoce que el error humano es inevitable, pero considera inaceptable que dicho error termine en lesiones graves o muertes, especialmente en actores vulnerables como peatones, ciclistas y motociclistas. Por ello, la movilidad idónea exige desarrollar competencias diferenciadas según el modo de transporte, fortaleciendo la percepción del riesgo, la conducción preventiva, la adaptación al entorno y la toma de decisiones seguras.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, esta competencia incorpora un enfoque de equidad de género, reconociendo que hombres y mujeres experimentan la movilidad de manera diferente debido a factores sociales, culturales, económicos y territoriales. Las mujeres, por ejemplo, suelen enfrentar mayores condiciones de vulnerabilidad relacionadas con inseguridad en el espacio público, acoso en el transporte, barreras de accesibilidad y desigualdad en los patrones de movilidad cotidiana. En consecuencia, una movilidad segura e incluyente debe garantizar condiciones de accesibilidad, protección y participación equitativa para todas las personas, independientemente de su género, edad, condición física, contexto territorial o nivel socioeconómico.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image36.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde esta perspectiva, la movilidad idónea no solo busca enseñar a utilizar correctamente un medio de transporte, sino formar ciudadanos capaces de comprender las dinámicas del territorio, adaptarse a diferentes condiciones geográficas y culturales, y ejercer una movilidad segura bajo principios de corresponsabilidad, respeto y protección colectiva. Esto resulta especialmente importante en Colombia, donde conviven realidades urbanas altamente motorizadas con territorios rurales y fluviales donde persisten formas tradicionales de movilidad asociadas a canoas, bicicletas, motocicletas rurales y animales de montar.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image37.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El análisis técnico de esta competencia evidencia que cada actor vial requiere habilidades diferenciadas según el medio utilizado, el entorno y el nivel de exposición al riesgo. Por ejemplo, el peatón necesita competencias relacionadas con percepción del riesgo, lectura del entorno y uso seguro del espacio público; el ciclista requiere habilidades de equilibrio, visibilidad y posicionamiento vial; el motociclista debe fortalecer capacidades de anticipación, control dinámico y conducción defensiva; mientras que quienes utilizan medios rurales o fluviales deben comprender factores asociados a estabilidad, condiciones climáticas, topografía y seguridad operacional.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image38.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En consecuencia, esta competencia fortalece la conducción preventiva, el uso adecuado de los medios de transporte, la adaptación segura al entorno, la protección del derecho a la movilidad y el reconocimiento de la diversidad territorial y cultural del país. Además, promueve una visión incluyente de la movilidad, donde todas las formas de desplazamiento son legítimas y deben ser protegidas mediante políticas públicas, infraestructura segura, educación vial y estrategias de gestión del riesgo alineadas con los principios de movilidad humana, sostenible y segura establecidos en el Sistema Seguro para Colombia.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "5.1.3  Valoración del riesgo y la vulnerabilidad",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La valoración del riesgo y la vulnerabilidad constituye una competencia fundamental dentro de la movilidad segura, sostenible e incluyente, ya que reconoce que todas las personas poseen limitaciones biológicas, anatómicas, fisiológicas, cognitivas y emocionales que las hacen susceptibles a sufrir lesiones graves o fatales frente a los riesgos presentes en el sistema vial. Desde esta perspectiva, la seguridad vial no puede centrarse únicamente en la circulación de vehículos o en el cumplimiento normativo, sino en la protección integral de la vida humana como eje central del sistema de movilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image39.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En el marco del enfoque de “Un Sistema Seguro para Colombia” y del Plan Nacional de Seguridad Vial 2022–2031, esta competencia reconoce que el ser humano no está diseñado biomecánicamente para soportar altas energías de impacto. La exposición a velocidades elevadas, colisiones, atropellamientos o caídas genera transferencias de energía que superan la tolerancia fisiológica del cuerpo humano, produciendo lesiones severas como traumatismos craneoencefálicos, lesiones medulares, fracturas múltiples, amputaciones y daños internos de alta complejidad. Por ello, la prevención del riesgo debe orientarse a reducir tanto la probabilidad de ocurrencia de siniestros como la gravedad de sus consecuencias.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde el enfoque técnico, esta competencia implica comprender que la vulnerabilidad vial depende de múltiples factores asociados al comportamiento humano, las condiciones del entorno, el tipo de actor vial, el modo de transporte utilizado y las condiciones de infraestructura y operación del sistema de movilidad. Los peatones, ciclistas, motociclistas, niños, personas mayores y personas con discapacidad presentan mayores niveles de vulnerabilidad debido a su limitada protección física frente a los impactos y a las barreras de accesibilidad existentes en muchos entornos urbanos y rurales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image40.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, el análisis del riesgo vial integra conceptos relacionados con la biocinética, entendida como el estudio de las fuerzas que actúan sobre el cuerpo durante el movimiento y los impactos; la ergonomía, orientada a adaptar los medios de transporte y los entornos a las capacidades humanas; la protección corporal mediante cascos, cinturones de seguridad, sistemas de retención infantil y elementos reflectivos; así como la prevención de lesiones mediante conductas seguras, velocidades controladas y sistemas de protección activa y pasiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image40.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "De igual manera, esta competencia incorpora el análisis de los efectos de sustancias químicas, alcohol, medicamentos y sustancias psicoactivas sobre las capacidades psicomotoras y cognitivas de los actores viales. La disminución de reflejos, alteración de la percepción, reducción del tiempo de reacción y deterioro de la toma de decisiones incrementan significativamente el riesgo de siniestros viales y la gravedad de sus consecuencias.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image41.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde la perspectiva de equidad de género, la valoración del riesgo y la vulnerabilidad reconoce que hombres y mujeres enfrentan condiciones diferenciadas de exposición y seguridad en la movilidad. Las mujeres suelen experimentar mayores condiciones de vulnerabilidad asociadas al acoso en el transporte público, inseguridad en el espacio público, desplazamientos vinculados al cuidado familiar y barreras de accesibilidad territorial. Asimismo, los hombres presentan mayores índices de mortalidad vial relacionados con conductas de riesgo como exceso de velocidad, conducción agresiva, sobreexposición en motocicletas y comportamientos asociados a patrones socioculturales de competitividad o sobreconfianza.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image42.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image43.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En consecuencia, las políticas públicas y estrategias de seguridad vial deben incorporar enfoques diferenciales y de género que permitan diseñar sistemas de movilidad más equitativos, accesibles y protectores para toda la población, garantizando condiciones seguras de desplazamiento sin discriminación alguna. Esto implica desarrollar infraestructura segura, iluminación adecuada, accesibilidad universal, transporte público incluyente y estrategias pedagógicas adaptadas a las distintas realidades sociales y territoriales del país.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En concordancia con la Ley 105 de 1993, el transporte constituye una actividad esencial al servicio del interés público y debe garantizar condiciones de acceso, seguridad y protección para todos los ciudadanos. Por su parte, la Ley 336 de 1996 establece que la seguridad es un principio prioritario del sistema de transporte, orientando todas las actividades del sector hacia la prevención de riesgos y la protección de la integridad humana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image44.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Bajo este marco normativo y técnico, la valoración del riesgo y la vulnerabilidad busca desarrollar competencias relacionadas con la percepción del riesgo, el autocuidado, la conciencia preventiva, la capacidad de anticipación y la toma de decisiones seguras. Esto implica formar ciudadanos capaces de identificar condiciones peligrosas, comprender las consecuencias de sus acciones, anticipar escenarios de riesgo y actuar bajo principios de corresponsabilidad y deber objetivo de cuidado.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image45.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image46.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Finalmente, esta competencia se articula directamente con los principios de Sistema Seguro y Visión Cero, los cuales establecen que el error humano es inevitable, pero las muertes y lesiones graves sí pueden prevenirse mediante sistemas de movilidad diseñados para proteger la vida. Desde esta visión, la seguridad vial deja de entenderse únicamente como una responsabilidad individual y se convierte en un compromiso colectivo donde Estado, infraestructura, vehículos, normas, educación y comportamiento humano deben interactuar de manera integrada para reducir la vulnerabilidad y construir entornos viales más humanos, seguros, sostenibles e incluyentes.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "5.1.4 Asumir la regulación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Esta competencia busca que las normas de tránsito y movilidad no sean comprendidas únicamente como imposiciones legales o mecanismos sancionatorios, sino como acuerdos sociales, técnicos y jurídicos construidos colectivamente para proteger la vida, garantizar la convivencia segura y organizar de manera eficiente el uso del espacio público. Desde esta perspectiva, la regulación vial constituye una herramienta fundamental para reducir los riesgos, prevenir siniestros viales y promover una cultura ciudadana basada en el respeto, la corresponsabilidad y el deber objetivo de cuidado.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El análisis de esta competencia permite comprender que las normas de tránsito cumplen una función preventiva y protectora dentro del sistema vial, ya que orientan el comportamiento de peatones, ciclistas, motociclistas, conductores, pasajeros y demás actores viales, estableciendo límites, prioridades, deberes y condiciones de circulación destinadas a disminuir conflictos y proteger la integridad humana. En consecuencia, la regulación no debe interpretarse únicamente desde la lógica de la sanción, sino como un instrumento de organización social orientado a preservar la vida y garantizar condiciones seguras de movilidad para toda la población.",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image47.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, esta competencia reconoce que la comprensión de la norma fortalece la cultura vial y la convivencia ciudadana, permitiendo que las personas desarrollen comportamientos seguros basados en la conciencia preventiva y no únicamente en el temor a la multa o al control policial. Cuando el ciudadano comprende el propósito técnico y humano de la regulación, se fortalece el respeto por las señales, los límites de velocidad, las prioridades de paso, los dispositivos de control y las normas de comportamiento vial, contribuyendo a construir entornos más seguros, organizados y humanizados.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image48.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "De igual manera, esta competencia incorpora el análisis del uso adecuado del espacio público, reconociendo que las vías, andenes, ciclorrutas, zonas peatonales y espacios de circulación son escenarios de interacción colectiva que deben ser utilizados bajo principios de equidad, respeto y seguridad. Esto implica comprender que el incumplimiento de las normas no solo genera infracciones administrativas, sino que también incrementa los factores de riesgo, afecta la convivencia y puede derivar en lesiones graves o pérdidas humanas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image49.png"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, la autoridad de tránsito cumple una función esencial de regulación, prevención, control y organización de la movilidad, orientada a garantizar el cumplimiento de las normas y la protección de todos los actores viales. Su papel no debe limitarse a la imposición de comparendos, sino al fortalecimiento de procesos pedagógicos, preventivos y de cultura vial que promuevan comportamientos responsables y sostenibles en la vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image50.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Esta competencia también integra conocimientos relacionados con las conductas que deben adoptarse en situaciones especiales de movilidad, tales como emergencias, congestión vehicular, condiciones climáticas adversas, presencia de usuarios vulnerables, zonas escolares, pasos peatonales, eventos masivos y escenarios de riesgo vial. En consecuencia, el ciudadano desarrolla capacidades para actuar de manera segura, anticiparse a posibles conflictos y tomar decisiones responsables bajo criterios de legalidad y protección colectiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image51.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde el enfoque de “Un Sistema Seguro para Colombia” y del Plan Nacional de Seguridad Vial 2022–2031, asumir la regulación implica reconocer que las normas, la infraestructura, las velocidades seguras, la educación vial y el comportamiento humano deben funcionar de manera articulada para prevenir muertes y lesiones graves. Bajo este modelo, el cumplimiento normativo deja de entenderse únicamente como una obligación jurídica y se convierte en una expresión de responsabilidad social y compromiso con la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image50.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde el enfoque de “Un Sistema Seguro para Colombia” y del Plan Nacional de Seguridad Vial 2022–2031, asumir la regulación implica reconocer que las normas, la infraestructura, las velocidades seguras, la educación vial y el comportamiento humano deben funcionar de manera articulada para prevenir muertes y lesiones graves. Bajo este modelo, el cumplimiento normativo deja de entenderse únicamente como una obligación jurídica y se convierte en una expresión de responsabilidad social y compromiso con la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En concordancia con la Ley 105 de 1993, la Ley 336 de 1996 y el código Nacional de tránsito, la movilidad y el transporte son actividades de interés público que deben desarrollarse bajo principios de seguridad, acceso, organización, convivencia y protección integral de los usuarios. Por ello, esta competencia busca transformar la relación del ciudadano con la norma, pasando de la obediencia basada en el miedo a la sanción hacia el cumplimiento consciente, voluntario y responsable sustentado en valores éticos, cultura ciudadana y respeto por la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En consecuencia, asumir la regulación fortalece principios esenciales para la construcción de una movilidad segura y sostenible, tales como:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Legalidad y cumplimiento normativo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Convivencia y respeto por los demás actores viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Cultura ciudadana y apropiación del espacio público.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Responsabilidad colectiva y corresponsabilidad social.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Protección integral de la vida y prevención del riesgo vial.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "✅ Respeto por la autoridad y las normas orientadas al bienestar común.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Finalmente, esta competencia promueve ciudadanos capaces de comprender que cada norma de tránsito tiene una finalidad preventiva y humanitaria. Más allá de evitar sanciones, asumir la regulación significa entender que el respeto por las reglas salva vidas, fortalece la convivencia y contribuye a construir territorios más seguros, organizados e incluyentes para todas las personas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Las competencias para la movilidad segura representan una transformación profunda de la educación vial tradicional, ya que integran dimensiones:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Técnicas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Preventivas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Sociales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Éticas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ciudadanas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Humanas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Su enfoque permite comprender que la seguridad vial no depende únicamente del conocimiento normativo, sino de la capacidad de:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ Comprender el entorno.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ Identificar riesgos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ Respetar las normas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ Adaptarse a los diferentes modos de transporte.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "✅ Actuar con corresponsabilidad y respeto por la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "5.1.5 Corresponsabilidad vial",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En esta competencia se identifican y analizan los factores sociales, culturales y comportamentales que favorecen la aparición de conductas egoístas dentro de la movilidad, tales como el atajismo, el oportunismo, la intolerancia, la agresividad vial y la territorialidad sobre el espacio público. Estas conductas representan una de las principales causas de conflicto en la vía, debido a que priorizan el interés individual sobre la seguridad colectiva, debilitando la convivencia ciudadana y aumentando los factores de riesgo asociados a los siniestros viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde esta perspectiva, el análisis de la movilidad permite comprender que muchos comportamientos inseguros se originan en la creencia errada de que los derechos individuales son absolutos y prevalecen sobre el bienestar común. Bajo esta lógica, algunos actores viales justifican conductas como invadir carriles, irrespetar señales,",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image52.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "exceder los límites de velocidad, bloquear intersecciones, no ceder el paso o utilizar de manera indebida el espacio público, siempre que dichas acciones representen una ventaja personal inmediata. Esta visión individualista y utilitarista de la movilidad se encuentra asociada al relativismo moral, donde las normas, los deberes y la ética son aceptados o rechazados dependiendo del beneficio particular que puedan generar.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image53.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En consecuencia, estas actitudes deterioran la cultura vial, generan anomia social, reducen la percepción del riesgo y normalizan comportamientos inseguros que ponen en peligro la vida de todos los actores viales. La intolerancia, la impaciencia y la territorialidad vial transforman el espacio público en un escenario de competencia y confrontación, en lugar de un entorno de convivencia, cooperación y respeto mutuo. Esto resulta especialmente crítico en contextos urbanos con altos niveles de congestión, donde la presión del tiempo y la falta de cultura ciudadana incrementan las conductas agresivas y los conflictos en la movilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image54.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Frente a esta problemática, esta competencia promueve el desarrollo de una ética de la movilidad basada en principios de corresponsabilidad, solidaridad, cooperación, empatía y respeto por la vida. Desde este enfoque, la libertad individual dentro del sistema vial no es absoluta, sino que encuentra límites en la protección de los derechos y la seguridad de los demás actores viales. En consecuencia, se fortalece la comprensión de que movilizarse de manera segura implica reconocer la existencia del otro, respetar las normas, comprender las dinámicas colectivas de la movilidad y actuar bajo principios de convivencia ciudadana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image55.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, esta competencia busca activar reglas básicas de civismo y cooperación social fundamentales para el funcionamiento seguro del sistema vial, tales como ceder el paso, respetar las prioridades de circulación, mantener velocidades seguras, permitir el cruce de peatones, facilitar la movilidad de usuarios vulnerables y promover interacciones viales basadas en el respeto y la tolerancia. Estas acciones, aunque simples, representan comportamientos esenciales para reducir conflictos, prevenir siniestros y construir entornos viales más humanos y organizados.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image56.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Desde el enfoque de Sistema Seguro y Visión Cero, esta competencia reconoce que la movilidad segura depende no solo de la infraestructura o del control institucional, sino también de la transformación de las conductas sociales que generan riesgo. Por ello, la educación vial debe orientarse a formar ciudadanos capaces de pasar de comportamientos individualistas y competitivos hacia actitudes colaborativas y preventivas que prioricen la protección integral de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image56.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este sentido, la verdadera cultura vial no se limita al cumplimiento mecánico de normas, sino que implica desarrollar conciencia ética sobre el impacto que cada decisión tiene en la seguridad colectiva. La capacidad de ceder el paso, respetar al otro, controlar la impulsividad y actuar con empatía representa uno de los mayores indicadores de madurez ciudadana y de compromiso con la movilidad segura y sostenible.",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image57.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Finalmente, esta competencia busca transformar la manera en que las personas se relacionan con el espacio público y con los demás actores viales, promoviendo una movilidad basada en la cooperación y no en la competencia; en la convivencia y no en la imposición; y en la protección de la vida por encima de cualquier interés individual o ventaja momentánea.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image57.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Estas competencias se articulan plenamente con:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El Sistema Seguro.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Visión Cero.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El Plan Nacional de Seguridad Vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La Ley Julián Esteban.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La ISO 39001.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "Todas ellas orientadas a construir una movilidad más humana, segura, sostenible y centrada en la protección integral de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "“La verdadera educación vial no forma únicamente conductores; forma ciudadanos capaces de convivir, prevenir y proteger la vida en cada decisión tomada en la vía.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image58.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La formación integral del participante no debe limitarse únicamente al aprendizaje teórico de normas y señales de tránsito; también debe orientarse al fortalecimiento de capacidades prácticas y ciudadanas que promuevan la toma de decisiones seguras, la percepción del riesgo y el respeto por los demás usuarios de la vía. Por ello, alcanzar competencias relacionadas con la conducción preventiva, el autocuidado y la convivencia vial se convierte en una herramienta fundamental para transformar comportamientos y consolidar una cultura de responsabilidad colectiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image59.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En este contexto, el participante será competente para aplicar conductas seguras en la vía, identificar factores de vulnerabilidad, respetar las señales y normas de tránsito, actuar preventivamente frente a situaciones de riesgo y promover la convivencia y la cultura vial como pilares fundamentales de la seguridad vial. Estas competencias permiten comprender que la movilidad segura depende tanto del conocimiento técnico como de la actitud responsable y consciente frente al entorno vial.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image60.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Asimismo, el fortalecimiento de estas capacidades contribuye a desarrollar conciencia sobre la importancia del autocuidado y la protección colectiva, entendiendo que cada decisión tomada en la vía tiene impacto directo sobre la vida propia y la de los demás. Bajo el enfoque del Sistema Seguro, se reconoce que el error humano puede existir; sin embargo, una ciudadanía educada y preparada puede disminuir significativamente la gravedad de las consecuencias mediante comportamientos preventivos y responsables.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "",
+    "isList": false,
+    "ilvl": 0,
+    "images": [
+      "image61.jpeg"
+    ]
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La formación en competencias ciudadanas para la movilidad segura busca, en esencia, preparar ciudadanos capaces de actuar con prudencia, empatía y responsabilidad, comprendiendo que la seguridad vial es una construcción colectiva donde todos tienen un papel fundamental en la prevención del riesgo y la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "“Ser competente en seguridad vial no significa únicamente conocer las normas; significa actuar responsablemente para proteger la vida propia y la de todos los que comparten la vía.”",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "ESTRUCTURA CURRICULAR",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 1. FUNDAMENTOS DE SEGURIDAD VIAL Y MOVILIDAD ACTIVA",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 2 Hora",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Resultado de Aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Al finalizar el módulo, el participante estará en capacidad de reconocer los principios fundamentales de la seguridad vial y la movilidad activa, identificando los riesgos a los que están expuestos los peatones, ciclistas y conductores de triciclos, así como las acciones necesarias para proteger su vida y la de los demás usuarios de las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Introducción",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad constituye una necesidad básica de todas las personas y permite el acceso a oportunidades de educación, trabajo, salud, recreación y desarrollo social. Sin embargo, la interacción permanente entre peatones, ciclistas, conductores de triciclos, motociclistas y vehículos automotores genera riesgos que pueden derivar en siniestros viales con consecuencias graves para la vida y la integridad física de las personas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "En Colombia, los peatones, ciclistas y conductores de triciclos son considerados actores viales vulnerables debido a la limitada protección física que poseen frente a una colisión o incidente de tránsito. Por esta razón, las políticas públicas de seguridad vial, el Sistema Seguro y el Plan Nacional de Seguridad Vial promueven acciones orientadas a proteger estos usuarios mediante infraestructura segura, educación vial, regulación del tránsito y fortalecimiento de la cultura ciudadana.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad activa, entendida como aquella que utiliza la fuerza humana para desplazarse, como caminar, montar bicicleta o conducir triciclos, representa una alternativa sostenible que aporta beneficios a la salud, al medio ambiente y a la calidad de vida de las comunidades. No obstante, para que esta movilidad sea segura es indispensable que todos los actores viales conozcan los riesgos existentes y adopten comportamientos responsables durante sus desplazamientos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "CONCEPTO DE MOVILIDAD SEGURA",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad segura es el conjunto de condiciones, comportamientos, infraestructuras y acciones que permiten a las personas desplazarse minimizando los riesgos de sufrir lesiones o perder la vida en las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Según la Agencia Nacional de Seguridad Vial (ANSV), la movilidad segura busca garantizar que todos los usuarios de las vías puedan realizar sus desplazamientos en condiciones de protección, accesibilidad y respeto por la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Principios de la Movilidad Segura",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Protección de la vida como valor supremo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Respeto por las normas de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Responsabilidad compartida.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Inclusión de todos los actores viales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Accesibilidad universal.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Convivencia y respeto mutuo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Aplicación para Peatones, Ciclistas y Conductores de Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad segura implica:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Utilizar adecuadamente la infraestructura disponible.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Respetar señales y dispositivos de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Mantener conductas preventivas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Evitar acciones que generen riesgos para sí mismos o para otros usuarios.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "SISTEMA SEGURO",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El Sistema Seguro es el enfoque adoptado por Colombia mediante el Plan Nacional de Seguridad Vial 2022-2031, el cual reconoce que las personas pueden cometer errores y que el sistema de movilidad debe diseñarse para evitar que esos errores ocasionen lesiones graves o muertes.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Este modelo establece que la seguridad vial es una responsabilidad compartida entre autoridades, diseñadores de infraestructura, empresas, fabricantes de vehículos y usuarios de las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Componentes del Sistema Seguro",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Personas Seguras",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Promueve comportamientos responsables y el cumplimiento de las normas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Infraestructura Segura",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Diseño de vías que protejan especialmente a los usuarios vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Vehículos Seguros",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Incorporación de elementos de seguridad activa y pasiva.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Velocidades Seguras",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Control y gestión de velocidades para reducir la gravedad de los siniestros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Atención Integral a Víctimas",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Respuesta rápida y oportuna ante emergencias viales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Aplicación a la Movilidad Activa",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El Sistema Seguro busca garantizar:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Cruces peatonales seguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Ciclorrutas protegidas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Espacios adecuados para triciclos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Reducción de velocidades en zonas urbanas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Protección de usuarios vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "3. ACTORES VIALES VULNERABLES",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Los actores viales vulnerables son aquellas personas que, debido a la ausencia de una estructura de protección física, presentan mayor riesgo de sufrir lesiones graves o fatales durante un siniestro vial.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Peatones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Son las personas que se desplazan caminando o utilizan ayudas para la movilidad como bastones, sillas de ruedas o caminadores.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Riesgos frecuentes",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Atropellamientos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Cruces inseguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Distracciones.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Falta de infraestructura peatonal.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ciclistas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Son quienes utilizan bicicletas como medio de transporte, recreación o actividad deportiva.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Riesgos frecuentes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Colisiones con vehículos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Falta de visibilidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Maniobras peligrosas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Deficiencias en la infraestructura ciclista.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Conductores de Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Corresponde a personas que utilizan triciclos de carga, pasajeros o de uso personal para realizar actividades económicas o desplazamientos cotidianos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Riesgos frecuentes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Baja visibilidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Diferencias de velocidad con otros vehículos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Falta de espacios exclusivos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Exposición directa ante colisiones.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Protección Especial",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La Ley 2251 de 2022 y el Plan Nacional de Seguridad Vial establecen la necesidad de priorizar la protección de estos usuarios debido a su mayor nivel de vulnerabilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "4. IMPORTANCIA DE LA MOVILIDAD ACTIVA",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La movilidad activa corresponde a los desplazamientos realizados mediante el esfuerzo físico de las personas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ejemplos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Caminar.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Utilizar bicicletas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Utilizar triciclos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Patines y otros medios no motorizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Beneficios para la Salud",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Reduce enfermedades cardiovasculares.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Disminuye el sedentarismo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Mejora la salud física y mental.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Promueve estilos de vida saludables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Beneficios para el Medio Ambiente",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Reduce emisiones contaminantes.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Disminuye el ruido urbano.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Contribuye a ciudades sostenibles.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Beneficios para la Movilidad",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Reduce la congestión vehicular.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Optimiza el uso del espacio público.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Favorece la integración social.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Movilidad Activa y Seguridad Vial",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Para que la movilidad activa sea segura es necesario:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Contar con infraestructura adecuada.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Respetar las normas de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Promover la educación vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Fortalecer la cultura ciudadana.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "5. PROBLEMÁTICA DE LA SINIESTRALIDAD VIAL",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La siniestralidad vial constituye uno de los principales problemas de salud pública en Colombia y el mundo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Los peatones y ciclistas representan un porcentaje significativo de las víctimas fatales y lesionadas debido a su condición de vulnerabilidad frente a los vehículos motorizados.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Principales Causas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Factores Humanos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Distracción.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Exceso de velocidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Consumo de alcohol.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Incumplimiento de normas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Factores de Infraestructura",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Ausencia de andenes.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Deficiencia de ciclorrutas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Señalización insuficiente.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Cruces inseguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Factores Vehiculares",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Fallas mecánicas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Vehículos inseguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Factores Ambientales",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Lluvia.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Baja visibilidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Condiciones climáticas adversas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Consecuencias",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Lesiones graves.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Discapacidad permanente.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Pérdidas económicas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Impacto familiar y social.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Fallecimientos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Estrategias de Prevención",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Educación vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Respeto por las normas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Protección de usuarios vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Infraestructura segura.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Prrafodelista",
+    "text": "Gestión de velocidades.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Epilogo del modulo",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "La seguridad vial es una responsabilidad compartida que requiere la participación activa de peatones, ciclistas, conductores de triciclos, autoridades y demás usuarios de las vías. Comprender los principios de la movilidad segura, reconocer la importancia de la movilidad activa y conocer los riesgos asociados a la siniestralidad vial permite fortalecer comportamientos responsables orientados a la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover una cultura de respeto, autocuidado y convivencia en la vía constituye el primer paso para construir entornos más seguros, inclusivos y sostenibles para todos los actores viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 2. MARCO NORMATIVO PARA ACTORES VIALES NO MOTORIZADOS",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 2 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Resultado de Aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Al finalizar este módulo, el participante estará en capacidad de identificar la normatividad que regula el comportamiento de peatones, ciclistas y conductores de triciclos en Colombia, reconociendo sus derechos, deberes, prohibiciones e infracciones, con el fin de promover una movilidad segura y el respeto por la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "Introducción",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Los peatones, ciclistas y conductores de triciclos constituyen actores fundamentales dentro del sistema de movilidad y, al mismo tiempo, hacen parte de los usuarios más vulnerables de las vías debido a la limitada protección física que poseen frente a los vehículos motorizados.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Por esta razón, el Estado colombiano ha desarrollado un conjunto de normas orientadas a garantizar su protección, promover la movilidad activa y establecer reglas claras para su circulación segura. Estas disposiciones se encuentran principalmente en la Ley 769 de 2002 (Código Nacional de Tránsito Terrestre), la Ley 1811 de 2016 (Ley Pro-Bici), la Ley 2251 de 2022 (Ley Julián Esteban) y el Decreto 1430 de 2022 mediante el cual se adoptó el Plan Nacional de Seguridad Vial 2022-2031.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "El conocimiento de estas normas permite que los actores viales no motorizados ejerzan adecuadamente sus derechos, cumplan sus deberes y adopten comportamientos seguros orientados a la prevención de siniestros viales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "1. LEY 769 DE 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Código Nacional de Tránsito Terrestre",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ámbito de Aplicación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "El artículo 1 establece que las normas del Código regulan la circulación de peatones, ciclistas, conductores, pasajeros y demás usuarios de las vías públicas y privadas abiertas al público.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Definiciones Importantes (Artículo 2)",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo4",
+    "text": "Peatón",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Persona que transita a pie por una vía.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo4",
+    "text": "Ciclista",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Conductor de bicicleta o triciclo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo4",
+    "text": "Ciclorruta",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Vía destinada exclusivamente para la circulación de bicicletas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo4",
+    "text": "Ciclovía",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Espacio destinado temporalmente para la circulación de peatones, bicicletas y triciclos.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "2. NORMAS DE COMPORTAMIENTO PARA PEATONES",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Artículos 55 al 59 del Código Nacional de Tránsito",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Derechos de los Peatones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Utilizar andenes y zonas peatonales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cruzar por pasos peatonales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Tener prelación en cruces señalizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ser protegidos como usuarios vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Deberes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Transitar por andenes y zonas destinadas para peatones.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cruzar por sitios autorizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Respetar semáforos y señales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "No invadir la calzada de forma imprudente.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Prohibiciones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cruzar por lugares no autorizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Transitar sobre vías férreas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Invadir carriles de circulación vehicular sin necesidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ubicarse en sitios que dificulten la movilidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Sanciones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "El Código Nacional de Tránsito establece que los peatones que incumplan las normas de comportamiento podrán ser objeto de medidas pedagógicas y sanciones previstas por la ley. Históricamente se contempló multa equivalente a un salario mínimo diario legal vigente para determinadas conductas prohibidas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "NORMAS PARA CICLISTAS Y CONDUCTORES DE TRICICLOS",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Artículo 94",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Normas Generales para Bicicletas y Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Los conductores de bicicletas y triciclos deberán:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular por la derecha de la vía.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Mantener distancia prudente respecto al borde de la calzada.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Respetar señales de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Utilizar las vías habilitadas para su circulación.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "No utilizar vías exclusivas para transporte público cuando esté prohibido.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Artículo 95",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Normas Específicas para Bicicletas y Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Modificado por la Ley 1811 de 2016.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Los ciclistas y conductores de triciclos deberán:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Obligaciones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Transitar ocupando un carril.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular por ciclorrutas cuando existan.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Utilizar elementos reflectivos en horario nocturno.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Utilizar casco cuando corresponda.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Señalizar maniobras de giro y cambio de carril.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Mantener el vehículo en condiciones seguras.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular en el sentido autorizado de la vía.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Prohibiciones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular sobre andenes y espacios peatonales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Sujetarse de vehículos en movimiento.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Transportar objetos que dificulten la conducción.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Realizar maniobras peligrosas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular por vías donde esté expresamente prohibido.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Inmovilización",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "La no utilización del casco cuando sea obligatorio puede dar lugar a la inmovilización del vehículo.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "4. LEY 1811 DE 2016",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Ley Pro-Bici",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Esta ley promovió el uso de la bicicleta como medio de transporte sostenible y modificó varias disposiciones del Código Nacional de Tránsito.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Aspectos Relevantes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Reconocimiento de la bicicleta como medio de transporte.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecimiento de la infraestructura ciclista.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Protección especial para ciclistas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Modificación del artículo 95 sobre normas para bicicletas y triciclos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Priorización de la movilidad activa.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "5. LEY 2251 DE 2022",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Ley Julián Esteban",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Principales Aportes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecimiento de la educación vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Protección de actores viales vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promoción de entornos escolares seguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Implementación de medidas para reducir la siniestralidad vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Incorporación de principios del Sistema Seguro.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Su enfoque está orientado a proteger especialmente peatones, niños, ciclistas y demás usuarios vulnerables de las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "DECRETO 1430 DE 2022",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "Plan Nacional de Seguridad Vial 2022-2031",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Adopta el enfoque de Sistema Seguro en Colombia.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Establece",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Protección prioritaria de usuarios vulnerables.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Infraestructura segura para peatones y ciclistas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Gestión de velocidades seguras.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Fortalecimiento de la movilidad activa.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Responsabilidad compartida entre todos los actores del sistema vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "RESPONSABILIDAD COMPARTIDA",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "La seguridad vial no depende únicamente de peatones, ciclistas o conductores.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "La responsabilidad es compartida entre:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Autoridades",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Diseñar infraestructura segura.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Realizar control y vigilancia.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Conductores",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Respetar la prioridad de peatones y ciclistas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Peatones",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cumplir las normas de comportamiento.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Ciclistas y Conductores de Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular respetando las disposiciones del Código Nacional de Tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Empresas y Comunidad",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Promover una cultura de seguridad vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "Principales Infracciones de Peatones, Ciclistas y Conductores de Triciclos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Conducta",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Norma Aplicable",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cruzar por sitios no autorizados",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Arts. 55 al 59 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Invadir la calzada sin precaución",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Arts. 55 al 59 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular en bicicleta sobre andenes",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Art. 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "No utilizar ciclorrutas cuando existan",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Art. 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Circular en contravía",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Art. 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Sujetarse de vehículos en movimiento",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Art. 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "No respetar señales de tránsito",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Arts. 94 y 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Realizar maniobras peligrosas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Arts. 94 y 95 Ley 769 de 2002",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "Epilogo del modulo",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "La normatividad colombiana reconoce a los peatones, ciclistas y conductores de triciclos como actores viales prioritarios dentro del Sistema Seguro. El cumplimiento de las disposiciones establecidas en la Ley 769 de 2002, la Ley 1811 de 2016, la Ley 2251 de 2022 y el Decreto 1430 de 2022 permite fortalecer la convivencia vial, reducir los riesgos asociados a la movilidad activa y garantizar una mayor protección de la vida en las vías.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "NormalWeb",
+    "text": "La seguridad vial es una responsabilidad compartida y comienza con el respeto por las normas, la infraestructura y los demás usuarios del sistema de movilidad.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 3. PEATÓN SEGURO",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 4 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Contenidos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Derechos y deberes del peatón.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Uso seguro de andenes y pasos peatonales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cruce seguro de intersecciones.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Riesgos asociados a distracciones.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Protección de niños y adultos mayores.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Movilidad de personas con discapacidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Resultado de aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Aplicar medidas de autoprotección durante los desplazamientos peatonales.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 4. CICLISTA SEGURO",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 4 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Contenidos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Derechos y deberes del ciclista.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Normas de circulación.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Uso adecuado de ciclorrutas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Elementos de protección personal.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Señalización manual de maniobras.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Convivencia con vehículos motorizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Resultado de aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Implementar prácticas seguras durante la circulación en bicicleta.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 5. INFRAESTRUCTURA Y SEÑALIZACIÓN PARA ACTORES NO MOTORIZADOS",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 2 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Contenidos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Señalización peatonal.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Señalización para ciclistas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Zonas escolares.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Pasos seguros.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ciclocarriles y ciclorrutas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Accesibilidad universal.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Resultado de aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Reconocer la infraestructura destinada a la protección de los usuarios vulnerables.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo2",
+    "text": "MÓDULO 6. FACTORES DE RIESGO Y PREVENCIÓN DE SINIESTROS",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Duración: 2 Horas",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Contenidos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Distracciones durante los desplazamientos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Uso del celular.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Condiciones climáticas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Factores de visibilidad.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Velocidad de los vehículos motorizados.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Recomendaciones para una movilidad segura.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Resultado de aprendizaje",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "Identificar riesgos y adoptar medidas preventivas para la protección de la vida.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "METODOLOGÍA",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "El curso se desarrollará mediante:",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Exposición magistral.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Talleres participativos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Análisis de casos reales.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Videos educativos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Actividades prácticas.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Ejercicios de identificación de riesgos.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Evaluación diagnóstica y final.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "RECURSOS DE FORMACIÓN",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Talento Humano",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Profesional en Seguridad Vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Instructor en Movilidad Segura.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Recursos Tecnológicos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Computador.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Video beam.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Plataforma virtual (si aplica).",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo3",
+    "text": "Material Didáctico",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Manual del participante.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Guías de trabajo.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Cartillas de seguridad vial.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Señales de tránsito.",
+    "isList": true,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "CRITERIOS DE EVALUACIÓN",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Criterio",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Valor",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Participación",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "20%",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Talleres prácticos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "30%",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Evaluación de conocimientos",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "40%",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "Actitud y compromiso",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "",
+    "text": "10%",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "Ttulo1",
+    "text": "CERTIFICACIÓN",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "p",
+    "pStyle": "isselectedend",
+    "text": "La Fundación Finstruvial otorgará certificado de participación a quienes asistan como mínimo al 80 % de la intensidad horaria programada y desarrollen satisfactoriamente las actividades académicas establecidas.",
+    "isList": false,
+    "ilvl": 0,
+    "images": []
+  },
+  {
+    "type": "table",
+    "rows": [
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"65DEF42F\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Ítem",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"354AA83C\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Descripción"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"7BFDB4E5\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Nombre del Curso",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"4F11ACED\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:bookmarkStart w:id=\"0\" w:name=\"_GoBack\"/><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Actores Viales No Motorizados"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"1FF38C46\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Área de Formación",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"5D591B97\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Seguridad Vial"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"76480999\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Tipo de Formación",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"44A523E0\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Curso de Capacitación"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"4A428173\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Intensidad Horaria",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"746CE92C\" w14:textId=\"77EA7C3B\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"002A45ED\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>20  Horas"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"01B792B6\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Modalidad",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"7A83EF22\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Presencial, Virtual o Mixta"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"0B73C213\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Certificación",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"72E8FE82\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Certificado de Participación"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"04FDBD98\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Dirigido a",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"155F1E27\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Peatones, ciclistas, estudiantes, docentes, líderes comunitarios, empresas, organismos de tránsito y comunidad en general"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"165561BA\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Requisitos",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"6492CF25\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"002A45ED\"><w:pPr><w:pBdr><w:top w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:left w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bottom w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:right w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:between w:val=\"single\" w:sz=\"4\" w:space=\"1\" w:color=\"auto\"/><w:bar w:val=\"single\" w:sz=\"4\" w:color=\"auto\"/></w:pBdr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Ninguno"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "rows": [
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"29A5CEF9\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Conducta",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"5901E4B9\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Norma Aplicable"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"621AACC8\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Cruzar por sitios no autorizados",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"34635278\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Arts. 55 al 59 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"2915DDCC\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Invadir la calzada sin precaución",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"46EA96D4\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Arts. 55 al 59 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"616EBE9E\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Circular en bicicleta sobre andenes",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"7093AAD5\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Art. 95 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"611CDDA7\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t xml:space=\"preserve\">No utilizar  ciclorrutas  cuando existan",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"2B7045D5\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Art. 95 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"1580789E\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Circular en contravía",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"7CA007C8\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Art. 95 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"1208A512\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Sujetarse de vehículos en movimiento",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"70B15032\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Art. 95 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"0B442F0B\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>No respetar señales de tránsito",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"51CD6C19\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Arts. 94 y 95 Ley 769 de 2002"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"5D1AFB6C\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Realizar maniobras peligrosas",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"6F2C50F2\" w14:textId=\"77777777\" w:rsidR=\"00E678CF\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"00E678CF\" w:rsidP=\"00E678CF\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Arts. 94 y 95 Ley 769 de 2002"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "rows": [
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"78D7F3CC\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Criterio",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"0FB0C3CF\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Valor"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"49DE8611\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Participación",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"78CA0FF7\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>20%"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"1D66E1EC\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Talleres prácticos",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"0EF5D4CF\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>30%"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"5E8FB9A6\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Evaluación de conocimientos",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"4AD2047F\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>40%"
+      ],
+      [
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"7C3684C3\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>Actitud y compromiso",
+        "<w:tcPr><w:tcW w:w=\"0\" w:type=\"auto\"/><w:vAlign w:val=\"center\"/><w:hideMark/></w:tcPr><w:p w14:paraId=\"52901943\" w14:textId=\"77777777\" w:rsidR=\"009D0166\" w:rsidRPr=\"006A7F33\" w:rsidRDefault=\"009D0166\" w:rsidP=\"00025DCA\"><w:pPr><w:jc w:val=\"both\"/><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr></w:pPr><w:r w:rsidRPr=\"006A7F33\"><w:rPr><w:rFonts w:ascii=\"Arial\" w:hAnsi=\"Arial\" w:cs=\"Arial\"/></w:rPr><w:t>10%"
+      ]
+    ]
+  }
+]

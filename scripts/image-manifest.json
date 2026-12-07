@@ -1,0 +1,846 @@
+{
+  "generatedAt": "2026-06-18T17:15:09.804Z",
+  "total": 51,
+  "present": 50,
+  "missing": 1,
+  "slots": [
+    {
+      "path": "assets/img/modulos/modulo-1-pcr.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-2-trauma.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-3-via-aerea.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-4-conceptos.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-5-cardiovascular.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-6-respiratorio.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-7-neurologico.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-8-abdomen.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/modulos/modulo-9-anexos.webp",
+      "sourceFile": "index.html",
+      "cardIndex": "",
+      "cardTitle": "",
+      "exists": true,
+      "type": "modulo"
+    },
+    {
+      "path": "assets/img/clase1/algoritmo-rcp-inicial.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "06",
+      "cardTitle": "Fibrilación ventricular y desfibrilación precoz",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/cadena-supervivencia.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "07",
+      "cardTitle": "Cadena de supervivencia",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/imagen-1.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "09",
+      "cardTitle": "Valoremos un caso — Activación del SME",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/compresiones-toracicas.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "10",
+      "cardTitle": "Compresiones torácicas",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/desfibrilacion-parches.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "12",
+      "cardTitle": "Desfibrilación",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/algoritmo-fv-tv.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "14",
+      "cardTitle": "Acciones en FV/TV sin pulso",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/algoritmo-aesp-asistolia.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "15",
+      "cardTitle": "Acciones en AESP / Asistolia",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase1/imagen-2.webp",
+      "sourceFile": "clase1.html",
+      "cardIndex": "17",
+      "cardTitle": "Resumen conceptual PCR",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/muerte-trimodal-trauma.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "01",
+      "cardTitle": "Manejo inicial del paciente traumatizado",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/evaluacion-primaria-abcde.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "03",
+      "cardTitle": "Evaluación primaria — A y B",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/signos-fractura-base-craneo.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "06",
+      "cardTitle": "Shock en trauma y TEC",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/neumotorax-tension-puncion.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "07",
+      "cardTitle": "Trauma medular y de tórax",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/mapa-radicular-medular.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "08",
+      "cardTitle": "Trauma abdominopélvico y extremidades",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase2/imagen-1.webp",
+      "sourceFile": "clase2.html",
+      "cardIndex": "09",
+      "cardTitle": "Categorización y trauma score",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/factores-obstruccion-va.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "01",
+      "cardTitle": "Manejo de la vía aérea en emergencias",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/auxiliares-va-permeable.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "02",
+      "cardTitle": "Permeabilizar y auxiliares simples",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/intubacion-orotraqueal.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "03",
+      "cardTitle": "Intubación orotraqueal (IOT)",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/secuencia-rapida-intubacion.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "04",
+      "cardTitle": "Secuencia de Rápida Intubación (SRI)",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/cricotiroidotomia-anatomia.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "05",
+      "cardTitle": "Vía aérea de rescate",
+      "exists": false,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase3/imagen-1.webp",
+      "sourceFile": "clase3.html",
+      "cardIndex": "06",
+      "cardTitle": "Síntesis vía aérea",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/imagen-1.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "02",
+      "cardTitle": "Seguridad en la escena",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/primer-contacto-abc.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "03",
+      "cardTitle": "Primer contacto y valoración vital inicial",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/imagen-2.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "04",
+      "cardTitle": "Interrogatorio dirigido",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/dolor-abdominal-localizacion.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "05",
+      "cardTitle": "Valoración del síntoma — Regla CALMAE",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/dolor-pecho-localizacion.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "06",
+      "cardTitle": "Electrocardiografía básica",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase4/compromiso-pulmonar-segmentos.webp",
+      "sourceFile": "clase4.html",
+      "cardIndex": "08",
+      "cardTitle": "Radiografía de tórax y laboratorio",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase5/valoracion-dolor-pecho.webp",
+      "sourceFile": "clase5.html",
+      "cardIndex": "01",
+      "cardTitle": "Dolor de pecho — Valoración inicial",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase5/imagen-1.webp",
+      "sourceFile": "clase5.html",
+      "cardIndex": "07",
+      "cardTitle": "Crisis hipertensiva",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase6/valoracion-disnea.webp",
+      "sourceFile": "clase6.html",
+      "cardIndex": "01",
+      "cardTitle": "Disnea — Valoración inicial",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase6/imagen-1.webp",
+      "sourceFile": "clase6.html",
+      "cardIndex": "04",
+      "cardTitle": "Neumonía aguda de la comunidad (NAC)",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase7/valoracion-cefalea.webp",
+      "sourceFile": "clase7.html",
+      "cardIndex": "01",
+      "cardTitle": "Cefalea — Valoración inicial",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase7/imagen-1.webp",
+      "sourceFile": "clase7.html",
+      "cardIndex": "03",
+      "cardTitle": "Accidente cerebrovascular (ACV)",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase7/imagen-2.webp",
+      "sourceFile": "clase7.html",
+      "cardIndex": "04",
+      "cardTitle": "Convulsiones y estado de conciencia alterado",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase7/escala-glasgow.webp",
+      "sourceFile": "clase7.html",
+      "cardIndex": "05",
+      "cardTitle": "Escala de Glasgow y meningitis",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase8/valoracion-dolor-abdominal.webp",
+      "sourceFile": "clase8.html",
+      "cardIndex": "01",
+      "cardTitle": "Dolor abdominal — Valoración inicial",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase8/imagen-1.webp",
+      "sourceFile": "clase8.html",
+      "cardIndex": "03",
+      "cardTitle": "Cólico renal",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase8/imagen-2.webp",
+      "sourceFile": "clase8.html",
+      "cardIndex": "04",
+      "cardTitle": "Cetoacidosis diabética (CAD)",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase8/acido-base-arbol.webp",
+      "sourceFile": "clase8.html",
+      "cardIndex": "05",
+      "cardTitle": "Equilibrio ácido-base y electrolitos",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase9/anafilaxia-adrenalina.webp",
+      "sourceFile": "clase9.html",
+      "cardIndex": "01",
+      "cardTitle": "Reacción anafiláctica",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase9/imagen-1.webp",
+      "sourceFile": "clase9.html",
+      "cardIndex": "03",
+      "cardTitle": "Quemaduras, golpe de calor e hipotermia",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase9/imagen-2.webp",
+      "sourceFile": "clase9.html",
+      "cardIndex": "04",
+      "cardTitle": "Otros cuadros frecuentes",
+      "exists": true,
+      "type": "generica"
+    },
+    {
+      "path": "assets/img/clase9/formulas-emergencias.webp",
+      "sourceFile": "clase9.html",
+      "cardIndex": "05",
+      "cardTitle": "Fórmulas y datos de referencia",
+      "exists": true,
+      "type": "generica"
+    }
+  ],
+  "byModule": {
+    "index.html": [
+      {
+        "path": "assets/img/modulos/modulo-1-pcr.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-2-trauma.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-3-via-aerea.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-4-conceptos.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-5-cardiovascular.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-6-respiratorio.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-7-neurologico.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-8-abdomen.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      },
+      {
+        "path": "assets/img/modulos/modulo-9-anexos.webp",
+        "sourceFile": "index.html",
+        "cardIndex": "",
+        "cardTitle": "",
+        "exists": true,
+        "type": "modulo"
+      }
+    ],
+    "clase1.html": [
+      {
+        "path": "assets/img/clase1/algoritmo-rcp-inicial.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "06",
+        "cardTitle": "Fibrilación ventricular y desfibrilación precoz",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/cadena-supervivencia.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "07",
+        "cardTitle": "Cadena de supervivencia",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/imagen-1.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "09",
+        "cardTitle": "Valoremos un caso — Activación del SME",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/compresiones-toracicas.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "10",
+        "cardTitle": "Compresiones torácicas",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/desfibrilacion-parches.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "12",
+        "cardTitle": "Desfibrilación",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/algoritmo-fv-tv.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "14",
+        "cardTitle": "Acciones en FV/TV sin pulso",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/algoritmo-aesp-asistolia.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "15",
+        "cardTitle": "Acciones en AESP / Asistolia",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase1/imagen-2.webp",
+        "sourceFile": "clase1.html",
+        "cardIndex": "17",
+        "cardTitle": "Resumen conceptual PCR",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase2.html": [
+      {
+        "path": "assets/img/clase2/muerte-trimodal-trauma.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "01",
+        "cardTitle": "Manejo inicial del paciente traumatizado",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase2/evaluacion-primaria-abcde.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "03",
+        "cardTitle": "Evaluación primaria — A y B",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase2/signos-fractura-base-craneo.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "06",
+        "cardTitle": "Shock en trauma y TEC",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase2/neumotorax-tension-puncion.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "07",
+        "cardTitle": "Trauma medular y de tórax",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase2/mapa-radicular-medular.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "08",
+        "cardTitle": "Trauma abdominopélvico y extremidades",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase2/imagen-1.webp",
+        "sourceFile": "clase2.html",
+        "cardIndex": "09",
+        "cardTitle": "Categorización y trauma score",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase3.html": [
+      {
+        "path": "assets/img/clase3/factores-obstruccion-va.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "01",
+        "cardTitle": "Manejo de la vía aérea en emergencias",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase3/auxiliares-va-permeable.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "02",
+        "cardTitle": "Permeabilizar y auxiliares simples",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase3/intubacion-orotraqueal.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "03",
+        "cardTitle": "Intubación orotraqueal (IOT)",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase3/secuencia-rapida-intubacion.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "04",
+        "cardTitle": "Secuencia de Rápida Intubación (SRI)",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase3/cricotiroidotomia-anatomia.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "05",
+        "cardTitle": "Vía aérea de rescate",
+        "exists": false,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase3/imagen-1.webp",
+        "sourceFile": "clase3.html",
+        "cardIndex": "06",
+        "cardTitle": "Síntesis vía aérea",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase4.html": [
+      {
+        "path": "assets/img/clase4/imagen-1.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "02",
+        "cardTitle": "Seguridad en la escena",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase4/primer-contacto-abc.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "03",
+        "cardTitle": "Primer contacto y valoración vital inicial",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase4/imagen-2.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "04",
+        "cardTitle": "Interrogatorio dirigido",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase4/dolor-abdominal-localizacion.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "05",
+        "cardTitle": "Valoración del síntoma — Regla CALMAE",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase4/dolor-pecho-localizacion.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "06",
+        "cardTitle": "Electrocardiografía básica",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase4/compromiso-pulmonar-segmentos.webp",
+        "sourceFile": "clase4.html",
+        "cardIndex": "08",
+        "cardTitle": "Radiografía de tórax y laboratorio",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase5.html": [
+      {
+        "path": "assets/img/clase5/valoracion-dolor-pecho.webp",
+        "sourceFile": "clase5.html",
+        "cardIndex": "01",
+        "cardTitle": "Dolor de pecho — Valoración inicial",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase5/imagen-1.webp",
+        "sourceFile": "clase5.html",
+        "cardIndex": "07",
+        "cardTitle": "Crisis hipertensiva",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase6.html": [
+      {
+        "path": "assets/img/clase6/valoracion-disnea.webp",
+        "sourceFile": "clase6.html",
+        "cardIndex": "01",
+        "cardTitle": "Disnea — Valoración inicial",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase6/imagen-1.webp",
+        "sourceFile": "clase6.html",
+        "cardIndex": "04",
+        "cardTitle": "Neumonía aguda de la comunidad (NAC)",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase7.html": [
+      {
+        "path": "assets/img/clase7/valoracion-cefalea.webp",
+        "sourceFile": "clase7.html",
+        "cardIndex": "01",
+        "cardTitle": "Cefalea — Valoración inicial",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase7/imagen-1.webp",
+        "sourceFile": "clase7.html",
+        "cardIndex": "03",
+        "cardTitle": "Accidente cerebrovascular (ACV)",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase7/imagen-2.webp",
+        "sourceFile": "clase7.html",
+        "cardIndex": "04",
+        "cardTitle": "Convulsiones y estado de conciencia alterado",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase7/escala-glasgow.webp",
+        "sourceFile": "clase7.html",
+        "cardIndex": "05",
+        "cardTitle": "Escala de Glasgow y meningitis",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase8.html": [
+      {
+        "path": "assets/img/clase8/valoracion-dolor-abdominal.webp",
+        "sourceFile": "clase8.html",
+        "cardIndex": "01",
+        "cardTitle": "Dolor abdominal — Valoración inicial",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase8/imagen-1.webp",
+        "sourceFile": "clase8.html",
+        "cardIndex": "03",
+        "cardTitle": "Cólico renal",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase8/imagen-2.webp",
+        "sourceFile": "clase8.html",
+        "cardIndex": "04",
+        "cardTitle": "Cetoacidosis diabética (CAD)",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase8/acido-base-arbol.webp",
+        "sourceFile": "clase8.html",
+        "cardIndex": "05",
+        "cardTitle": "Equilibrio ácido-base y electrolitos",
+        "exists": true,
+        "type": "generica"
+      }
+    ],
+    "clase9.html": [
+      {
+        "path": "assets/img/clase9/anafilaxia-adrenalina.webp",
+        "sourceFile": "clase9.html",
+        "cardIndex": "01",
+        "cardTitle": "Reacción anafiláctica",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase9/imagen-1.webp",
+        "sourceFile": "clase9.html",
+        "cardIndex": "03",
+        "cardTitle": "Quemaduras, golpe de calor e hipotermia",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase9/imagen-2.webp",
+        "sourceFile": "clase9.html",
+        "cardIndex": "04",
+        "cardTitle": "Otros cuadros frecuentes",
+        "exists": true,
+        "type": "generica"
+      },
+      {
+        "path": "assets/img/clase9/formulas-emergencias.webp",
+        "sourceFile": "clase9.html",
+        "cardIndex": "05",
+        "cardTitle": "Fórmulas y datos de referencia",
+        "exists": true,
+        "type": "generica"
+      }
+    ]
+  }
+}

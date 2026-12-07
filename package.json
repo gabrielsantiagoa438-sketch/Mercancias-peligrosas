@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "angular": "^1.8.3"
+  },
+  "scripts": {
+    "prepare:argo": "node scripts/prepare-argo-paquete.mjs",
+    "build:mercancias": "python scripts/generate-contenido-expandido.py && node scripts/build-mercancias-peligrosas.mjs"
+  }
+}

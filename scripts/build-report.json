@@ -1,0 +1,416 @@
+{
+  "course": "Transporte de Mercancias Peligrosas",
+  "modules": [
+    {
+      "id": 1,
+      "title": "MODULO 1. CONOCIMIENTOS GENERALES Y NORMATIVA",
+      "lessons": 7,
+      "cards": 112,
+      "evaluationMode": "wheel",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 2,
+      "title": "MODULO 2. SGA, CLASIFICACIÓN Y DOCUMENTACIÓN",
+      "lessons": 6,
+      "cards": 96,
+      "evaluationMode": "dice",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 3,
+      "title": "MODULO 3. CLASE 1 — EXPLOSIVOS",
+      "lessons": 4,
+      "cards": 56,
+      "evaluationMode": "cards",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 4,
+      "title": "MODULO 4. CLASE 2 — GASES",
+      "lessons": 4,
+      "cards": 60,
+      "evaluationMode": "slot",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 5,
+      "title": "MODULO 5. CLASE 3 — LÍQUIDOS INFLAMABLES",
+      "lessons": 4,
+      "cards": 64,
+      "evaluationMode": "wheel",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 6,
+      "title": "MODULO 6. CLASE 4 — SÓLIDOS INFLAMABLES",
+      "lessons": 4,
+      "cards": 54,
+      "evaluationMode": "dice",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 7,
+      "title": "MODULO 7. CLASES 5 Y 6 — COMBURENTES Y TÓXICOS",
+      "lessons": 5,
+      "cards": 73,
+      "evaluationMode": "cards",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 8,
+      "title": "MODULO 8. CLASES 7 Y 8 — RADIOACTIVOS Y CORROSIVOS",
+      "lessons": 5,
+      "cards": 80,
+      "evaluationMode": "slot",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 9,
+      "title": "MODULO 9. CLASE 9 — MERCANCÍAS VARIAS",
+      "lessons": 3,
+      "cards": 44,
+      "evaluationMode": "wheel",
+      "evaluationQuestions": 10
+    },
+    {
+      "id": 10,
+      "title": "MODULO 10. EMERGENCIAS, PRIMEROS AUXILIOS Y CERTIFICACIÓN",
+      "lessons": 5,
+      "cards": 80,
+      "evaluationMode": "dice",
+      "evaluationQuestions": 10
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "moduleId": 1,
+      "file": "clase1.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 2,
+      "moduleId": 1,
+      "file": "clase2.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 3,
+      "moduleId": 1,
+      "file": "clase3.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 4,
+      "moduleId": 1,
+      "file": "clase4.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 5,
+      "moduleId": 1,
+      "file": "clase5.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 6,
+      "moduleId": 1,
+      "file": "clase6.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 7,
+      "moduleId": 1,
+      "file": "clase7.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 8,
+      "moduleId": 2,
+      "file": "clase8.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 9,
+      "moduleId": 2,
+      "file": "clase9.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 10,
+      "moduleId": 2,
+      "file": "clase10.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 11,
+      "moduleId": 2,
+      "file": "clase11.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 12,
+      "moduleId": 2,
+      "file": "clase12.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 13,
+      "moduleId": 2,
+      "file": "clase13.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 14,
+      "moduleId": 3,
+      "file": "clase14.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 15,
+      "moduleId": 3,
+      "file": "clase15.html",
+      "cards": 12,
+      "hasActivities": false
+    },
+    {
+      "id": 16,
+      "moduleId": 3,
+      "file": "clase16.html",
+      "cards": 12,
+      "hasActivities": false
+    },
+    {
+      "id": 17,
+      "moduleId": 3,
+      "file": "clase17.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 18,
+      "moduleId": 4,
+      "file": "clase18.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 19,
+      "moduleId": 4,
+      "file": "clase19.html",
+      "cards": 12,
+      "hasActivities": false
+    },
+    {
+      "id": 20,
+      "moduleId": 4,
+      "file": "clase20.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 21,
+      "moduleId": 4,
+      "file": "clase21.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 22,
+      "moduleId": 5,
+      "file": "clase22.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 23,
+      "moduleId": 5,
+      "file": "clase23.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 24,
+      "moduleId": 5,
+      "file": "clase24.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 25,
+      "moduleId": 5,
+      "file": "clase25.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 26,
+      "moduleId": 6,
+      "file": "clase26.html",
+      "cards": 15,
+      "hasActivities": false
+    },
+    {
+      "id": 27,
+      "moduleId": 6,
+      "file": "clase27.html",
+      "cards": 12,
+      "hasActivities": false
+    },
+    {
+      "id": 28,
+      "moduleId": 6,
+      "file": "clase28.html",
+      "cards": 12,
+      "hasActivities": false
+    },
+    {
+      "id": 29,
+      "moduleId": 6,
+      "file": "clase29.html",
+      "cards": 15,
+      "hasActivities": true
+    },
+    {
+      "id": 30,
+      "moduleId": 7,
+      "file": "clase30.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 31,
+      "moduleId": 7,
+      "file": "clase31.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 32,
+      "moduleId": 7,
+      "file": "clase32.html",
+      "cards": 14,
+      "hasActivities": false
+    },
+    {
+      "id": 33,
+      "moduleId": 7,
+      "file": "clase33.html",
+      "cards": 14,
+      "hasActivities": false
+    },
+    {
+      "id": 34,
+      "moduleId": 7,
+      "file": "clase34.html",
+      "cards": 13,
+      "hasActivities": true
+    },
+    {
+      "id": 35,
+      "moduleId": 8,
+      "file": "clase35.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 36,
+      "moduleId": 8,
+      "file": "clase36.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 37,
+      "moduleId": 8,
+      "file": "clase37.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 38,
+      "moduleId": 8,
+      "file": "clase38.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 39,
+      "moduleId": 8,
+      "file": "clase39.html",
+      "cards": 16,
+      "hasActivities": true
+    },
+    {
+      "id": 40,
+      "moduleId": 9,
+      "file": "clase40.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 41,
+      "moduleId": 9,
+      "file": "clase41.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 42,
+      "moduleId": 9,
+      "file": "clase42.html",
+      "cards": 12,
+      "hasActivities": true
+    },
+    {
+      "id": 43,
+      "moduleId": 10,
+      "file": "clase43.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 44,
+      "moduleId": 10,
+      "file": "clase44.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 45,
+      "moduleId": 10,
+      "file": "clase45.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 46,
+      "moduleId": 10,
+      "file": "clase46.html",
+      "cards": 16,
+      "hasActivities": false
+    },
+    {
+      "id": 47,
+      "moduleId": 10,
+      "file": "clase47.html",
+      "cards": 16,
+      "hasActivities": true
+    }
+  ]
+}

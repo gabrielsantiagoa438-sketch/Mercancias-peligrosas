@@ -1,0 +1,249 @@
+﻿ 
+ 
+Formaci├│n 
+espec├¡fica en 
+mercanc├¡as 
+peligrosas 
+Globalmente 
+Armonizado de 
+Clasificaci├│n y 
+Etiquetado, SGA 
+(Decreto n├║mero 1496 
+de 2018, Resoluci├│n 
+n├║mero 773 de 2021 o 
+las normas que las 
+modifiquen, adicionen 
+o sustituyan 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+Transporte de Mercanc├¡as 
+Peligrosas. 
+b) Identificaci├│n y 
+Clasificaci├│n de Sustancias 
+Qu├¡micas 
+c) Se├▒alizaci├│n y Etiquetado 
+d) Compatibilidad y 
+segregaci├│n de sustancias  
+ 
+ 
+Peligros asociados 
+seg├║n la clase de 
+mercanc├¡a peligrosa 
+acorde con sus 
+propiedades 
+fisicoqu├¡micas 
+Comportamiento de las mercanc├¡as 
+peligrosas dadas sus propiedades, 
+incompatibilidades y 
+descomposici├│n 
+ 
+a) Propiedad F├¡sico - Qu├¡micas 
+relevantes para el Transporte 
+ 
+b) Incompatibilidad y 
+Reacciones Peligrosas 
+ 
+c) Descomposici├│n y 
+Estabilidad  
+ 
+ 
+Etiquetado de las 
+mercanc├¡as 
+peligrosas y 
+etiquetado SGA, 
+transporte y rotulado 
+de unidades de 
+transporte 
+Secci├│n 8 del Cap├¡tulo 7 del T├¡tulo 1 
+Parte 2 Libro 2 del Decreto n├║mero 
+1079 de 2015, Resoluci├│n n├║mero 
+773 de 2021, o las normas que las 
+modifiquen o sustituyan 
+ 
+1. Procedimiento para 
+atenci├│n inicial de 
+emergencia 
+2. Coordinaci├│n con 
+autoridades (Bombero, 
+polic├¡a, organismo de 
+socorro) 
+3. Manejo de derrame, fugas 
+incendios y exposici├│n 
+---TAIL---
+Secci├│n 8 del Cap├¡tulo 7 del T├¡tulo 1 
+Parte 2 Libro 2 del Decreto n├║mero 
+1079 de 2015, Decreto n├║mero 1496 
+de 2018. Resoluci├│n n├║mero 773 de 
+2021, o las normas que las 
+modifiquen o sustituyan 
+ 
+1. Identificaci├│n de productos 
+2. Identificaci├│n de peligros 
+3. Primeros auxilios 
+
+Fichas de Datos de 
+Seguridad y/o 
+Tarjetas de 
+Emergencia 
+4. Medida de lucha contra 
+incendios 
+5. Medidas en caso de vertido 
+Accidental 
+6. Manipulaci├│n y 
+Almacenamiento 
+7. Controles de Exposici├│n y 
+protecci├│n Individual 
+8. Propiedades F├¡sicas y Qu├¡micas 
+9. Estabilidad y Reactividad 
+ 
+ 
+ 
+ 
+ 
+ 
+Instrucci├│n en 
+seguridad  
+Prevenci├│n de riesgos y 
+manejo de incidentes 
+(evento(s) 
+relacionado(s) con el 
+trabajo, en el (los) que 
+ocurri├│ o pudo haber 
+ocurrido lesi├│n o 
+enfermedad 
+independiente de su 
+severidad, o v├¡ctima 
+mortal) con 
+mercanc├¡as peligrosas 
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+Seguridad en la escena y 
+procedimientos operativos 
+normalizados. 
+Protocolo de respuesta en caso de 
+incidentes con mercanc├¡as 
+peligrosas 
+Conocimientos y t├®cnicas b├ísicas 
+para el aislamiento del ├írea del 
+incidente. 
+ 
+Conocimientos b├ísicos 
+en primeros auxilios 
+T├®cnicas b├ísicas sobre primeros 
+auxilios 
+1. Principios Generales de los 
+primeros Auxilios 
+2. Evaluaci├│n de la Victima 
+3. Manejo de Lesi├│n y Exposici├│n 
+Especifica a qu├¡micos 
+4. Control de hemorragias y herida 
+5. Reanimaci├│n Cardiopulmonar  
+6. Informaci├│n Clave para los 
+servicios m├®dicos 
+ 
+Te├│rico-Practico 
+ 
+ 
+ 
+U2 has CLASE 1
+U2 has CLASE 2
+U2 has CLASE 3
+U2 has Explosiv
+U2 has Gases
+U2 has L├¡quidos
+U2 has S├│lidos
+U2 has Comburent
+U2 has T├│xic
+U2 has Radioactiv
+U2 has Corrosiv
+U2 has Varios
+U2 has SGA
+U2 has etiquet
+U2 has rotul
+U2 has embalaj
+AG: TRANSPORTES MULTIGRANEL S. A. 
+AG: TRANSPORTES VIG├ìA
+AG: transporte de mercanc├¡as peligrosas en Colombia requiere 
+AG: riesgos asociados 
+AG: riesgo de explosi├│n en masa. 
+AG: riesgo de proyecci├│n sin 
+AG: riesgo de explosi├│n en masa. 
+AG: riesgo de incendio y un ries
+AG: riesgo menor de proyecci├│n, 
+AG: riesgo de explo -
+AG: riesgo apreciable. Mechas.
+AG: riesgo de explo -
+AG: Transporte de Mercanc├¡as Peligrosas de Naciones Unidas.
+AG: Etiqueta: informaci├│n impresa, que advierte sobre el riesgo de una 
+AG: ONU: n├║mero de cuatro (4) d├¡gitos asignado por la Organiza -
+AG: ONU):  est├í conformada por la mayo -
+AG: transporte de mercanc├¡as peligrosas. 
+AG: transporte de sustancias qu├¡micas de uso restringido:  documento 
+AG: transporte de sustancias catalogadas como de uso restringido por 
+AG: riesgo de una mercanc├¡a, 
+AG: emergencia: documento que provee la informaci├│n b├ísica de 
+AG: transporte de mercanc├¡as peligrosas: documento mediante 
+AG: transporten mercanc├¡as peligrosas en 
+AG: transporte: es el compartimento o espacio donde se almacena 
+AG: transporte, el cual puede ser o no, parte inte-
+AG: transporte de carga.
+AG: etiquetas y r├│tulos 
+AG: riesgos de peligro
+AG: etiquetas m├ís peque├▒as. Se 
+AG: riesgo principal como el 
+AG: riesgo secundario, por ejemplo:
+AG: transporte los r├│tulos 
+AG: ONU) A LAS MERCANC├ìAS PELIGROSAS
+AG: transporte debe llevar el 
+AG: ONU que corresponde al 
+AG: ONU puede ir en una 
+AG: riesgo principal.
+AG: ONU se pone en cada 
+AG: transporte de 25 x 25 cm, se ubi-
+AG: Transporte expidi├│ el Reglamento T├®cnico, por 
+AG: transporte terrestre automotor 
+AG: transporte de mercanc├¡as peligrosas, buscando minimizar 
+AG: riesgos, garantizar la seguridad, proteger la vida y el medio 
+AG: emergencia y de los EPP obedece a un 
+AG: transporte de acuerdo con los docu-
+AG: transporte de materiales explosivos 
+AG: transporte est├® estibada, 
+AG: emergencia antes de comenzar el viaje.
+AG: transporte o embalaje/envase entre los 
+AG: emergencia o inspecci├│n ordenada por una 
+AG: transporte de mercanc├¡as peligrosas las irregularidades 
+AG: transporte de mer-
+AG: riesgo que presentan:
+AG: Transporte de Carga.
+AG: Transporte de mercanc├¡as 
+AG: emergencia: documento que tiene las siguientes sec-
+AG: transporte de mercanc├¡as peligrosas 
+AG: transporte de sustancias qu├¡micas de uso restrin-
+AG: emergencia es informada de acuerdo con los proce-
+AG: emergencias m├¡nimas son atendidas de acuerdo con el plan de 
+AG: riesgo potencial  
+AG: Etiquetas y r├│tulos
+AG: transporte de mercanc├¡as peligrosas se 
+AG: transporte es el compartimento o espacio donde se  
+AG: transporte, el cual puede ser o  
+AG: transporte de carga 
+AG: transporte mercanc├¡as peligrosas debe lle- 
+AG: emergencia es necesario la  
+AG: transporte de mercanc├¡as peligrosas 
+AG: emergencia es el documento que provee la informa-

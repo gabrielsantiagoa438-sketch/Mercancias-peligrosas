@@ -1,0 +1,161 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\MODULO 1\videos\1. Cultura-de-Seguridad-y-Responsabilidad-Individual.txt
+========================================================================
+
+
+
+
+Cultura de Seguridad y Responsabilidad Individual
+La seguridad es vital en el transporte de mercancías peligrosas. Los conductores son cruciales para prevenir incidentes. En Colombia, el Decreto 1609 de 2002 y la NTC 3966 establecen el marco legal y normativo.
+
+
+¿Qué es la Cultura de la Seguridad?
+La cultura de la seguridad se define como las creencias, percepciones y valores colectivos que comparten los miembros de una organización en relación con la seguridad. También abarca las prácticas derivadas de esas actitudes, como aumentar  la  conciencia  espacial  para  que  puedan  mitigar  proactivamente cualquier riesgo. Y lo que es más importante, una sólida cultura de la seguridad va más allá del cumplimiento, ya que capacita a cada empleado para asegurar el entorno de trabajo y salvaguardar el bienestar de todos los que participan en las operaciones.
+
+
+
+Marco Legal y Normativo en Colombia
+
+
+Decreto 1609 de 2002
+Regula el transporte de mercancías peligrosas Por Carretera. Este decreto es el pilar de la normativa para el transporte terrestre de mercancías peligrosas. Su objetivo principal es proteger la vida, el medio ambiente y las propiedades, minimizando los riesgos asociados a estas operaciones. Se aplica a todas las personas naturales o jurídicas que intervengan en la cadena de transporte, desde el remitente hasta el destinatario.
+NTC 3966
+Señalización y rotulado de vehículos y embalajes.Su fin principal es establecer un sistema estandarizado de comunicación visual de los peligros. Esto significa que, a través de colores, símbolos y números, cualquier persona (especialmente los servicios de emergencia) pueda identificar rápidamente la naturaleza y el grado de riesgo de una sustancia, incluso antes de acercarse a ella.
+Decreto 160 de 202                         Decreto 1868 de 2021
+Reglamenta el manejo y transporte terrestre automotor de mercancías peligrosas por carretera en general. Dentro de sus disposiciones, exige la elaboración  de  planes  de  contingencia  por  parte  de  remitentes  y transportadores para atender emergencias. Es decir, establece la obligación de los actores de la cadena de transporte de tener sus propios planes y procedimientos para emergencias.
+Adopta  el  Plan  Nacional  de  Contingencia  frente  a
+pérdidas  de  contención  de  hidrocarburos  y  otras sustancias peligrosas. busca coordinar la respuesta de diferentes  entidades  (públicas  y  privadas)  frente  a incidentes mayores.
+
+Identificación y Clasificación de Mercancías Peligrosas
+Comprender  las  clases  de  mercancías  es  fundamental.  Desde explosivos  hasta  líquidos  inflamables,  cada  uno  tiene  riesgos específicos. El Rombo de la NFPA 704 permite una identificación rápida de  peligros.  Las  Hojas  de  Seguridad  (SDS)  brindan  información detallada.  Ejemplos  comunes  incluyen  combustibles  y  químicos industriales.
+El rombo de la NFPA 704 es clave para la seguridad. Proporciona una visión rápida de los riesgos de incendio, salud y reactividad. Las SDS complementan esta información. Conocer estas herramientas es vital para un transporte seguro.
+
+Equipos de Protección Personal (EPP)
+
+Guantes
+Protección de manos
+contra químicos.
+
+Gafas
+Protección ocular contra salpicaduras.
+
+Máscaras
+Respiratoria, contra vapores o gases.
+
+Botas
+Seguridad, para protección de pies.
+
+El uso adecuado de EPP es crucial. La selección depende de la mercancía. Guantes,  gafas,  máscaras  y  overoles  son  esenciales.  El  mantenimiento  y almacenamiento correctos garantizan su efectividad.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Procedimientos de Emergencia
+
+Actuación Inmediata
+Protocolos para derrames, fugas o incendios.
+
+Notificación Rápida
+Autoridades: bomberos y policía.
+
+Primeros Auxilios
+Básicos, ante exposición a sustancias.
+
+Uso de Equipo
+Extintores y absorbentes.
+
+
+En caso de emergencia, la acción rápida es vital. Notificar a las autoridades inmediatamente. Conocer los primeros auxilios básicos es  esencial.  Usar  correctamente  el  equipo  de  respuesta  a emergencias puede salvar vidas.
+
+Conducción Segura y Defensiva
+
+Técnicas Preventivas
+Evitar accidentes mediante una conducción anticipada.
+
+Distancia y Velocidad
+Mantener distancia de seguridad y velocidad adecuada.
+
+Sin Distracciones
+Evitar teléfono móvil y fatiga al volante.
+
+La conducción segura es prioritaria. Practicar técnicas preventivas reduce riesgos. Mantener la distancia y velocidad apropiadas es fundamental. Evitar distracciones como el móvil es crucial. Las revisiones periódicas del vehículo son obligatorias para la seguridad.
+
+
+Plan de Contingencia y Comunicación
+
+
+Comunicación Efectiva
+Con centro de control y autoridades.
+
+Conocimiento del Plan
+Aplicación del Plan de Contingencia.
+
+Reporte y Seguimiento
+De incidentes y acciones correctivas.
+
+Simulacros y Capacitaciones
+Periódicas para emergencias.
+
+
+El conocimiento y la aplicación del Plan de Contingencia son vitales. La comunicación efectiva con el centro de control y autoridades es esencial. El reporte de incidentes y el seguimiento de acciones correctivas aseguran la mejora continua. Los simulacros y capacitaciones periódicas preparan al equipo para cualquier emergencia.
+
+Responsabilidad Individual
+
+
+Asumir Responsabilidad
+Por la seguridad propia y de los demás.
+
+Cumplir Normas
+Con procedimientos establecidos.
+
+Identificar Riesgos
+Participar activamente en su mitigación.
+
+
+Asumir la responsabilidad personal es fundamental. Cumplir con las normas y procedimientos es no negociable. Participar activamente en la identificación y mitigación de riesgos es vital. Reportar cualquier condición insegura o incidente potencial contribuye a un entorno más seguro.
+
+Evaluación de Riesgos
+
+Identificación
+De riesgos del transporte.
+
+Análisis
+Probabilidad y severidad.
+
+Matrices
+Para toma de decisiones.
+
+Implementación
+Medidas preventivas y correctivas.
+
+
+
+La evaluación de riesgos es un proceso continuo. Identificar los riesgos asociados a cada mercancía es el primer paso. Analizar la probabilidad y severidad de incidentes permite priorizar. La implementación de medidas preventivas y correctivas es clave. Las matrices de riesgo son herramientas útiles para la toma de decisiones informadas.
+
+
+Conclusión: La Seguridad es un compromiso de Todos
+
+
+1	Seguridad
+Prioridad en transporte.
+
+3	Beneficios
+Para todos.
+
+2	Responsabilidad
+Individual y colectiva.
+
+La cultura de seguridad en el transporte es un compromiso ineludible. Promover la responsabilidad individual es vital para el éxito. Un transporte seguro beneficia a la sociedad y al medio ambiente. Juntos, logramos un futuro más seguro y sostenible.

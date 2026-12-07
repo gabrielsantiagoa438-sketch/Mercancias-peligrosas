@@ -1,0 +1,328 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO 1\UNIDAD 1. CONOCIMIENTO GENERALES ASOCIADOS AL TRANSPORTE.docx
+========================================================================
+
+UNIDAD N°1 “CONOCIMIENTOS GENERALES ASOCIADOS AL TRANSPORTE DE MERCANCÍAS PELIGROSAS”
+
+1. NORMATIVAS Y   DOCUMENTOS PARA EL TRANSPORTE DE SUSTANCIAS PELIGROSAS
+
+1.1 SECCIÓN 8 DEL CAPÍTULO 7 DEL TÍTULO 1 PARTE 2 LIBRO 2 DEL DECRETO NÚMERO 1079 DE 2015 Y NTC ASOCIADAS, VERSIÓN VIGENTE O NORMA QUE LAS MODIFIQUEN, ADICIONEN O SUSTITUYAN.
+
+1.1.1Definiciones.
+
+Manifiesto de carga: es el documento que ampara el transporte de mercancías ante las distintas autoridades, por lo tanto, debe ser portado por el conductor del vehículo durante todo el recorrido. Se utilizará para llevar las estadísticas del transporte público de carga por carretera dentro del territorio nacional.
+
+Registro Nacional de Transporte de Carga: es el conjunto de datos relacionados con los vehículos de transporte de carga, con fines estadísticos para determinar la oferta de transporte de carga a nivel nacional; que contiene las siguientes especificaciones técnicas del vehículo automotor: placa, modelo, marca, línea, clase de vehículo, combustible, tipo de carrocería, peso bruto vehicular, número de ejes, número de llantas, alto, ancho, largo, voladizo anterior y voladizo posterior.
+
+Usuario del servicio de transporte terrestre automotor de carga: es la persona natural o jurídica que celebra contratos de transporte terrestre de carga directamente con el operador o empresa de transporte debidamente constituida y habilitada.
+
+Vehículo de carga: vehículo autopropulsado o no, destinado al transporte de mercancías por carretera. Puede contar con equipos adicionales para la prestación de servicios especializados.
+
+Flete: Es el precio establecido entre el remitente o destinatario de la carga con la empresa de transporte por concepto del contrato de transporte terrestre automotor de carga.
+
+Generador de la Carga: es el remitente, o el destinatario de la carga cuando acepte el contrato en los términos de los artículos 1008 y 1009 del Código de Comercio.
+
+Valor a Pagar: es el valor establecido entre la empresa de transporte y el propietario, poseedor o tenedor de un vehículo de servicio público de carga, teniendo en cuenta los costos eficientes de operación establecidos en el sistema de información de costos de referencia adoptado por el Ministerio de Transporte.
+
+Costos Eficientes de Operación: son los costos de operación del servicio público de transporte terrestre automotor de carga que se obtienen en una ruta origen - destino, considerando los parámetros de operación más eficientes, atendiendo criterios técnicos, logísticos y de eficiencia, con base en la información de costos reportada y contenida en el SICE-TAC.
+
+Titular del manifiesto electrónico de carga: es el propietario, poseedor o tenedor de un vehículo de servicio público de carga a quien se le debe el Valor a Pagar. El manifiesto electrónico de carga prestará mérito ejecutivo, en los términos de los Códigos de Comercio y de Procedimiento Civil o las leyes y decretos que los modifiquen o sustituyan. La empresa de carga expedirá dos originales del mismo tenor, uno con destino al propietario, poseedor o tenedor del vehículo de servicio público de carga y otro para esta.
+
+1.1.2 Objeto y Alcance:
+
+Propósito: La sesión establece la obligación de las empresas de transporte de mercancías peligrosas de implementar un Sistema de Gestión de la Seguridad Vial (SGSV) que garantice la seguridad de las operaciones, el personal, el público y el medio ambiente.
+
+Aplicabilidad: Es vital que los participantes entiendan que esto aplica a todas las empresas que transportan mercancías peligrosas, sin importar su tamaño.
+
+2.REQUISITOS DE LA UNIDAD DE TRANSPORTE Y VEHÍCULO DE CARGA DESTINADO AL TRANSPORTE DE MERCANCÍAS PELIGROSAS.
+
+Los requisitos para la unidad de transporte y vehículo de carga destinado al transporte de mercancías peligrosas en Colombia se encuentran principalmente en el Libro 2, Parte 2, Título 1, Capítulo 7 del Decreto 1079 de 2015, que se refiere al "Transporte Terrestre Automotor de Mercancías Peligrosas".
+
+2.1.1 Identificación y Señalización del Vehículo (Artículo 2.2.1.7.8.6.1):
+
+El vehículo debe llevar los rótulos y placas (etiquetas y paneles) de acuerdo con la clase y división de la mercancía peligrosa que transporta, visibles por los cuatro costados.
+
+La unidad de transporte debe llevar las placas y rótulos de seguridad correspondientes a las mercancías peligrosas que transporta. Estos rótulos, estandarizados internacionalmente, indican la clase de riesgo (inflamable, corrosivo, tóxico, etc.) y, en algunos casos, el número ONU de la sustancia. Deben ser visibles en los costados y en la parte trasera del vehículo.
+
+Debe indicar el número UN (Naciones Unidas) y, cuando aplique, el nombre técnico de la mercancía.
+
+En muchos casos, además del rótulo de la clase de riesgo, se debe exhibir un panel naranja con el Número de Identificación de Peligro (NIP), que es un código que complementa el número ONU e indica acciones de emergencia.
+
+2.1.2 Características Técnicas y Mecánicas del Vehículo (Artículo 2.2.1.7.8.6.2 y subsiguientes):
+
+Estado General: El vehículo debe estar en óptimas condiciones físico-mecánicas y eléctricas, y el conductor debe inspeccionarlo antes de iniciar la operación.
+
+Sistema Eléctrico: Debe ser blindado y los circuitos protegidos para evitar cortocircuitos.
+
+Sistema de Escape: Ubicado de tal forma que los gases de escape no sean dirigidos hacia el tanque de combustible ni hacia la zona de carga.
+
+Frenos: El sistema de frenos debe garantizar la seguridad del vehículo, la carga y el entorno.
+
+Neumáticos: En buen estado, sin reencauches en el eje direccional y con la presión adecuada.
+
+Dispositivos de Sujeción: La carga debe estar debidamente acomodada, estibada, apilada, sujeta y cubierta para evitar movimientos, caídas, o que interfiera la visibilidad del conductor, o comprometa la estabilidad del vehículo.
+
+Tanques y Cisternas (si aplica): Deben cumplir con las normas técnicas colombianas (NTC) e internacionales para el diseño, construcción y operación, incluyendo sistemas de válvulas de alivio, rompeolas, etc., según la mercancía.
+
+Equipo de Seguridad y Control de Emergencias (Artículo 2.2.1.7.8.6.3)
+
+Extintores: Cantidad y tipo adecuado a la clase de mercancía transportada, en buen estado y con fecha de vigencia.
+
+Kit de Derrames: Debe contar con los elementos necesarios para contener y limpiar derrames (material absorbente, material neutralizante, pala, escoba, bolsas, etc.).
+
+Equipo de Protección Personal (EPP): El conductor y el personal auxiliar deben disponer del EPP adecuado para la emergencia (guantes, gafas de seguridad, chaleco reflectivo, botiquín, etc.).
+
+Elementos de Señalización: Conos, triángulos o luces de seguridad.
+
+Herramientas Básicas: Para atender pequeñas contingencias.
+
+2.1.4 Documentación Obligatoria a Bordo (Artículo 2.2.1.7.8.6.5) La unidad de transporte debe llevar consigo toda la documentación exigida. Esto incluye:
+
+Tarjeta de Emergencia: Documento con información detallada sobre la mercancía, riesgos, medidas de seguridad y contactos de emergencia.
+
+Hoja de Seguridad (MSDS/SDS): Del producto transportado.
+
+Manifiesto de Carga: O remesa de transporte. El manifiesto de carga se expedirá en original y dos (2) copias, firmados por la empresa de transporte habilitada y por el propietario o conductor del vehículo. El original deberá ser portado por el conductor durante todo el recorrido; la primera copia será conservada por la empresa de transporte, y la segunda copia deberá ser conservada por el propietario y/o conductor del vehículo.
+
+Licencia de Conducción: Vigente y de la categoría requerida.
+
+Licencia de Tránsito del Vehículo.
+
+Certificado de Revisión Técnico-Mecánica y de Gases: Vigente.
+
+Seguro Obligatorio de Accidentes de Tránsito (SOAT): Vigente.
+
+Tarjeta de Registro Nacional para el Transporte de Mercancías Peligrosas (si aplica): Algunas mercancías requieren este registro.
+
+2.1.5 Prohibiciones y Responsabilidades (Artículo 2.2.1.7.8.6.6 y subsiguientes)
+
+Prohibición de Transporte Mixto: No se puede transportar mercancías peligrosas junto con personas, animales, medicamentos o alimentos en el mismo compartimento.
+
+Parqueo: El vehículo no debe ser estacionado en zonas residenciales, cerca de fuentes de calor o ignición.
+
+Velocidad: Respetar los límites de velocidad y condiciones de la vía.
+
+Capacitación: El conductor debe contar con el curso básico obligatorio de capacitación para el transporte de mercancías peligrosas.
+
+5.1.6 Estado Mecánico Óptimo: La unidad debe estar en perfectas condiciones mecánicas. Esto incluye:
+
+Sistema de frenos: Funcionando a la perfección y con capacidad de frenado adecuada para la carga.
+
+Sistema de dirección: Preciso y sin holguras.
+
+Llantas: En buen estado, con la presión adecuada y sin desgastes excesivos.
+
+Luces y señalización: Todas las luces (frenos, direccionales, faros) deben funcionar correctamente, y el vehículo debe contar con la señalización reglamentaria.
+
+Sistemas de Seguridad Adicionales: Dependiendo del tipo de mercancía, se pueden requerir sistemas adicionales como:
+
+Limitador de velocidad: Para asegurar que el vehículo no exceda los límites establecidos.
+
+Sistema de frenado auxiliar (retardador): Especialmente útil en vehículos pesados y para descensos prolongados.
+
+Sistema de corte de energía (cortacorriente): Para desconectar rápidamente la batería en caso de emergencia.
+
+Sistema de geolocalización (GPS): Permite el monitoreo constante de la ubicación del vehículo.
+
+5.1.8 Equipamiento de Seguridad
+
+El vehículo debe contar con equipos específicos para atender una emergencia:
+
+Extintores: Cantidad y tipo adecuados a la clase de fuego que podría generar la mercancía peligrosa. Deben estar cargados y con la fecha de revisión vigente.
+
+Equipo para control de derrames: Absorbentes, palas, recipientes de contención, etc., para actuar rápidamente ante un derrame.
+
+Herramientas básicas: Gato, llave de ruedas, linterna, chaleco reflectivo, botiquín de primeros auxilios.
+
+Material de señalización de emergencia: Conos, triángulos de seguridad o balizas luminosas para señalizar el lugar en caso de detención forzada.
+
+Equipo de protección personal (EPP) para el conductor: Guantes, gafas de seguridad, y en algunos casos, trajes especiales o respiradores, según la mercancía transportada.
+
+5.1.9 Obligaciones del remitente y/o propietario de mercancías peligrosas.
+
+Las responsabilidades principales de quien envía o es dueño de la carga son:
+
+Entregar la Carga en Buen Estado: Es tu deber asegurarte de que la mercancía esté en las condiciones adecuadas para su transporte, bien embalada y protegida, según su naturaleza. Si la carga es peligrosa, debe cumplir con todas las normativas de seguridad para su manipulación y transporte.
+
+Información Precisa y Clara: Debes proporcionar al transportador toda la información necesaria sobre la mercancía, incluyendo su descripción, peso, volumen, cantidad, destino, valor y cualquier otra característica especial que pueda afectar su manejo o seguridad. Si es carga peligrosa, debes indicar claramente su clasificación y los riesgos asociados.
+
+Embalaje y Rotulado Adecuado: La mercancía debe estar correctamente embalada, etiquetada y rotulada de forma legible, indicando el contenido, el destinatario y cualquier instrucción especial de manejo (por ejemplo, "frágil", "mantener en frío", "este lado arriba").
+
+Documentación Completa: Tienes que entregar al transportador todos los documentos exigidos por las leyes y reglamentos para el transporte de la mercancía, como facturas, permisos, licencias, guías de despacho, manifiestos de carga (cuando aplique) y cualquier otro documento que certifique la legalidad y propiedad de la carga.
+
+Carga y Descarga (si aplica): Si por el tipo de contrato o la naturaleza de la carga te corresponde, eres responsable de las operaciones de cargue y descargue, o al menos de coordinarlas adecuadamente para no generar retrasos o daños.
+
+Verificar el Vehículo: Tienes la potestad de verificar que el vehículo que va a transportar tu mercancía sea el adecuado y cumpla con las condiciones técnicas y de seguridad necesarias para el tipo de carga.
+
+Pagar el Flete: Si no se ha acordado lo contrario, es tu obligación pagar el costo del transporte (el flete) en las condiciones y plazos establecidos.
+
+Indemnización por Información Errónea: Eres responsable de cualquier daño o perjuicio que pueda sufrir el transportador o terceros debido a la inexactitud u omisión en la información o documentación proporcionada sobre la mercancía.
+
+5.1.10 Obligaciones de la empresa que transporte mercancías peligrosas.
+
+Contar con los Permisos y Licencias Adecuados: Primero que todo, la empresa debe estar debidamente habilitada por el Ministerio de Transporte para prestar el servicio público de transporte terrestre de carga. Además, para mercancías peligrosas, debe cumplir con todos los requisitos específicos para esta modalidad.
+
+Capacitación del Personal: Es fundamental que todo el personal involucrado en el transporte de mercancías peligrosas (conductores, personal de apoyo, etc.) esté capacitado y certificado en el manejo, almacenamiento y transporte de estas sustancias, incluyendo los planes de contingencia y atención de emergencias.
+
+Vehículos Aprobados y Equipados: Los vehículos usados para transportar mercancías peligrosas deben estar específicamente diseñados, equipados y señalizados para tal fin. Esto incluye tener los sistemas de seguridad, extinción de incendios, herramientas y elementos de protección personal necesarios para la carga que se transporta. Deben cumplir con las normas técnicas colombianas y la rotulación adecuada (rótulos y paneles de seguridad).
+
+Plan de Contingencia y Emergencias: La empresa debe tener un Plan de Contingencia y Atención de Emergencias detallado y actualizado para cada tipo de mercancía peligrosa que transporte. Este plan debe incluir procedimientos claros para derrames, fugas, incendios, accidentes y cualquier otro incidente que pueda ocurrir, y debe ser conocido por todo el personal.
+
+Aseguramiento de la Carga: Deben garantizar que la mercancía peligrosa esté correctamente estibada y asegurada dentro del vehículo para evitar movimientos, caídas o derrames durante el tránsito.
+
+Verificación de la Documentación: Es su obligación exigir y verificar que el remitente les entregue toda la documentación requerida para el transporte de la mercancía peligrosa, como la hoja de seguridad del producto, el manifiesto de carga y cualquier permiso especial. Si la documentación está incompleta o es incorrecta, no deberían transportar la carga.
+
+Cumplimiento de Rutas y Horarios: Deben respetar las rutas y los horarios establecidos por las autoridades para el transporte de mercancías peligrosas, especialmente en zonas urbanas o de alto riesgo.
+
+Reporte de Incidentes: Cualquier incidente, accidente o derrame que involucre mercancías peligrosas debe ser reportado de inmediato a las autoridades competentes (Ministerio de Transporte, Policía de Tránsito y Transporte, Defensa Civil, etc.) y seguir los protocolos de atención de emergencias.
+
+Responsabilidad Civil Extracontractual: Deben contar con una póliza de seguro que cubra la responsabilidad civil extracontractual por los daños que puedan ocasionarse a terceros o al medio ambiente con ocasión del transporte de las mercancías peligrosas.
+
+5.1.11 Obligaciones del conductor del vehículo que transporte mercancías peligrosas.
+
+El conductor es una figura clave y tiene responsabilidades directas sobre la seguridad de la operación. Sus principales obligaciones incluyen:
+
+Capacitación y Certificación:
+
+Realizar, obtener y portar el certificado del curso básico obligatorio de capacitación para conductores que transporten mercancías peligrosas.
+
+Si transporta material radiactivo, debe portar el carné de protección radiológica expedido por la autoridad nuclear competente.
+
+Inspección y Mantenimiento del Vehículo:
+
+Antes de iniciar la operación, inspeccionar el vehículo y verificar que la unidad de transporte y demás dispositivos estén en óptimas condiciones de operación.
+
+Durante el viaje, es responsable de la conservación y buen uso de los equipamientos y accesorios del vehículo.
+
+Garantizar que los rótulos de identificación de la mercancía, la placa UN y las luces reflectivas permanezcan limpias y en buen estado.
+
+Revisar regularmente las condiciones generales del vehículo.
+
+Documentación:
+
+Solicitar al remitente y llevar consigo la tarjeta de emergencia (hoja de seguridad) de las mercancías transportadas y ponerla en un lugar visible de la cabina.
+
+Llevar consigo la tarjeta de registro nacional para el transporte de mercancías peligrosas.
+
+Solicitar al remitente y entregar al destinatario los documentos correspondientes a la carga.
+
+Operación Segura:
+
+No movilizar simultáneamente con las mercancías peligrosas: personas, animales, medicamentos, alimentos o embalajes destinados para estas labores.
+
+Cuando por motivo de emergencia el vehículo se deba detener en un lugar diferente a su destino, debe permanecer señalizado y vigilado por el conductor y/o la autoridad local.
+
+Notificar cualquier incidente, accidente o avería que se presente durante el transporte de la mercancía.
+
+Cumplir con las normas relacionadas con la protección y preservación del medio ambiente.
+
+No accionar equipos de radiocomunicación en vehículos que transporten materiales explosivos.
+
+5.12..Obligaciones del propietario o tenedor del vehículo que se destine al transporte de mercancías peligrosas.
+
+El propietario o tenedor del vehículo tiene responsabilidades sobre las condiciones del vehículo y la idoneidad del conductor. Sus principales obligaciones son:
+
+Idoneidad del Conductor:
+
+Garantizar que el conductor del vehículo realice el curso básico obligatorio de capacitación para conductores que transporten mercancías peligrosas y que porte el certificado correspondiente.
+
+Exigir al conductor el certificado del curso básico obligatorio de capacitación.
+
+Asegurarse de que el conductor cuente con el carné de protección radiológica cuando transporte material radiactivo.
+
+Condiciones del Vehículo:
+
+Garantizar que el vehículo cumpla con los requisitos técnicos y de seguridad establecidos para el transporte de mercancías peligrosas. Esto incluye, entre otros, que el vehículo sea adecuado para el tipo de mercancía, cuente con los dispositivos de seguridad necesarios, y esté en óptimas condiciones mecánicas.
+
+Asegurarse de que el vehículo tenga los rótulos y distintivos de identificación de mercancías peligrosas en lugares visibles.
+
+Cuando los vehículos sean de su propiedad y se utilicen para el transporte de mercancías peligrosas, debe elaborar y entregar al conductor, antes de cada recorrido, un plan de transporte.
+
+Documentación y Registro:
+
+Mantener un sistema de información estadístico sobre la movilización de mercancías, que contenga datos del vehículo (placa, tipo de vehículo, tipo de carrocería).
+
+Contar con la tarjeta de registro nacional para el transporte de mercancías peligrosas.
+
+Compatibilidad de Cargas:
+
+No despachar en una misma unidad de transporte o contenedor, mercancías peligrosas con otro tipo de mercancías o con otra mercancía peligrosa, salvo que haya compatibilidad entre ellas según lo establecido en la normativa.
+
+Cumplimiento Ambiental:
+
+Cumplir con las normas establecidas sobre protección y preservación del medio ambiente y las que la autoridad ambiental competente expida.
+
+5.1.13 Sanciones al conductor del vehículo que transporte mercancías peligrosas.
+
+Las sanciones para el conductor pueden derivarse de dos fuentes principales:
+
+Incumplimiento de las obligaciones específicas del transporte de mercancías peligrosas (Decreto 1609/2002): Este decreto establece que el incumplimiento de sus disposiciones puede acarrear sanciones de acuerdo con lo previsto en la Ley 336 de 1996 (Estatuto General de Transporte) y la Ley 769 de 2002 (Código Nacional de Tránsito).
+
+Infracciones al Código Nacional de Tránsito (Ley 769 de 2002): Muchas de las conductas que un conductor de mercancías peligrosas podría cometer en el incumplimiento de sus obligaciones, calificarían como infracciones de tránsito, con las consecuentes multas y, en algunos casos, la inmovilización del vehículo o la suspensión de la licencia.
+
+Ejemplos de Sanciones Específicas o Derivadas:
+
+No portar la Tarjeta de Emergencia o Hoja de Seguridad: Esto puede ser causal de inmovilización del vehículo y multa (generalmente asimilable a no portar documentos exigidos).
+
+No portar el certificado del curso de capacitación: Infracción al Artículo 19, numeral 4, del Decreto 1609/2002. Puede derivar en sanciones según el Código de Tránsito (conducir sin cumplir requisitos de capacitación para el servicio respectivo).
+
+Transportar personas, animales, alimentos, etc., junto con mercancías peligrosas: Esto es una prohibición explícita y su incumplimiento puede acarrear multas significativas e inmovilización.
+
+Falta de rótulos o distintivos: Conducir un vehículo que no cumpla con las especificaciones de rotulado o que los tenga sucios o en mal estado, puede generar multas y la inmovilización.
+
+No cumplir con las rutas establecidas o restricciones horarias: Puede ser sancionado por la autoridad de tránsito competente.
+
+Estacionar en zonas prohibidas o sin señalización adecuada en caso de emergencia: Sanciones de tránsito por estacionamiento indebido.
+
+Incumplimiento de las condiciones técnicas y de seguridad del vehículo: Si el vehículo no cumple con las condiciones mecánicas o de seguridad (ej. frenos deficientes, luces malas), las multas serán las correspondientes a dichas infracciones en el Código de Tránsito, con inmovilización.
+
+5.1.14 Gravedad de las Sanciones:
+
+Las sanciones varían desde multas económicas (que se calculan en salarios mínimos diarios legales vigentes - SMDLV) hasta la inmovilización del vehículo y la suspensión o cancelación de la licencia de conducción, dependiendo de la gravedad de la infracción y el riesgo generado.
+
+Multas: Las multas pueden ir desde las más leves (ej. no portar algún documento menor) hasta las más graves (ej. realizar un transporte sin condiciones de seguridad, que pueden ser multas tipo C, D o incluso E del Código Nacional de Tránsito).
+
+Inmovilización del Vehículo: Es una medida común cuando el vehículo no cumple con las condiciones técnicas, los documentos requeridos o las medidas de seguridad para el transporte de la carga. El vehículo solo será liberado una vez se subsane la infracción.
+
+Suspensión o Cancelación de la Licencia de Conducción: En casos de reincidencia o de infracciones muy graves que pongan en riesgo la vida o el medio ambiente, se puede llegar a la suspensión temporal o definitiva de la licencia.
+
+5.1.15 Responsabilidad en el Manejo de la Carga.
+
+La responsabilidad en el manejo de la carga peligrosa es compartida y solidaria entre todos los actores de la cadena logística, pero con responsabilidades específicas para cada uno:
+
+Remitente (Generador de la Carga): Es el principal responsable inicial.
+
+Clasificación y Denominación: Determinar la clase, división, grupo de compatibilidad (explosivos), grupo de embalaje y el número UN de la mercancía peligrosa, de acuerdo con la clasificación UN.
+
+Envase, Embalaje y Marcado: Seleccionar y usar los envases y embalajes apropiados y homologados, asegurando que estén debidamente marcados y etiquetados con la información de riesgo.
+
+Documentación: Suministrar al transportador y al conductor toda la documentación requerida: el documento de transporte, la tarjeta de emergencia, las instrucciones escritas en caso de accidente.
+
+Carga y Estiba Segura: Garantizar que la carga se realice de forma segura, evitando derrames o daños, y que la estiba sea adecuada para prevenir movimientos durante el transporte.
+
+Disponer de un plan de contingencia para el transporte de las mercancías peligrosas que expida.
+
+5.1.16 Transportador (Empresa de Transporte):
+
+Verificación: Asegurarse de que el remitente ha cumplido con sus obligaciones (clasificación, embalaje, documentación). No debe aceptar la carga si no cumple con la normativa.
+
+Vehículos Adecuados: Disponer de vehículos idóneos y en buen estado mecánico para el tipo de mercancía a transportar.
+
+Conductores Capacitados: Contratar y verificar que los conductores estén debidamente capacitados y certificados.
+
+Plan de Contingencia: Tener un plan de contingencia propio para el transporte de mercancías peligrosas.
+
+Aseguramiento: Contratar las pólizas de seguro exigidas por la ley.
+
+Conductor:
+
+Verificación Visual: Antes de iniciar el viaje, verificar que la carga esté debidamente embalada, estibada y asegurada, y que el vehículo esté correctamente rotulado.
+
+Manejo durante el Transporte: Conducir de manera segura, evitando movimientos bruscos o situaciones que pongan en riesgo la estabilidad de la carga.
+
+Atención a Incidentes: Reaccionar de acuerdo con las instrucciones de la tarjeta de emergencia ante cualquier incidente o derrame.
+
+Destinatario:
+
+Recepción y Descarga Segura: Recibir la mercancía y realizar la descarga de manera segura, siguiendo los protocolos establecidos.
+
+Disponer de un plan de contingencia para la recepción de las mercancías peligrosas.

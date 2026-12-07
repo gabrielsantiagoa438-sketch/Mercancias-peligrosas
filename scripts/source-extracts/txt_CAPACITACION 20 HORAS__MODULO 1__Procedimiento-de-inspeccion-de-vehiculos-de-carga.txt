@@ -1,0 +1,182 @@
+SOURCE: C:\ESCRITORIO\Desktop\sitios\cotransvial.com.co\CURSOS\MERCANCIAS\CAPACITACION 20 HORAS\MODULO 1\Procedimiento-de-inspeccion-de-vehiculos-de-carga.txt
+========================================================================
+
+
+
+
+
+Procedimiento de inspección de vehículos de carga
+Este documento describe el procedimiento de inspección esencial para los vehículos de carga que transportan materiales para nuestra organización. objetivo, el alcance y las definiciones clave, asegurando una operación segura durante el transporte de materiales. El proceso incluye la identificación del vehículo, la revisión de las especificaciones, las piezas y los sistemas críticos como luces, frenos y cinturones de seguridad.
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Objetivo y alcance
+
+
+
+Objetivo:
+Implementar una instrucción para    inspeccionar    los vehículos involucrados en la carga   y   descarga   de materiales   y   productos ofrecidos por la organización.
+Alcance:
+Esta instrucción se aplica a todos los vehículos de carga que  transportan  materiales que entran y salen de bodega de almacenamiento.
+
+El objetivo principal es garantizar que todos los vehículos operen de manera segura mientras manipulan los materiales. Este procedimiento es integral, cubriendo  todos los vehículos  de  carga utilizados para el  transporte  de materiales  hacia  y  desde  nuestras  instalaciones  de  almacenamiento, cumpliendo asi con todos los estandares de seguridad requeridos.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+
+Definiciones clave
+
+Inspección:
+Examen de un diseño de producto, servicio, proceso o instalación para determinar el cumplimiento de requisitos específicos o generales, basado en el juicio profesional.
+
+Vehículo:
+Cualquier equipo con ruedas que permita el transporte de personas, animales o mercancías de un punto a otro por tierra.
+
+Camión rígido:
+Vehículo de motor diseñado para carga con una capacidad que excede las 2 toneladas.
+
+Camión articulado:
+Conjunto de un tractor-remolque y un semirremolque o un camión y un remolque que viajan acoplados.
+
+Comprender estas definiciones es crucial para la aplicación coherente del procedimiento de inspeccion. Aclaran los tipos de vehículos y la naturaleza de la evaluación, asegurando que todo el personal involucrado tenga un entendimiento compartido de la terminología.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+Resumen del procedimiento de inspección
+
+Identificación del vehículo:
+Una vez identificado el tipo de vehículo, el área de despacho procede con la inspección.
+
+Inspección rigurosa:
+La persona asignada realiza una inspección rigurosa en función del tipo de vehículo, las especificaciones, las piezas y el equipo de carretera.
+
+Documentación:
+Se debe entregar una copia del informe de inspección al conductor, quien
+debe llevarla consigo en todo momento.
+
+El proceso de inspección es sistemático, comenzando con la identificación del vehículo y pasando a una revisión detallada de sus componentes. Esto garantiza que cada vehículo cumpla con los estándares de seguridad antes de transportar materiales y que los conductores siempre estén preparados con la documentación necesaria.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+Sistema de iluminación del vehículo
+
+
+Control y posiciones
+El sistema de iluminación está completamente controlado por un interruptor de tres posiciones en la cabina:
+•   Primera posición: Todo el sistema de iluminación está apagado.
+•   Segunda posición: Se energizan las luces de presencia, altura y anchura (techo de la cabina, laterales, delanteras y traseras).
+
+Luces específicas:
+•   Luz diurna: Luces de cruce atenuadas, que se activan automáticamente durante los desplazamien
+•   Luz de freno: Tres luces rojas en la parte trasera (dos laterales, una central más alta), que se activan automáticamente al frenar.
+•   Intermitentes: Luces amarillas para giros a derecha/izquierda y estacionamiento.
+•   Luz de marcha atrás: Opcional, se activa al dar marcha atrás.
+•   Tercera posición: Todas las luces anteriores más los faros principales (luz de carretera y luz de cruce).
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+Sistemas de frenos y seguridad
+
+
+
+Sistema de frenos:
+Los vehículos deben mantener los sistemas de frenos convencionales y de  seguridad  en  perfecto  estado. Inspeccionar si hay fugas, daños y la presión  de  aire  adecuada  en  los frenos  de  aire.  Para  los  frenos hidráulicos, comprobar si hay fugas de fluido y un juego excesivo del pedal. Asegurar un frenado suave y uniforme en todas las ruedas.
+
+Estado del cinturón de seguridad:
+Los cinturones de seguridad deben ser de tres puntos, con retracción automática y hebillas de acero, sin deformación,  cortes  ni  deterioro. Deben estar firmemente sujetos a la estructura del vehículo y funcionar de manera óptima, enganchándose de  inmediato  cuando  se  tiran rápidamente.
+
+Alarma de retroceso y claxon:
+La  alarma  de  retroceso  debe activarse  automáticamente  y  solo cuando se engrana la marcha atrás con el motor en funcionamiento. El vehículo  también  debe  tener  un claxon eléctrico funcional.
+
+Estas características de seguridad son fundamentales para prevenir accidentes y garantizar la seguridad del conductor y la carga. Los controles periódicos de los frenos, los cinturones de seguridad y los sistemas de advertencia son imprescindibles para una operación segura.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+Sistemas eléctricos y del motor
+
+Sistema eléctrico:
+Especialmente  importante  para  mercancías  inflamables/explosivas.  Las conexiones de la batería, los terminales y los cables deben estar apretados, libres de sulfatos y debidamente aislados. El interruptor de encendido debe estar seguro y funcionar con una sola llave.
+
+Condición del motor:
+Inspeccionar visualmente si hay fugas de aceite, ajuste del purificador, limpieza y ausencia de objetos extraños. Estas condiciones garantizan el correcto funcionamiento del motor.
+
+Pivote y quinta rueda:
+Estos elementos de acoplamiento entre el remolque y la cabina deben inspeccionarse regularmente para detectar un desgaste excesivo, grietas y un deterioro anormal.
+
+La integridad de los sistemas eléctricos y del motor afecta directamente a la fiabilidad y seguridad del vehículo. La inspección meticulosa de estos componentes evita averías y garantiza que el vehículo esté en condiciones de transporte, especialmente cuando se transportan materiales peligrosos.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+
+Carrocería y exterior del vehículo de carga
+
+
+1 Carrocería y pintura:
+Inspeccionar el  estado físico,  los ajustes generales de las puertas, ventanas, capó y accesorios.   La   cabina   interior,   los instrumentos,  los  asientos  y  el  tapizado deben estar en buenas condiciones.
+2 Lona:
+Debe  estar  en  buenas  condiciones,  sin desgarros  ni  agujeros,  perfectamente asegurada y tensada a la estructura de la carrocería, y libre de objetos en el interior.
+3 Suelo y paredes:
+Los  suelos  de  madera  deben  tener  un entarimado  completo,  sin  astillas  ni elementos metálicos. Los suelos metálicos deben cubrir toda la superficie, sin puntos afilados. Las paredes deben estar libres de astillas  u  objetos  que  puedan  dañar  la mercancía.
+
+El estado de la carrocería del vehículo de carga es vital para proteger los bienes transportados. Desde la apariencia exterior hasta la
+integridad interna de la lona, el suelo y las paredes, cada detalle garantiza que la mercancía llegue de forma segura y sin daños.
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+Componentes de seguridad adicionales
+
+Neumáticos:
+Los neumáticos delanteros deben ser originales, no recauchutados, sin cortes/deformaciones y con una profundidad mínima de las banda rodadura de 3/32". Los neumáticos traseros pueden ser originales o recauchutados, con una profundidad mínima de la banda de rodadura de 2/32". Los aros y los elementos de fijación deben estar libres de oxidación/deformaciones.
+
+Espejos:
+Los espejos retrovisores y los "ojos de pez" deben estar en ambos lados, montados de forma segura, libres de decoraciones, arañazos o grietas, y con la superficie reflectante completamente adherida.
+
+Depósito de combustible y escape:
+El depósito de combustible y los conductos deben estar en buen estado mecánico, sin fugas. El sistema de escape debe estar libre de fugas, dirigido hacia arriba y alejado de los bienes transportados, idealmente con un supresor de llamas.
+
+Baterías y interruptor eléctrico:
+El sistema de baterías debe estar asegurado, limpio y protegido de fluidos/polvo extraños. El interruptor eléctrico central debe estar fuera de la cabina, fácilmente accesible en el lado del conductor, con conexiones seguras y aisladas.
+
+Estos componentes, aunque parezcan menores, desempeñan un papel crucial en la seguridad general del vehículo y la eficiencia operativa. Su correcto funcionamiento evita averías y garantiza el cumplimiento de las normas de seguridad.
+
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<
+
+Equipos y responsabilidades en carretera
+
+Equipos de carretera
+Los vehículos deben llevar un kit de carretera completo que incluya herramientas, gato, llave de ruedas, calzos, triángulos y linterna, vitales para un funcionamiento seguro y una respuesta de emergencia.
+Kit de primeros auxilios
+Un kit de primeros auxilios para emergencias en carretera debe contener artículos esenciales como gasa, antiséptico, alcohol, cinta adhesiva, vendajes y algodón.
+
+Extintor de incendios
+Un extintor de polvo químico B-C de 20 libras, certificado por INCONTEC, debe estar en perfecto estado estructural con instrucciones legibles y de fácil acceso.
+Responsabilidades
+Los operadores de almacén o despacho son los responsables. Cualquier hallazgo de inspección requiere una acción correctiva, desde las reparaciones necesarias hasta la no aceptación del vehículo para el servicio.
+
+Tener los equipos de carretera adecuados y responsabilidades claras asegura que cualquier problema identificado durante la inspección se aborde de inmediato. Este enfoque proactivo minimiza los riesgos y mantiene un alto estándar de seguridad para todas las operaciones de transporte.
+
+
+
